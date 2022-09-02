@@ -35,4 +35,4 @@ The following links are discussed in the videos:
 * Do the Readings
 * Make sure git and GitHub are properly set-up and configured (name, email, line endings, etc)
 * Complete [[Lab 1|lab-1]] before Friday at midnight
-* Complete [[Release 0.1|release-0.1]] before Friday at midnight
+* Complete [[Release 0.1|release-0.1]] before Sunday Sept 18 at midnight
