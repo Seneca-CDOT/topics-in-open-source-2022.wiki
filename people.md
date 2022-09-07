@@ -3,3 +3,4 @@
 | David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
 | Chan Dinh (Oscar) Phu | [LostButton](https://github.com/LostButton) | https://dev.to/lostbutton |
 | Batuhan Ipci | [batunpc](https://github.com/batunpc) | https://dev.to/batunpc |
+| Stefan Frunza | [sfrunza13](https://github.com/sfrunza13) | https://dev.to/sfrunza13 |
