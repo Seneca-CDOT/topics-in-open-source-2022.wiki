@@ -5,3 +5,4 @@
 | Batuhan Ipci | [batunpc](https://github.com/batunpc) | https://dev.to/batunpc |
 | Stefan Frunza | [sfrunza13](https://github.com/sfrunza13) | https://dev.to/sfrunza13 |
 | Rudy Chung | [rudychung](https://github.com/rudychung) | https://dev.to/rudychung |
+| Neil An | [NeilAn99](https://github.com/NeilAn99) | https://dev.to/neilan99 |
