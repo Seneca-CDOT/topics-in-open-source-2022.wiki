@@ -7,3 +7,4 @@
 | Rudy Chung | [rudychung](https://github.com/rudychung) | https://dev.to/rudychung |
 | Neil An | [NeilAn99](https://github.com/NeilAn99) | https://dev.to/neilan99 |
 | Artem Tanyhin | [devils2ndself](https://github.com/devils2ndself) | https://dev.to/devils2ndself |
+| Mario Leonardo | [Ririio](https://github.com/Ririio) | https://dev.to/ririio |
