@@ -17,3 +17,4 @@
 | Chen-Yuan Chu | [cychu42](https://github.com/cychu42) | https://dev.to/cychu42
 | Taimoor Dawami | [SerpentBytes](https://github.com/SerpentBytes) | https://dev.to/tdaw
 | Eakampreet Singh | [Eakam1007](https://github.com/Eakam1007) | https://dev.to/eakam |
+| Samina Rahman Purba | [saminarp](https://github.com/saminarp) | https://dev.to/saminarp |
