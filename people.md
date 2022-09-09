@@ -15,3 +15,4 @@
 | Adi Ekrony | [Aekrony](https://github.com/Aekrony) | https://dev.to/aekrony
 | Mitch Gregoris | [gregoris-io](https://github.com/gregoris-io) | https://gregoris.io/
 | Chen-Yuan Chu | [cychu42](https://github.com/cychu42) | https://dev.to/cychu42
+| Taimoor Dawami | [SerpentBytes](https://github.com/SerpentBytes) | https://dev.to/tdaw
