@@ -13,3 +13,4 @@
 | Alexander Samaniego | [alexsam29](https://github.com/alexsam29) | https://dev.to/alexsam29
 | Jordan Efraty | [jefraty](https://github.com/jefraty) | https://dev.to/jefraty
 | Adi Ekrony | [Aekrony](https://github.com/Aekrony) | https://dev.to/aekrony
+| Mitch Gregoris | [gregoris-io] (https://github.com/gregoris-io) | https://gregoris.io/
