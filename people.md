@@ -12,3 +12,4 @@
 | Wonkeun No | [Genne23v](https://github.com/Genne23v) | https://dev.to/Genne23v
 | Alexander Samaniego | [alexsam29](https://github.com/alexsam29) | https://dev.to/alexsam29
 | Jordan Efraty | [jefraty](https://github.com/jefraty) | https://dev.to/jefraty
+| Adi Ekrony | [Aekrony](https://github.com/Aekrony) | https://dev.to/aekrony
