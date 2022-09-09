@@ -9,3 +9,4 @@
 | Artem Tanyhin | [devils2ndself](https://github.com/devils2ndself) | https://dev.to/devils2ndself |
 | Mario Leonardo | [Ririio](https://github.com/Ririio) | https://dev.to/ririio |
 | Denes Adam Dolhay | [dadolhay](https://github.com/dadolhay) | https://dev.to/dadolhay |
+| Wonkeun No | [Genne23v](https://github.com/Genne23v) | https://dev.to/Genne23v
