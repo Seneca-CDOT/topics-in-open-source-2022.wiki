@@ -16,3 +16,4 @@
 | Mitch Gregoris | [gregoris-io](https://github.com/gregoris-io) | https://gregoris.io/
 | Chen-Yuan Chu | [cychu42](https://github.com/cychu42) | https://dev.to/cychu42
 | Taimoor Dawami | [SerpentBytes](https://github.com/SerpentBytes) | https://dev.to/tdaw
+| Eakampreet Singh | [Eakam1007](https://github.com/Eakam1007) | https://dev.to/eakam |
