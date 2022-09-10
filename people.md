@@ -19,3 +19,4 @@
 | Eakampreet Singh | [Eakam1007](https://github.com/Eakam1007) | https://dev.to/eakam |
 | Samina Rahman Purba | [saminarp](https://github.com/saminarp) | https://dev.to/saminarp |
 | Arhchuthan Baskarasingham | [abaskarasingham](https://github.com/abaskarasingham) | https://dev.to/abaskarasingham |
+| Angelique Agullano | [aagullano](https://github.com/aagullano) | https://dev.to/aagullano |
