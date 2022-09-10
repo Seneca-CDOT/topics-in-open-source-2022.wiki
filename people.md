@@ -20,3 +20,4 @@
 | Samina Rahman Purba | [saminarp](https://github.com/saminarp) | https://dev.to/saminarp |
 | Arhchuthan Baskarasingham | [abaskarasingham](https://github.com/abaskarasingham) | https://dev.to/abaskarasingham |
 | Angelique Agullano | [aagullano](https://github.com/aagullano) | https://dev.to/aagullano |
+| Arryell Parris | [a-aparris21](https://github.com/a-parris21) | https://dev.to/aparris21 |
