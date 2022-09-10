@@ -22,3 +22,4 @@
 | Angelique Agullano | [aagullano](https://github.com/aagullano) | https://dev.to/aagullano |
 | Arryell Parris | [a-aparris21](https://github.com/a-parris21) | https://dev.to/aparris21 |
 | Anshul Gandhi | [anshul137](https://github.com/anshul137) | https://dev.to/anshul137 |
+| Rohan Kaicker | [rokaicker](https://github.com/rokaicker) | https://dev.to/rokaicker |
