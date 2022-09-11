@@ -150,3 +150,4 @@ When you have completed all the requirements above, please add your details to t
 |-------------------|----------------------------|--------------------------------------|-----------------------------------|------------|      
 | Your Name         | https://example.com/blog/1 | https://github.com/example/tool-name | https://generated-site.com/sample | JavaScript |
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-release-01-1nd4 | https://github.com/dadolhay/dadolhay-ssg | http://denke.hu/osd600r1/ | JavaScript |
+| Rohan Kaicker     | https://dev.to/rokaicker/osd600-blog-2-release-01-36g0 | https://github.com/rokaicker/StaticSiteGenerator | https://rohan-ssg-example.vercel.app/ | JavaScript |
