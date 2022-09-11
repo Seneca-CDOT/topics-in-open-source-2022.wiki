@@ -25,4 +25,4 @@
 | Rohan Kaicker | [rokaicker](https://github.com/rokaicker) | https://dev.to/rokaicker |
 | Maxim Nosov | [mnosov](https://github.com/mnosov622) | https://dev.to/mnosov622 |
 | Alan Sciulli | [asciulli2](https://github.com/asciulli2) | https://dev.to/asciulli2 |
-| Ivan Gabrovsky | [IvaniGabrovsky](https://github.com/IvaniGabrovsky) | https://blogforwebdevelopment.blogspot.com/2022/09/about-me.html |
+| Ivan Gabrovsky | [IvaniGabrovsky](https://github.com/IvaniGabrovsky) | https://blogforwebdevelopment.blogspot.com |
