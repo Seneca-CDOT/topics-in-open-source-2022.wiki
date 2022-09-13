@@ -152,3 +152,4 @@ When you have completed all the requirements above, please add your details to t
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-release-01-1nd4 | https://github.com/dadolhay/dadolhay-ssg | http://denke.hu/osd600r1/ | JavaScript |
 | Rohan Kaicker     | https://dev.to/rokaicker/osd600-blog-2-release-01-36g0 | https://github.com/rokaicker/StaticSiteGenerator | https://rohan-ssg-example.vercel.app/ | JavaScript |
 | Rudy Chung        | https://dev.to/rudychung/how-the-sausage-gets-made-28h3 | https://github.com/rudychung/SauSaGe | https://rudychung.github.io/SauSaGe/ | C++ |
+| Mario Leonardo | https://dev.to/ririio/open-source-development-release-01-2371 | https://github.com/Ririio/ririio-ssg | https://ririio.github.io/ririio-ssg/ | JavaScript
