@@ -153,3 +153,4 @@ When you have completed all the requirements above, please add your details to t
 | Rohan Kaicker     | https://dev.to/rokaicker/osd600-blog-2-release-01-36g0 | https://github.com/rokaicker/StaticSiteGenerator | https://rohan-ssg-example.vercel.app/ | JavaScript |
 | Rudy Chung        | https://dev.to/rudychung/how-the-sausage-gets-made-28h3 | https://github.com/rudychung/SauSaGe | https://rudychung.github.io/SauSaGe/ | C++ |
 | Mario Leonardo | https://dev.to/ririio/open-source-development-release-01-2371 | https://github.com/Ririio/ririio-ssg | https://ririio.github.io/ririio-ssg/ | JavaScript
+| Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/my-button-ssg-3e4g | https://github.com/LostButton/my-button-ssg | https://my-button-ssg.vercel.app/  | JavaScript | 
