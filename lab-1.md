@@ -112,4 +112,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 
 | Name          | Blog Post (URL)         | Repo you Reviewed (URL) | Your Repo (URL) | Name of Student Who Reviewed Your Repo |
 |---------------|-------------------------|-------------------|-------------------|-----------------------|      
-|Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
+| Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
+| Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab1-2pm1 | https://github.com/Ririio/ririio-ssg | https://github.com/dadolhay/dadolhay-ssg | Mario Leonardo |
