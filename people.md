@@ -26,3 +26,4 @@
 | Maxim Nosov | [mnosov](https://github.com/mnosov622) | https://dev.to/mnosov622 |
 | Alan Sciulli | [asciulli2](https://github.com/asciulli2) | https://dev.to/asciulli2 |
 | Ivan Gabrovsky | [IvaniGabrovsky](https://github.com/IvaniGabrovsky) | https://blogforwebdevelopment.blogspot.com |
+| Tymur Levtsun | [myrfion](https://github.com/Myrfion) | https://dev.to/myrfion |
