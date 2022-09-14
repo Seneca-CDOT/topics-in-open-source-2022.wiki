@@ -15,5 +15,5 @@
 
 * Watch the Video lectures
 * Do the Readings
-* Read through [[Release 0.2|release-0.2]], sign-up for [Hacktoberfest](https://hacktoberfest.digitalocean.com), and start looking for projects and issues for Saturday Oct 1st
+* Read through [[Release 0.2|release-0.2]], sign-up for [Hacktoberfest](https://hacktoberfest.com/), and start looking for projects and issues for Saturday Oct 1st
 * Complete [[Lab 3|lab-3]] before Friday at midnight
