@@ -155,4 +155,4 @@ When you have completed all the requirements above, please add your details to t
 | Mario Leonardo | https://dev.to/ririio/open-source-development-release-01-2371 | https://github.com/Ririio/ririio-ssg | https://ririio.github.io/ririio-ssg/ | JavaScript
 | Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/my-button-ssg-3e4g | https://github.com/LostButton/my-button-ssg | https://my-button-ssg.vercel.app/  | JavaScript | 
 | Neil An | https://dev.to/neilan99/creating-my-static-site-generator-2a7g | https://github.com/NeilAn99/nan1-ssg | https://neilan99.github.io/ | JavaScript |
-| Wonkeun No | https://dev.to/genne23v/openssg-static-site-generator-55fb | https://github.com/Genne23v/wk-ssg | http://127.0.0.1:5500/temp/index.html | Java |
+| Wonkeun No | https://dev.to/genne23v/openssg-static-site-generator-55fb | https://github.com/Genne23v/wk-ssg | https://genne23v.github.io/sherlock-homes-selected-stories/ | Java |
