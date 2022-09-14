@@ -8,7 +8,7 @@ Monday October 31 by Midnight, with **weekly** blog posts and updates to the wik
 
 This second release is meant to get you contributing to real open source projects, furthering your git, GitHub, and open source experience.
 
-For the month of October, we will be participating in [Hacktoberfest](https://hacktoberfest.digitalocean.com/), a yearly event to encourage new people to get involved in the open source community.
+For the month of October, we will be participating in [Hacktoberfest](https://hacktoberfest.com/), a yearly event to encourage new people to get involved in the open source community.
 
 I have created a [video to discuss Hacktoberfest and this release in more detail](https://www.youtube.com/watch?v=HvRUFzIT2jY), which you are encouraged to watch before you begin.
 
@@ -24,9 +24,9 @@ This release will also help you to continue to develop your blogging skills, and
 
 ## Hacktoberfest
 
-Start by registering with your GitHub info on the [Hacktoberfest web page](https://hacktoberfest.digitalocean.com/).  You might also want to join the [Hacktoberfest Discord server](https://discord.gg/hacktoberfest), in order to get help or find interesting projects.
+Start by registering with your GitHub info on the [Hacktoberfest web page](https://hacktoberfest.com/).  You might also want to join the [Hacktoberfest Discord server](https://discord.gg/hacktoberfest), in order to get help or find interesting projects.
 
-You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs must be completed by Monday Oct 31, and you are asked to work on **3 separate repos/projects** (i.e., you can't do all 4 PRs in one project).  You will also be required to **blog each week about your progress** (see below).  The complete list of rules for Hacktoberfest are [here](https://hacktoberfest.digitalocean.com/resources/participation).
+You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs must be completed by Monday Oct 31, and you are asked to work on **3 separate repos/projects** (i.e., you can't do all 4 PRs in one project).  You will also be required to **blog each week about your progress** (see below).  The complete list of rules for Hacktoberfest are [here](https://hacktoberfest.com/participation).
 
 You are expected to make **steady progress** through your 4 pull requests.  That is, each one should build on the previous one in some way.  You can't, for example, fix 4 spelling mistakes in a single project.  Rather, use each pull request as an opportunity to try something new, and to push yourself a little bit further.  Your 4th PR should be more complex and larger than your first.
 
