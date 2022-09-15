@@ -24,7 +24,6 @@
 | Anshul Gandhi | [anshul137](https://github.com/anshul137) | https://dev.to/anshul137 |
 | Rohan Kaicker | [rokaicker](https://github.com/rokaicker) | https://dev.to/rokaicker |
 | Maxim Nosov | [mnosov](https://github.com/mnosov622) | https://dev.to/mnosov622 |
-| Alan Sciulli | [asciulli2](https://github.com/asciulli2) | https://dev.to/asciulli2 |
 | Ivan Gabrovsky | [IvaniGabrovsky](https://github.com/IvaniGabrovsky) | https://blogforwebdevelopment.blogspot.com |
 | Tymur Levtsun | [myrfion](https://github.com/Myrfion) | https://dev.to/myrfion |
 | Piotr Drozd | [P-DR0ZD](https://github.com/P-DR0ZD) | https://dev.to/pdr0zd |
