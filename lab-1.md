@@ -121,3 +121,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Mario Leonardo | https://dev.to/ririio/how-it-felt-to-review-someones-code-1dnj |  https://github.com/dadolhay/dadolhay-ssg | https://github.com/Ririio/ririio-ssg | Denes Adam Dolhay |
 | Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/open-source-basics-3g5 | https://github.com/Genne23v/wk-ssg |  https://github.com/LostButton/my-button-ssg| Wonkeun No |
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-1-1636 | https://github.com/alexsam29/ssg-cli-tool | https://github.com/rudychung/SauSaGe | Alexander Samaniego |
+| Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-1-code-review-33bn | https://github.com/rudychung/SauSaGe | https://github.com/alexsam29/ssg-cli-tool | Rudy Chung |
