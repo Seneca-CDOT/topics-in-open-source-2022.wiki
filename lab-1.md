@@ -116,3 +116,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab1-2pm1 | https://github.com/Ririio/ririio-ssg | https://github.com/dadolhay/dadolhay-ssg | Mario Leonardo |
 | Neil An | https://dev.to/neilan99/working-with-a-partner-on-my-ssg-3j3j | https://github.com/rokaicker/StaticSiteGenerator | https://github.com/NeilAn99/nan1-ssg | Rohan Kaicker |
 | Rohan Kaicker | https://dev.to/rokaicker/osd600-blog-3-lab-1-12l5| https://github.com/NeilAn99/nan1-ssg  | https://github.com/rokaicker/StaticSiteGenerator | Neil An | 
+| Piotr Drozd | https://dev.to/pdr0zd/open-source-lab-1-4p57 | https://github.com/liutng/SSGifier  | https://github.com/P-DR0ZD/pdrozd-ssg | Tong Liu | 
