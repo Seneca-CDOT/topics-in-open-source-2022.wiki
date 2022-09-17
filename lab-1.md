@@ -131,4 +131,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Eakampreet Singh | https://dev.to/eakam/osd600-lab-1-working-with-a-partner-to-review-an-ssg-51bp | https://github.com/devils2ndself/SSGo | https://github.com/Eakam1007/rost_gen | Artem Tanyhin |
 Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-16p1 | https://github.com/sfrunza13/SiteGenerationTool  | https://github.com/mnosov622/simple-ssg1 | Stefan Frunza
 | Anshul Gandhi | https://dev.to/anshul137/dsp-909-open-source-lab1-1e2o | https://github.com/a-parris21/ap21-ssg  | https://github.com/anshul137/ag-ssg | Arryell Parris |
+| Tymur Levtsun | https://dev.to/myrfion/izyum-not-only-a-wonderful-city-but-also-a-nice-ssg-tool-1ob3 | https://github.com/SerpentBytes/siteit  | https://github.com/Myrfion/izyum | Taimoor Dawami |
 
