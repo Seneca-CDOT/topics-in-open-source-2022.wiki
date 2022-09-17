@@ -127,3 +127,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Stefan Frunza | https://dev.to/sfrunza13/collaborating-1mno | https://github.com/mnosov622/simple-ssg1 | https://github.com/sfrunza13/SiteGenerationTool | Maxim & Ivan Gabrovsky |
 | Batuhan Ipci | https://dev.to/batunpc/palpatine-and-rwar-4c3 | https://github.com/saminarp/rwar | https://github.com/batunpc/palpatine | Samina Rahman Purba |
 | Artem Tanyhin | https://dev.to/devils2ndself/sharing-is-key-in-open-source-g1i | https://github.com/Eakam1007/rost_gen | https://github.com/devils2ndself/SSGo | Eakampreet Singh |
+| Eakampreet Singh | https://dev.to/eakam/osd600-lab-1-working-with-a-partner-to-review-an-ssg-51bp | https://github.com/devils2ndself/SSGo | https://github.com/Eakam1007/rost_gen | Artem Tanyhin |
