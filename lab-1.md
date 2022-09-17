@@ -126,6 +126,7 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Chen-Yuan Chu | https://dev.to/cychu42/the-experience-of-debugging-a-project-6f7 | https://github.com/SerpentBytes/siteit | https://github.com/cychu42/staticSiteCon | Taimoor Dawami | 
 | Stefan Frunza | https://dev.to/sfrunza13/collaborating-1mno | https://github.com/mnosov622/simple-ssg1 | https://github.com/sfrunza13/SiteGenerationTool | Maxim Nosov & Ivan Gabrovsky |
 | Batuhan Ipci | https://dev.to/batunpc/palpatine-and-rwar-4c3 | https://github.com/saminarp/rwar | https://github.com/batunpc/palpatine | Samina Rahman Purba |
+| Samina Rahman Purba | https://dev.to/saminarp/filing-issues-on-github-1jf6 | https://github.com/batunpc/palpatine | https://github.com/saminarp/rwar | Batuhan Ipci |
 | Artem Tanyhin | https://dev.to/devils2ndself/sharing-is-key-in-open-source-g1i | https://github.com/Eakam1007/rost_gen | https://github.com/devils2ndself/SSGo | Eakampreet Singh |
 | Eakampreet Singh | https://dev.to/eakam/osd600-lab-1-working-with-a-partner-to-review-an-ssg-51bp | https://github.com/devils2ndself/SSGo | https://github.com/Eakam1007/rost_gen | Artem Tanyhin |
 Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-16p1 | https://github.com/sfrunza13/SiteGenerationTool  | https://github.com/mnosov622/simple-ssg1 | Stefan Frunza
