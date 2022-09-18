@@ -159,3 +159,4 @@ When you have completed all the requirements above, please add your details to t
 | Chen-Yuan Chu | https://dev.to/cychu42/project-static-site-generator-9l6 | https://github.com/cychu42/staticSiteCon | https://cychu42.github.io/ | JavaScript |
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-ssg-release-01-5ha4 | https://github.com/alexsam29/ssg-cli-tool | https://alexsam29.github.io/ssg-cli-tool/ | JavaScript |
 | Artem Tanyhin | https://dev.to/devils2ndself/static-site-generator-with-go-ssgo-3da8 | https://github.com/devils2ndself/SSGo | https://devils2ndself.github.io/SSGo/ | Go |
+| Stefan Frunza | https://dev.to/sfrunza13/static-site-gen-3fel | https://github.com/sfrunza13/SiteGenerationTool | https://dashing-bienenstitch-9a5f7c.netlify.app/ | Python |
