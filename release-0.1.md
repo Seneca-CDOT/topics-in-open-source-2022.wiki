@@ -160,3 +160,4 @@ When you have completed all the requirements above, please add your details to t
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-ssg-release-01-5ha4 | https://github.com/alexsam29/ssg-cli-tool | https://alexsam29.github.io/ssg-cli-tool/ | JavaScript |
 | Artem Tanyhin | https://dev.to/devils2ndself/static-site-generator-with-go-ssgo-3da8 | https://github.com/devils2ndself/SSGo | https://devils2ndself.github.io/SSGo/ | Go |
 | Stefan Frunza | https://dev.to/sfrunza13/static-site-gen-3fel | https://github.com/sfrunza13/SiteGenerationTool | https://dashing-bienenstitch-9a5f7c.netlify.app/ | Python |
+| Piotr Drozd | https://dev.to/pdr0zd/piotr-drozd-open-source-release-01-3eig | https://github.com/P-DR0ZD/pdrozd-ssg | https://p-dr0zd.github.io/pdrozd/ | Python |
