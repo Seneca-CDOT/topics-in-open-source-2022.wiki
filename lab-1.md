@@ -133,4 +133,4 @@ Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-16p1 |
 | Anshul Gandhi | https://dev.to/anshul137/dsp-909-open-source-lab1-1e2o | https://github.com/a-parris21/ap21-ssg  | https://github.com/anshul137/ag-ssg | Arryell Parris | https://dev.to/aparris21/progress-on-release-01-2f5m | https://github.com/anshul137/ag-ssg/ | https://github.com/a-parris21/ap21-ssg | Anshul Gandhi |
 | Tymur Levtsun | https://dev.to/myrfion/izyum-not-only-a-wonderful-city-but-also-a-nice-ssg-tool-1ob3 | https://github.com/SerpentBytes/siteit  | https://github.com/Myrfion/izyum | Taimoor Dawami |
 | Taimoor Dawami | https://dev.to/tdaw/siteit-can-turn-your-txt-files-into-html-3119 | https://github.com/cychu42/staticSiteCon https://github.com/Myrfion/izyum |https://github.com/SerpentBytes/siteit| Chen-Yuan Chu, Tymur Levtsun |
-| Ivan Gabrovsky | https://github.com/IvaniGabrovsky/text-ssg-tool | https://github.com/sfrunza13/SiteGenerationTool | Stefan Frunza, Taimoor Dawami |
+| Ivan Gabrovsky | https://github.com/sfrunza13/SiteGenerationTool | https://github.com/IvaniGabrovsky/text-ssg-tool | | Stefan Frunza, Taimoor Dawami |
