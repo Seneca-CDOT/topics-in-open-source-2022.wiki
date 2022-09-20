@@ -167,4 +167,4 @@ When you have completed all the requirements above, please add your details to t
 | Eakampreet Singh| https://dev.to/eakam/rostgen-a-simple-static-site-generator-22pe | https://github.com/Eakam1007/rost_gen | https://eakam1007.github.io/rost_gen/ | Rust |
 | Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-5f0a | https://github.com/mnosov622/simple-ssg1 | https://simple-ssg1.vercel.app/ | Node JS
 | Anshul Gandhi | https://dev.to/anshul137/dps909-blog-static-site-generator-ag-ssg-release-01-25ln | https://github.com/anshul137/ag-ssg | https://anshul137.github.io/ag-ssg/ | Java Script
-
+| Taimoor Dawami | https://dev.to/tdaw/osd600-siteit-is-not-a-citation-tool-5cc9 | https://github.com/SerpentBytes/siteit | https://siteit.vercel.app | Node JS |
