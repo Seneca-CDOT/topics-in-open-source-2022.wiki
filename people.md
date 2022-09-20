@@ -28,3 +28,4 @@
 | Tymur Levtsun | [myrfion](https://github.com/Myrfion) | https://dev.to/myrfion |
 | Piotr Drozd | [P-DR0ZD](https://github.com/P-DR0ZD) | https://dev.to/pdr0zd |
 | Tong Liu |  [liutng](https://github.com/liutng) | https://dev.to/liutng |
+| Gulnur Baimukhambetova |  [gulyapulya](https://github.com/gulyapulya) | https://dev.to/gulyapulya |
