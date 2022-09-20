@@ -161,7 +161,7 @@ When you have completed all the requirements above, please add your details to t
 | Artem Tanyhin | https://dev.to/devils2ndself/static-site-generator-with-go-ssgo-3da8 | https://github.com/devils2ndself/SSGo | https://devils2ndself.github.io/SSGo/ | Go |
 | Stefan Frunza | https://dev.to/sfrunza13/static-site-gen-3fel | https://github.com/sfrunza13/SiteGenerationTool | https://dashing-bienenstitch-9a5f7c.netlify.app/ | Python |
 | Piotr Drozd | https://dev.to/pdr0zd/piotr-drozd-open-source-release-01-3eig | https://github.com/P-DR0ZD/pdrozd-ssg | https://p-dr0zd.github.io/pdrozd/ | Python |
-|Tong Liu | https://dev.to/liutng/release01-review-4lbl | https://github.com/P-DR0ZD/pdrozd-ssg | https://tongluis.ml/ | C++ |
+|Tong Liu | https://dev.to/liutng/release01-review-4lbl | https://github.com/liutng/SSGifier | https://tongluis.ml/ | C++ |
 | Batuhan Ipci | https://dev.to/batunpc/palpatine-release10-350g | https://github.com/batunpc/palpatine | https://emperor-palpatine.netlify.app/ | C++ |
 | Tymur Levtsun | https://dev.to/myrfion/izyum-not-only-a-wonderful-city-but-also-a-nice-ssg-tool-1ob3 | https://github.com/Myrfion/izyum | https://myrfion.github.io/izyum/ | JavaScript |
 | Samina Rahman Purba | https://dev.to/saminarp/rwar-a-simple-static-site-generator-2b5a | https://github.com/saminarp/rwar | https://rwarr.netlify.app | Python |
