@@ -127,6 +127,6 @@ When you have completed all the requirements above, please add your details to t
 | Example Name   | [Post Name](https://example.com/blog/1) | [Tool Name, PR6](https://github.com/example/tool-name/pulls/6) | [Tool Name, PR8](https://github.com/example2/another-tool-name/pulls/8) |
 | Denes Adam Dolhay | [Lab2](https://dev.to/dadolhay/osd600-lab2-3583) | [ririio-ssg Pull10](https://github.com/Ririio/ririio-ssg/pull/10) | [dadolhay-ssg Pull7](https://github.com/dadolhay/dadolhay-ssg/pull/7) |
 | Tong Liu   | [Reflect on Lab 2.](https://dev.to/liutng/reflect-on-lab-2-pdd) | [pdrozd-ssg, PR7](https://github.com/P-DR0ZD/pdrozd-ssg/pull/7) | [SSGifier, PR6](https://github.com/liutng/SSGifier/pull/6) |
-| Artem Tanyhin | [Contributing is fun!](https://dev.to/devils2ndself/contributing-is-fun-31k1) | [rudychung, PR10](https://github.com/rudychung/SauSaGe/pull/10) |  |
+| Artem Tanyhin | [Contributing is fun!](https://dev.to/devils2ndself/contributing-is-fun-31k1) | [rudychung, PR10](https://github.com/rudychung/SauSaGe/pull/10) | [devils2ndself, PR9](https://github.com/devils2ndself/SSGo/pull/9) |
 | Wonkeun No | [Also First Time I Work on Someone's Code](https://dev.to/genne23v/also-first-time-i-work-on-someones-code-f6m) | https://github.com/rokaicker/StaticSiteGenerator/pull/12 | |
 | Mario Leonardo | [Thoughts on working on some else's code](https://dev.to/ririio/thoughts-on-working-on-some-elses-code-mja) | [dadolhay-ssg, PR07](https://github.com/dadolhay/dadolhay-ssg/pull/7) | [ririio-ssg, PR10](https://github.com/Ririio/ririio-ssg/pull/10) |
