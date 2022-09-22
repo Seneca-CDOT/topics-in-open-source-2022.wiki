@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Denes Adam Dolhay | [Lab2](https://dev.to/dadolhay/osd600-lab2-3583) | [ririio-ssg Pull10](https://github.com/Ririio/ririio-ssg/pull/10) | [dadolhay-ssg Pull7](https://github.com/dadolhay/dadolhay-ssg/pull/7) |
 | Tong Liu   | [Reflect on Lab 2.](https://dev.to/liutng/reflect-on-lab-2-pdd) | [pdrozd-ssg, PR7](https://github.com/P-DR0ZD/pdrozd-ssg/pull/7) | [SSGifier, PR6](https://github.com/liutng/SSGifier/pull/6) |
 | Artem Tanyhin | [Contributing is fun!](https://dev.to/devils2ndself/contributing-is-fun-31k1) | [rudychung, PR10](https://github.com/rudychung/SauSaGe/pull/10) |  |
+| Wonkeun No | [Also First Time I Work on Someone's Code](https://dev.to/genne23v/also-first-time-i-work-on-someones-code-f6m) | https://github.com/rokaicker/StaticSiteGenerator/pull/12 | |
