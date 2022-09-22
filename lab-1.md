@@ -130,7 +130,8 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Artem Tanyhin | https://dev.to/devils2ndself/sharing-is-key-in-open-source-g1i | https://github.com/Eakam1007/rost_gen | https://github.com/devils2ndself/SSGo | Eakampreet Singh |
 | Eakampreet Singh | https://dev.to/eakam/osd600-lab-1-working-with-a-partner-to-review-an-ssg-51bp | https://github.com/devils2ndself/SSGo | https://github.com/Eakam1007/rost_gen | Artem Tanyhin |
 Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-16p1 | https://github.com/sfrunza13/SiteGenerationTool  | https://github.com/mnosov622/simple-ssg1 | Stefan Frunza
-| Anshul Gandhi | https://dev.to/anshul137/dsp-909-open-source-lab1-1e2o | https://github.com/a-parris21/ap21-ssg  | https://github.com/anshul137/ag-ssg | Arryell Parris | https://dev.to/aparris21/progress-on-release-01-2f5m | https://github.com/anshul137/ag-ssg/ | https://github.com/a-parris21/ap21-ssg | Anshul Gandhi |
+| Anshul Gandhi | https://dev.to/anshul137/dsp-909-open-source-lab1-1e2o | https://github.com/a-parris21/ap21-ssg  | https://github.com/anshul137/ag-ssg
+| Arryell Parris | https://dev.to/aparris21/progress-on-release-01-2f5m | https://github.com/anshul137/ag-ssg/ | https://github.com/a-parris21/ap21-ssg | Anshul Gandhi |
 | Tymur Levtsun | https://dev.to/myrfion/izyum-not-only-a-wonderful-city-but-also-a-nice-ssg-tool-1ob3 | https://github.com/SerpentBytes/siteit  | https://github.com/Myrfion/izyum | Taimoor Dawami |
 | Taimoor Dawami | https://dev.to/tdaw/siteit-can-turn-your-txt-files-into-html-3119 | https://github.com/cychu42/staticSiteCon https://github.com/Myrfion/izyum |https://github.com/SerpentBytes/siteit| Chen-Yuan Chu, Tymur Levtsun |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/09/lab-1-blog.html | https://github.com/sfrunza13/SiteGenerationTool | https://github.com/IvaniGabrovsky/text-ssg-tool | Stefan Frunza, Taimoor Dawami |
