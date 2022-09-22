@@ -126,3 +126,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|----------------------------|---------------|----------------------------------|
 | Example Name   | [Post Name](https://example.com/blog/1) | [Tool Name, PR6](https://github.com/example/tool-name/pulls/6) | [Tool Name, PR8](https://github.com/example2/another-tool-name/pulls/8) |
 | Denes Adam Dolhay | [Lab2](https://dev.to/dadolhay/osd600-lab2-3583) | [ririio-ssg Pull10](https://github.com/Ririio/ririio-ssg/pull/10) | [dadolhay-ssg Pull7](https://github.com/dadolhay/dadolhay-ssg/pull/7) |
+| Tong Liu   | [Reflect on Lab 2.](https://dev.to/liutng/reflect-on-lab-2-pdd) | [pdrozd-ssg, PR7](https://github.com/P-DR0ZD/pdrozd-ssg/pull/7) | [SSGifier, PR6](https://github.com/liutng/SSGifier/pull/6) |
