@@ -129,4 +129,4 @@ When you have completed all the requirements above, please add your details to t
 | Tong Liu   | [Reflect on Lab 2.](https://dev.to/liutng/reflect-on-lab-2-pdd) | [pdrozd-ssg, PR7](https://github.com/P-DR0ZD/pdrozd-ssg/pull/7) | [SSGifier, PR6](https://github.com/liutng/SSGifier/pull/6) |
 | Artem Tanyhin | [Contributing is fun!](https://dev.to/devils2ndself/contributing-is-fun-31k1) | [rudychung, PR10](https://github.com/rudychung/SauSaGe/pull/10) |  |
 | Wonkeun No | [Also First Time I Work on Someone's Code](https://dev.to/genne23v/also-first-time-i-work-on-someones-code-f6m) | https://github.com/rokaicker/StaticSiteGenerator/pull/12 | |
-| Mario Leonardo | [[Thoughts on working on some else's code](https://dev.to/ririio/thoughts-on-working-on-some-elses-code-mja) | (https://github.com/dadolhay/dadolhay-ssg) | https://github.com/Ririio/ririio-ssg/pull/10 |
+| Mario Leonardo | [Thoughts on working on some else's code](https://dev.to/ririio/thoughts-on-working-on-some-elses-code-mja) | https://github.com/dadolhay/dadolhay-ssg | https://github.com/Ririio/ririio-ssg/pull/10 |
