@@ -136,3 +136,5 @@ When you have completed all the requirements above, please add your details to t
 | Neil An | [Contributing to another SSG project](https://dev.to/neilan99/contributing-to-another-ssg-project-5fif) | [StaticSiteGenerator, PR9](https://github.com/rokaicker/StaticSiteGenerator/pull/9) | [nan1-ssg, PR7](https://github.com/NeilAn99/nan1-ssg/pull/7)
 | Rohan Kaicker | [OSD600 Blog #4 - Lab 2](https://dev.to/rokaicker/osd600-blog-4-lab-2-1302) | [nan1-ssg, PR7](https://github.com/NeilAn99/nan1-ssg/pull/7) | [rohan-ssg, PR9](https://github.com/rokaicker/StaticSiteGenerator/pull/9), [rohan-ssg, PR12](https://github.com/rokaicker/StaticSiteGenerator/pull/12)
 | Piotr Drozd | [Lab 2 Blog](https://dev.to/pdr0zd/open-source-lab-2-4i2h) | [My Pull Request](https://github.com/liutng/SSGifier/pull/9) | [Tong's Request](https://github.com/P-DR0ZD/pdrozd-ssg/pull/9)
+| Batuhan Ipci | [palpatine received its first PR](https://dev.to/batunpc/palpatine-received-its-first-pull-request-532a) | [rwar, PR#8](https://github.com/saminarp/rwar/pull/8) | [palpatine,  PR#7](https://github.com/batunpc/palpatine/pull/7)
+
