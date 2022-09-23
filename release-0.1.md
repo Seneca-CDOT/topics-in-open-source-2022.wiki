@@ -169,5 +169,5 @@ When you have completed all the requirements above, please add your details to t
 | Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-5f0a | https://github.com/mnosov622/simple-ssg1 | https://simple-ssg1.vercel.app/ | Javascript
 | Anshul Gandhi | https://dev.to/anshul137/dps909-blog-static-site-generator-ag-ssg-release-01-25ln | https://github.com/anshul137/ag-ssg | https://anshul137.github.io/ag-ssg/ | Java Script
 | Taimoor Dawami | https://dev.to/tdaw/osd600-siteit-is-not-a-citation-tool-5cc9 | https://github.com/SerpentBytes/siteit | https://siteit.vercel.app | JavaScript |
-| Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/09/lab-1-blog.html | https://github.com/IvaniGabrovsky/text-ssg-tool | https://text-ssg-tool.vercel.app/ | JavaScript |
+| Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/09/lab-1-blog.html | https://ivan-text-ssg-tool.netlify.app/ | https://text-ssg-tool.vercel.app/ | JavaScript |
 | Arryell Parris | https://dev.to/aparris21/progress-on-release-01-2f5m | https://github.com/a-parris21/ap21-ssg |  | JavaScript |
