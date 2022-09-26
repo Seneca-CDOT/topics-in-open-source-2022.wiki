@@ -121,4 +121,5 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Issues URLs | Merge Commit URLs |
 |---------------|-------------------------|---------------|-------------------------------|
-|Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10), [11](https://github.com/example/tool-name/issues/11) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca), 
+|Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10), [11](https://github.com/example/tool-name/issues/11) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca),|
+| Piotr Drozd | https://dev.to/pdr0zd/open-source-lab-3-4ja4 | [10](https://github.com/P-DR0ZD/pdrozd-ssg/issues/10), [11](https://github.com/P-DR0ZD/pdrozd-ssg/issues/11) | [d13009a](https://github.com/P-DR0ZD/pdrozd-ssg/commit/d13009af5e1b1f691f4ea899442f4e87c20cd781), [3c86e7e](https://github.com/P-DR0ZD/pdrozd-ssg/commit/3c86e7efffb3627dc9f4ec0842005b974aa255c9)| 
