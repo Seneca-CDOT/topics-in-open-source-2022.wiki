@@ -171,3 +171,4 @@ When you have completed all the requirements above, please add your details to t
 | Taimoor Dawami | https://dev.to/tdaw/osd600-siteit-is-not-a-citation-tool-5cc9 | https://github.com/SerpentBytes/siteit | https://siteit.vercel.app | JavaScript |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/09/lab-1-blog.html | https://github.com/IvaniGabrovsky/text-ssg-tool | https://ivan-text-ssg-tool.netlify.app/ | JavaScript |
 | Arryell Parris | https://dev.to/aparris21/progress-on-release-01-2f5m | https://github.com/a-parris21/ap21-ssg |  | JavaScript |
+| Gulnur Baimukhambetova | https://dev.to/gulyapulya/my-first-command-line-tool-310i | https://github.com/gulyapulya/SSGulnur | https://ssg-gulnur-sample.vercel.app | JavaScript |
