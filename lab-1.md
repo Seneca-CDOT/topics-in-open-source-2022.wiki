@@ -135,3 +135,4 @@ Maxim Nosov | https://dev.to/mnosov622/open-source-development-release-01-16p1 |
 | Tymur Levtsun | https://dev.to/myrfion/izyum-not-only-a-wonderful-city-but-also-a-nice-ssg-tool-1ob3 | https://github.com/SerpentBytes/siteit  | https://github.com/Myrfion/izyum | Taimoor Dawami |
 | Taimoor Dawami | https://dev.to/tdaw/siteit-can-turn-your-txt-files-into-html-3119 | https://github.com/cychu42/staticSiteCon https://github.com/Myrfion/izyum |https://github.com/SerpentBytes/siteit| Chen-Yuan Chu, Tymur Levtsun |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/09/lab-1-blog.html | https://github.com/sfrunza13/SiteGenerationTool | https://github.com/IvaniGabrovsky/text-ssg-tool | Stefan Frunza, Taimoor Dawami |
+| Gulnur Baimukhambetova | https://dev.to/gulyapulya/my-first-code-review-and-issues-5i6 | https://github.com/rokaicker/StaticSiteGenerator | https://github.com/gulyapulya/SSGulnur | Rohan Kaicker |
