@@ -190,8 +190,8 @@ Write a blog post about the process of working on this new feature using remotes
 ## Submission
 
 When you have completed all the requirements above, please add your details to the table below.
-
 | Name          | Blog Post (URL)         | Issue URL     | PR URL | Merge Commit URL on upstream default branch |
 |---------------|-------------------------|---------------|--------|-----------------------|
 |Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10)| [12](https://github.com/owner/repo/pull/12) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)  |
 |Tong Liu|https://dev.to/liutng/reflect-for-lab-4-4dl4|[12](https://github.com/P-DR0ZD/pdrozd-ssg/issues/12)|[13](https://github.com/P-DR0ZD/pdrozd-ssg/pull/13)| [f336779](https://github.com/P-DR0ZD/pdrozd-ssg/commit/f3367796aabb416b625cf01951a95faef40929ff) |
+|Piotr Drozd |https://dev.to/pdr0zd/open-source-lab-4-227b |[Issue](https://github.com/liutng/SSGifier/issues/12) |[Pull Request](https://github.com/liutng/SSGifier/pull/13) |[d3d4f49](https://github.com/liutng/SSGifier/commit/d3d4f493401bb2bf1afd5587db53afac25680b58) |
