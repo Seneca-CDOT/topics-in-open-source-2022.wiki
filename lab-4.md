@@ -87,7 +87,7 @@ Here are some valid config files to try:
 
 ## Step 1. Pick a Repo to Work in and File an Issue
 
-You are asked to add this new config file feature to another student's SSG repo.  Pick a **new repo** from the [0.1 Submissions list](https://github.com/Seneca-CDOT/topics-in-open-source-2021/wiki/release-0.1#submission), ideally one that you haven't worked on before. You may NOT add it to your own repo. Only one student can add the feature per repo.
+You are asked to add this new config file feature to another student's SSG repo.  Pick a **new repo** from the [0.1 Submissions list](https://github.com/Seneca-CDOT/topics-in-open-source-2022/wiki/release-0.1#submission), ideally one that you haven't worked on before. You may NOT add it to your own repo. Only one student can add the feature per repo.
 
 Before you begin, check to see if an Issue is already filed for this feature.  If it is, move on to another repo. If not, file a new Issue, letting the owner know what you intend to do, and start talking to them about how you should do it via Slack or in comments in the Issue on GitHub.
 
