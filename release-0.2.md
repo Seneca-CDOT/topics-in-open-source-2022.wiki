@@ -166,3 +166,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+[mnosov622](https://github.com/mnosov622) - Maxim Nosov
+
+### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/3445#event-7520762264
+
+2.
+
+3.
+
+### Pull Requests 
+
+1. https://github.com/Seneca-CDOT/telescope/pull/3674
+
+
+### Blog Posts
+
+1. https://dev.to/mnosov622/first-contribution-to-a-project-3heh
+
