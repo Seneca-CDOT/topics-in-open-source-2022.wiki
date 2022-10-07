@@ -150,3 +150,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+***
+
+#### [gulyapulya](https://github.com/gulyapulya) - Gulnur Baimukhambetova
+
+##### Issues
+
+* https://github.com/tonybaloney/vscode-pets/issues/185
+
+##### Pull Requests
+
+1. https://github.com/tonybaloney/vscode-pets/pull/197
+
+##### Blog Posts
+
+1. https://dev.to/gulyapulya/my-first-hacktoberfest-14l8
+
+***
+
