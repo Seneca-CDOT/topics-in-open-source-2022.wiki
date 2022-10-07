@@ -150,8 +150,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-***
-
 #### [gulyapulya](https://github.com/gulyapulya) - Gulnur Baimukhambetova
 
 ##### Issues
