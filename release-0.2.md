@@ -170,7 +170,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/3445#event-7520762264
+1. https://github.com/Seneca-CDOT/telescope/issues/3445
 
 2.
 
