@@ -220,3 +220,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 4.
 
+#### [cychu42](https://github.com/cychu42) - Chen-Yuan Chu
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3686
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/3698
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. https://dev.to/cychu42/hacktoberfest-week-1-document-translation-18hh
+1. 
+1. 
+1. 
+1. 
+
+***
