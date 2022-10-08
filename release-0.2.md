@@ -185,3 +185,38 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/mnosov622/first-contribution-to-a-project-3heh
 
+***
+
+[alexsam29](https://github.com/alexsam29) - Alexander Samaniego
+
+### Issues
+
+1. https://github.com/AndrGab/medirepoWeb/issues/33
+
+2.
+
+3.
+
+4.
+
+### Pull Requests 
+
+1. https://github.com/AndrGab/medirepoWeb/pull/38
+
+2.
+
+3.
+
+4.
+
+
+### Blog Posts
+
+1. https://dev.to/alexsam29/hacktoberfest-week-1-first-pull-request-31ie
+
+2.
+
+3.
+
+4.
+
