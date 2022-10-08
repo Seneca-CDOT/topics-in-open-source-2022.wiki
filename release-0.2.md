@@ -273,3 +273,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. 
 
 ***
+
+#### [devils2ndself](https://github.com/devils2ndself) - Artem Tanyhin
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/3699
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/3701
+
+##### Blog Posts
+
+1. 
+
+***
