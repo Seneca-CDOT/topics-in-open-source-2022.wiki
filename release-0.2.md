@@ -289,3 +289,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. 
 
 ***
+#### [GitHubUserName](https://github.com/liutng) - Tong Liu
+
+##### Issues
+
+* https://github.com/EbookFoundation/free-programming-books/issues/7495
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/EbookFoundation/free-programming-books/pull/7494
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. https://dev.to/liutng/hi-there-hacktober-3lcc
+2.
+3.
+4.
+5.
+
+***
