@@ -346,3 +346,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-1-blog.html
 
 ***
+
+#### [rokaicker](https://github.com/rokaicker) - Rohan Kaicker
+
+##### Issues
+
+* https://github.com/whyboris/Video-Hub-App/issues/726
+
+##### Pull Requests
+
+1. https://github.com/whyboris/Video-Hub-App/pull/772
+
+##### Blog Posts
+
+1. https://dev.to/rokaicker/first-time-contributing-to-a-public-repo-hacktoberfest-week-1-3nee
+
+***
