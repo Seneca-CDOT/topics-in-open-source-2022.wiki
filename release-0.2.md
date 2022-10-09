@@ -327,6 +327,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/dadolhay/osd600-release-02-14-159b
 
 ***
