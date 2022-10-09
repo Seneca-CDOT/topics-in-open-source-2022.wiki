@@ -330,3 +330,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/dadolhay/osd600-release-02-14-159b
 
 ***
+
+#### [IvaniGabrovsky](https://github.com/IvaniGabrovsky) - Ivan Gabrovsky
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3697
+
+##### Pull Requests
+
+* https://github.com/Seneca-CDOT/telescope/pull/3700
+
+##### Blog Posts
+
+* https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-1-blog.html
+
+***
