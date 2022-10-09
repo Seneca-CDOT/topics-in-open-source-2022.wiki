@@ -314,3 +314,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 5.
 
 ***
+
+#### [dadolhay](https://github.com/dadolhay) - Denes Adam Dolhay
+
+##### Issues
+
+* https://github.com/openfoodfacts/hunger-games/issues/246
+
+##### Pull Requests
+
+1. https://github.com/openfoodfacts/hunger-games/pull/258
+
+##### Blog Posts
+
+1. 
+
+***
