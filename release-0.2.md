@@ -352,13 +352,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/whyboris/Video-Hub-App/issues/726
+*
+*
+*
 
 ##### Pull Requests
 
 1. https://github.com/whyboris/Video-Hub-App/pull/772
+2.
+3.
+4.
 
 ##### Blog Posts
 
 1. https://dev.to/rokaicker/first-time-contributing-to-a-public-repo-hacktoberfest-week-1-3nee
+2.
+3.
+4.
 
 ***
