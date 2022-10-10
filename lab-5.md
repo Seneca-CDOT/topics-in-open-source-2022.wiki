@@ -430,3 +430,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|-------------------------------------------------------|
 |Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
 |Tong Liu | https://dev.to/liutng/reflect-on-lab-5-4dp4 | [498f2b8](https://github.com/liutng/SSGifier/commit/498f2b88b16f20fcf4916f9d908fa84323791197) |
+|Piotr Drozd|https://dev.to/pdr0zd/refactoring-my-ssg-143|[10bf0de](https://github.com/P-DR0ZD/pdrozd-ssg/commit/10bf0de50bcb654b6ce2e9bac38c381f59b8b063)|
