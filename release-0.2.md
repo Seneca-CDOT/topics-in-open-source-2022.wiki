@@ -394,3 +394,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 2.
 3.
 4.
+
+***
+
+#### [NeilAn99](https://github.com/NeilAn99) - Neil An
+
+##### Issues
+
+1. https://github.com/seths10/Quotes-Generator/issues/18
+2. 
+3.
+4.
+
+##### Pull Requests
+
+1. https://github.com/seths10/Quotes-Generator/pull/21
+2. 
+3.
+4.
+
+##### Blog Posts
+
+1. https://dev.to/neilan99/my-first-pr-for-hacktoberfest-b9d
+2.
+3.
+4.
