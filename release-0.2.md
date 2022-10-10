@@ -419,3 +419,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 2.
 3.
 4.
+
+***
+
+#### [SerpentBytes](https://github.com/SerpentBytes) - Taimoor Dawami
+
+##### Issues
+
+1. https://github.com/withfig/autocomplete/issues/1535
+2. 
+3.
+4.
+
+##### Pull Requests
+
+1. https://github.com/withfig/autocomplete/pull/1569
+2. 
+3.
+4.
+
+##### Blog Posts
+
+1. https://dev.to/tdaw/hacktoberfest-week-1-first-time-contributions-30el
+2.
+3.
+4.
