@@ -371,3 +371,26 @@ Please add a section for yourself to this document, copy/pasting the template be
 4.
 
 ***
+
+#### [Ririio](https://github.com/Ririio/) - Mario Leonardo
+
+##### Issues
+
+1. https://github.com/JesseRWeigel/battlemath/pull/76
+2. https://github.com/harshmangalam/hydrogen-solidjs-client/issues/64
+3.
+4.
+
+##### Pull Requests
+
+1. https://github.com/JesseRWeigel/battlemath/pull/76
+2. https://github.com/harshmangalam/hydrogen-solidjs-client/pull/69
+3.
+4.
+
+##### Blog Posts
+
+1. https://dev.to/ririio/hacktoberfest-week-1-218e
+2.
+3.
+4.
