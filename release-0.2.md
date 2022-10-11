@@ -352,14 +352,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/whyboris/Video-Hub-App/issues/726
-*
+* https://github.com/adonisjs/docs.adonisjs.com/issues/180
 *
 *
 
 ##### Pull Requests
 
 1. https://github.com/whyboris/Video-Hub-App/pull/772
-2.
+2. https://github.com/adonisjs/docs.adonisjs.com/pull/189
 3.
 4.
 
