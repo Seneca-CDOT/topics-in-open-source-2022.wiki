@@ -432,3 +432,4 @@ When you have completed all the requirements above, please add your details to t
 |Tong Liu | https://dev.to/liutng/reflect-on-lab-5-4dp4 | [498f2b8](https://github.com/liutng/SSGifier/commit/498f2b88b16f20fcf4916f9d908fa84323791197) |
 |Piotr Drozd|https://dev.to/pdr0zd/refactoring-my-ssg-143|[10bf0de](https://github.com/P-DR0ZD/pdrozd-ssg/commit/10bf0de50bcb654b6ce2e9bac38c381f59b8b063)|
 | Wonkeun No | https://dev.to/genne23v/refactoring-was-totally-worth-it-5a4g | [lab5 refactoring](https://github.com/Genne23v/wk-ssg/commit/568e8a52755cbfb2032dd41a096c9927d38cb940)<br /> [previous refactoring](https://github.com/Genne23v/wk-ssg/commit/03d420b495e7a99031fa10ccd895bebf02a66e1f) | 
+| Maxim Nosov | https://dev.to/mnosov622/code-refactoring-5hh0 | [lab5 commit](https://github.com/mnosov622/simple-ssg1/commit/fc79d37b73d2983a7f3172fd8915e985cf9d8db9)
