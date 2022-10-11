@@ -434,3 +434,4 @@ When you have completed all the requirements above, please add your details to t
 | Wonkeun No | https://dev.to/genne23v/refactoring-was-totally-worth-it-5a4g | [lab5 refactoring](https://github.com/Genne23v/wk-ssg/commit/568e8a52755cbfb2032dd41a096c9927d38cb940)<br /> [previous refactoring](https://github.com/Genne23v/wk-ssg/commit/03d420b495e7a99031fa10ccd895bebf02a66e1f) | 
 | Maxim Nosov | https://dev.to/mnosov622/code-refactoring-5hh0 | [lab5 commit](https://github.com/mnosov622/simple-ssg1/commit/fc79d37b73d2983a7f3172fd8915e985cf9d8db9) |
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-5-52l7 | [9167d64c](https://github.com/rudychung/SauSaGe/commit/9167d64ca9571570a7c9c3190efb2f5aa6d24405)| 
+| Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/refactoring-code-28bh | [2abee79](https://github.com/LostButton/my-button-ssg/commit/2abee79db9f2dffa3e3ca1582604f95919a206c0)
