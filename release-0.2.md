@@ -155,14 +155,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/tonybaloney/vscode-pets/issues/185
+* https://github.com/intel/cve-bin-tool/issues/1985
 
 ##### Pull Requests
 
 1. https://github.com/tonybaloney/vscode-pets/pull/197
+2. https://github.com/intel/cve-bin-tool/pull/2013
 
 ##### Blog Posts
 
 1. https://dev.to/gulyapulya/my-first-hacktoberfest-14l8
+2. https://dev.to/gulyapulya/my-first-contribution-to-intel-n76
 
 ***
 
