@@ -435,4 +435,5 @@ When you have completed all the requirements above, please add your details to t
 | Maxim Nosov | https://dev.to/mnosov622/code-refactoring-5hh0 | [lab5 commit](https://github.com/mnosov622/simple-ssg1/commit/fc79d37b73d2983a7f3172fd8915e985cf9d8db9) |
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-5-52l7 | [9167d64c](https://github.com/rudychung/SauSaGe/commit/9167d64ca9571570a7c9c3190efb2f5aa6d24405)| 
 | Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/refactoring-code-28bh | [2abee79](https://github.com/LostButton/my-button-ssg/commit/2abee79db9f2dffa3e3ca1582604f95919a206c0) 
-| Mario Leonardo | https://dev.to/ririio/git-refactoring-code-53lh | [0ebb281](https://github.com/Ririio/ririio-ssg/commit/0ebb28166206edb132502777805326336cfc7ed3)
+| Mario Leonardo | https://dev.to/ririio/git-refactoring-code-53lh | [0ebb281](https://github.com/Ririio/ririio-ssg/commit/0ebb28166206edb132502777805326336cfc7ed3) | 
+| Artem Tanyhin | https://dev.to/devils2ndself/ssgo-04-and-git-rebase-gb1 | [1bbc92d](https://github.com/devils2ndself/SSGo/commit/1bbc92d653de8ae6b004b2fc6bfa5f4a420ece34) |
