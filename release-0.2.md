@@ -448,3 +448,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 2.
 3.
 4.
+
+#### [Wonkeun No](https://github.com/Genne23v) - Wonkeun No
+
+##### Issues
+
+1. https://github.com/materializecss/materialize/issues/118
+2. 
+3.
+4.
+
+##### Pull Requests
+
+1. https://github.com/materializecss/materialize/pull/290
+2. 
+3.
+4.
+
+##### Blog Posts
+
+1. https://dev.to/genne23v/first-trial-of-real-open-source-contribution-2bb2
+2.
+3.
+4.
+
