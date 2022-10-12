@@ -438,3 +438,4 @@ When you have completed all the requirements above, please add your details to t
 | Mario Leonardo | https://dev.to/ririio/git-refactoring-code-53lh | [0ebb281](https://github.com/Ririio/ririio-ssg/commit/0ebb28166206edb132502777805326336cfc7ed3) | 
 | Artem Tanyhin | https://dev.to/devils2ndself/ssgo-04-and-git-rebase-gb1 | [1bbc92d](https://github.com/devils2ndself/SSGo/commit/1bbc92d653de8ae6b004b2fc6bfa5f4a420ece34) |
 | Gulnur Baimukhambetova | https://dev.to/gulyapulya/my-first-refactoring-4hm3 | [38e52be](https://github.com/gulyapulya/SSGulnur/commit/38e52be1671bd6ddcc5162ccc5d32e3ea0aa1ebe) |
+| Neil An | https://dev.to/neilan99/refactoring-my-ssg-repo-2hal | [26c866e7](https://github.com/NeilAn99/nan1-ssg/commit/26c866e7c365f322faec5860c079d6c732dd12d2) |
