@@ -439,3 +439,4 @@ When you have completed all the requirements above, please add your details to t
 | Artem Tanyhin | https://dev.to/devils2ndself/ssgo-04-and-git-rebase-gb1 | [1bbc92d](https://github.com/devils2ndself/SSGo/commit/1bbc92d653de8ae6b004b2fc6bfa5f4a420ece34) |
 | Gulnur Baimukhambetova | https://dev.to/gulyapulya/my-first-refactoring-4hm3 | [38e52be](https://github.com/gulyapulya/SSGulnur/commit/38e52be1671bd6ddcc5162ccc5d32e3ea0aa1ebe) |
 | Neil An | https://dev.to/neilan99/refactoring-my-ssg-repo-2hal | [26c866e7](https://github.com/NeilAn99/nan1-ssg/commit/26c866e7c365f322faec5860c079d6c732dd12d2) |
+| Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab5-3anp | [64646dc](https://github.com/dadolhay/dadolhay-ssg/commit/64646dc541d3f95f73276bcf5eb845f77f47c14c) |
