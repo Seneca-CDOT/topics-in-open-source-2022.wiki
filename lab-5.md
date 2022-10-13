@@ -441,3 +441,4 @@ When you have completed all the requirements above, please add your details to t
 | Neil An | https://dev.to/neilan99/refactoring-my-ssg-repo-2hal | [26c866e7](https://github.com/NeilAn99/nan1-ssg/commit/26c866e7c365f322faec5860c079d6c732dd12d2) |
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab5-3anp | [64646dc](https://github.com/dadolhay/dadolhay-ssg/commit/64646dc541d3f95f73276bcf5eb845f77f47c14c) |
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-5-refactoring-rewriting-git-history-45kl | [cb9bb6e](https://github.com/alexsam29/ssg-cli-tool/commit/cb9bb6e4278680df99c9202ca17288703cebe885) |
+| Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/10/lab-5-blog.html | [cb9bb6e](https://github.com/alexsam29/ssg-cli-tool/commit/cb9bb6e4278680df99c9202ca17288703cebe885) |
