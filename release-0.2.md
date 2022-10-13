@@ -385,20 +385,20 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/JesseRWeigel/battlemath/pull/76
 2. https://github.com/harshmangalam/hydrogen-solidjs-client/issues/64
-3.
+3. https://github.com/ShivamKun/Sakamoto/issues/95
 4.
 
 ##### Pull Requests
 
 1. https://github.com/JesseRWeigel/battlemath/pull/76
 2. https://github.com/harshmangalam/hydrogen-solidjs-client/pull/69
-3.
+3. https://github.com/ShivamKun/Sakamoto/pull/97
 4.
 
 ##### Blog Posts
 
 1. https://dev.to/ririio/hacktoberfest-week-1-218e
-2.
+2. https://dev.to/ririio/hacktoberfest-week-1-218e
 3.
 4.
 
