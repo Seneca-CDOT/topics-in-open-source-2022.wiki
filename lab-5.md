@@ -442,3 +442,4 @@ When you have completed all the requirements above, please add your details to t
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab5-3anp | [64646dc](https://github.com/dadolhay/dadolhay-ssg/commit/64646dc541d3f95f73276bcf5eb845f77f47c14c) |
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-5-refactoring-rewriting-git-history-45kl | [cb9bb6e](https://github.com/alexsam29/ssg-cli-tool/commit/cb9bb6e4278680df99c9202ca17288703cebe885) |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/10/lab-5-blog.html | [47fdb7e](https://github.com/IvaniGabrovsky/text-ssg-tool/commit/47fdb7e3e4d58b80763c5439e0d78b0e9cba6e37) |
+| Chen-Yuan Chu | https://dev.to/cychu42/make-it-better-refacotring-code-42ip | [9d03aeab](https://github.com/cychu42/staticSiteCon/commit/9d03aeabf3610bca8e0c66f3b62fae6432f6dbe9) |
