@@ -445,3 +445,4 @@ When you have completed all the requirements above, please add your details to t
 | Chen-Yuan Chu | https://dev.to/cychu42/make-it-better-refacotring-code-42ip | [9d03aeab](https://github.com/cychu42/staticSiteCon/commit/9d03aeabf3610bca8e0c66f3b62fae6432f6dbe9) |
 | Anshul Gandhi | https://dev.to/anshul137/dps909-blog-lab-5-refactoring-4h0c | [f6ada67](https://github.com/anshul137/ag-ssg/commit/f6ada677765a1a72b0da8e0ebed518377efe426e) |
 | Stefan Frunza | [Squash](https://dev.to/sfrunza13/squash-3hag) | [a22c37c](https://github.com/sfrunza13/SiteGenerationTool/commit/a22c37c66d366393a339683bbc1ebb12ff6a1b73)|
+| Eakampreet Singh | https://dev.to/eakam/refactoring-my-static-site-generator-1cnc | [ddad327](https://github.com/Eakam1007/rost_gen/commit/ddad3275b514eba82666866b2ce4f6e032a006fe) |
