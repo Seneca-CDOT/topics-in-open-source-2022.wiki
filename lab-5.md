@@ -447,3 +447,4 @@ When you have completed all the requirements above, please add your details to t
 | Stefan Frunza | [Squash](https://dev.to/sfrunza13/squash-3hag) | [a22c37c](https://github.com/sfrunza13/SiteGenerationTool/commit/a22c37c66d366393a339683bbc1ebb12ff6a1b73)|
 | Eakampreet Singh | https://dev.to/eakam/refactoring-my-static-site-generator-1cnc | [ddad327](https://github.com/Eakam1007/rost_gen/commit/ddad3275b514eba82666866b2ce4f6e032a006fe) |
 | Samina Rahman Purba | https://dev.to/saminarp/refactoring-my-code-2g1n | [a5a5dea](https://github.com/saminarp/rwar/commit/a5a5dea26b8dbdb2e341a6c98410894dbbc240b7) |
+| Batuhan Ipci | https://dev.to/batunpc/palpatine-on-timemachine-5a99 | [8ceba56](https://github.com/batunpc/palpatine/commit/8ceba563c94beea476130fbc9b162e0775c319c2) |
