@@ -444,4 +444,4 @@ When you have completed all the requirements above, please add your details to t
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/10/lab-5-blog.html | [47fdb7e](https://github.com/IvaniGabrovsky/text-ssg-tool/commit/47fdb7e3e4d58b80763c5439e0d78b0e9cba6e37) |
 | Chen-Yuan Chu | https://dev.to/cychu42/make-it-better-refacotring-code-42ip | [9d03aeab](https://github.com/cychu42/staticSiteCon/commit/9d03aeabf3610bca8e0c66f3b62fae6432f6dbe9) |
 | Anshul Gandhi | https://dev.to/anshul137/dps909-blog-lab-5-refactoring-4h0c | [f6ada67](https://github.com/anshul137/ag-ssg/commit/f6ada677765a1a72b0da8e0ebed518377efe426e) |
-| Stefan Frunza | [Squash](https://dev.to/sfrunza13/squash-3hag) | [a22c37c]https://github.com/sfrunza13/SiteGenerationTool/commit/a22c37c66d366393a339683bbc1ebb12ff6a1b73)|
+| Stefan Frunza | [Squash](https://dev.to/sfrunza13/squash-3hag) | [a22c37c](https://github.com/sfrunza13/SiteGenerationTool/commit/a22c37c66d366393a339683bbc1ebb12ff6a1b73)|
