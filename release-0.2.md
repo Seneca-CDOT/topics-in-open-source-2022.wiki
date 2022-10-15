@@ -196,7 +196,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/AndrGab/medirepoWeb/issues/33
 
-2.
+2. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/issues/34
 
 3.
 
@@ -206,7 +206,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/AndrGab/medirepoWeb/pull/38
 
-2.
+2. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/pull/37
 
 3.
 
@@ -217,7 +217,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/alexsam29/hacktoberfest-week-1-first-pull-request-31ie
 
-2.
+2. https://dev.to/alexsam29/hacktoberfest-week-2-first-bug-fix-5ao3
 
 3.
 
