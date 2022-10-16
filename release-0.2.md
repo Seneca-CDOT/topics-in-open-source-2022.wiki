@@ -556,3 +556,29 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. 
 3. 
 4. 
+
+***
+
+
+#### [saminarp](https://github.com/saminarp) - Samina Rahman Purba
+
+##### Issues
+
+* https://github.com/intel/cve-bin-tool/issues/2118
+* https://github.com/ifmeorg/ifme/issues/2155
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/intel/cve-bin-tool/pull/2123
+2. https://github.com/ifmeorg/ifme/pull/2176
+3. 
+4. 
+
+##### Blog Posts
+
+1. https://dev.to/saminarp/things-i-learned-through-my-first-hacktoberfest-pull-requests-4na1
+2. 
+3. 
+4. 
