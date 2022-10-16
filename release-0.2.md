@@ -258,21 +258,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 * https://github.com/Aatmaj-Zephyr/Basic-memory-game/issues/2
 * https://github.com/Diptenusarkar/html.org.in/issues/17
-* 
+* https://github.com/TheRedstoneRadiant/Qurl.gq/issues/24
 * 
 
 ##### Pull Requests
 
 1. https://github.com/Aatmaj-Zephyr/Basic-memory-game/pull/80
 2. https://github.com/Diptenusarkar/html.org.in/pull/30
-3. 
+3. https://github.com/TheRedstoneRadiant/Qurl.gq/pull/30
 4. 
 
 ##### Blog Posts
 
 1. https://dev.to/anshul137/dps909-blog-first-contirbution-in-hacktoberfest-2d6k
 2. https://dev.to/anshul137/dps909-blog-second-contirbution-in-hacktoberfest-334g
-3. 
+3. https://dev.to/anshul137/dps909-blog-third-contirbution-in-hacktoberfest-2585
 4. 
 
 ***
