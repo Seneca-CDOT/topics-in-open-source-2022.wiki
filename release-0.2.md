@@ -379,7 +379,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/rokaicker/first-time-contributing-to-a-public-repo-hacktoberfest-week-1-3nee
 2. https://dev.to/rokaicker/hacktoberfest-week-2-pt-1-me1
-3.
+3. https://dev.to/rokaicker/hacktoberfest-week-2-pt-2-273i
 4.
 
 ***
