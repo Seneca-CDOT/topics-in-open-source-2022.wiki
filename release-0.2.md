@@ -345,14 +345,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/3697
+* https://github.com/oscarmorrison/md-page/issues/60
 
 ##### Pull Requests
 
 * https://github.com/Seneca-CDOT/telescope/pull/3700
+* https://github.com/oscarmorrison/md-page/pull/61
 
 ##### Blog Posts
 
 * https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-1-blog.html
+* https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-2-bog.html
 
 ***
 
