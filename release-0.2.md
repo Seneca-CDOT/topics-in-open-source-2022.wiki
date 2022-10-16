@@ -533,3 +533,26 @@ Please add a section for yourself to this document, copy/pasting the template be
 5. 
 
 ***
+
+#### [batunpc](https://github.com/batunpc) - Batuhan Ipci
+
+##### Issues
+
+* https://github.com/tonybaloney/vscode-pets/issues/184
+* https://github.com/intel/cve-bin-tool/issues/2120
+* https://github.com/pavelkeyzik/pr-approve-generator/issues/2
+* 
+
+##### Pull Requests
+
+1. https://github.com/tonybaloney/vscode-pets/pull/199
+2. https://github.com/intel/cve-bin-tool/pull/2122
+3. https://github.com/pavelkeyzik/pr-approve-generator/pull/5
+4. 
+
+##### Blog Posts
+
+1. _Coming soon_
+2. 
+3. 
+4. 
