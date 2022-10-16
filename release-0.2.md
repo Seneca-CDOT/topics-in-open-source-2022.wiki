@@ -504,3 +504,29 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. 
 
 ***
+
+#### [rudychung](https://github.com/rudychung) - Rudy Chung
+
+##### Issues
+
+* https://github.com/Clueless-Community/web-ui-kit/issues/6
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/Clueless-Community/web-ui-kit/pull/25
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. https://dev.to/sfrunza13/hacktoberfest-2fin
+2. 
+3. 
+4. 
+5. 
+
+***
