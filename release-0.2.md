@@ -505,7 +505,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-#### [rudychung](https://github.com/rudychung) - Rudy Chung
+#### [Stefan Frunza](https://github.com/sfrunza13) - Stefan Frunza
 
 ##### Issues
 
