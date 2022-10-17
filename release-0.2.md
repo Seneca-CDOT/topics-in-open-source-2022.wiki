@@ -293,14 +293,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/3699
+1. https://github.com/intel/cve-bin-tool/issues/2168
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3701
+1. https://github.com/intel/cve-bin-tool/pull/2171
 
 ##### Blog Posts
 
 1. https://dev.to/devils2ndself/language-is-key-for-supporting-the-nation-3j7h
+1. _TODO_
 
 ***
 #### [GitHubUserName](https://github.com/liutng) - Tong Liu
