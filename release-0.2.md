@@ -303,7 +303,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/devils2ndself/language-is-key-for-supporting-the-nation-3j7h
-1. _TODO_
+1. https://dev.to/devils2ndself/hacktoberfest-pr2-windows-isnt-the-greatest-os-for-development-4f41
 
 ***
 #### [GitHubUserName](https://github.com/liutng) - Tong Liu
