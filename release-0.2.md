@@ -398,6 +398,58 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+#### [batunpc](https://github.com/batunpc) - Batuhan Ipci
+
+##### Issues
+
+* https://github.com/tonybaloney/vscode-pets/issues/184
+* https://github.com/intel/cve-bin-tool/issues/2120
+* https://github.com/pavelkeyzik/pr-approve-generator/issues/2
+* https://github.com/pavelkeyzik/pr-approve-generator/issues/7
+
+##### Pull Requests
+
+1. https://github.com/tonybaloney/vscode-pets/pull/199
+2. https://github.com/intel/cve-bin-tool/pull/2122
+3. https://github.com/pavelkeyzik/pr-approve-generator/pull/5
+4. https://github.com/pavelkeyzik/pr-approve-generator/pull/8
+
+##### Blog Posts
+
+1. _Coming soon_
+2. 
+3. 
+4. 
+
+***
+
+
+#### [saminarp](https://github.com/saminarp) - Samina Rahman Purba
+
+##### Issues
+
+* https://github.com/intel/cve-bin-tool/issues/2118
+* https://github.com/ifmeorg/ifme/issues/2155
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/intel/cve-bin-tool/pull/2123
+2. https://github.com/ifmeorg/ifme/pull/2176
+3. 
+4. 
+
+##### Blog Posts
+
+1. https://dev.to/saminarp/things-i-learned-through-my-first-hacktoberfest-pull-requests-4na1
+2. 
+3. 
+4. 
+
+***
+
+
 #### [Ririio](https://github.com/Ririio/) - Mario Leonardo
 
 ##### Issues
@@ -548,51 +600,3 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-#### [batunpc](https://github.com/batunpc) - Batuhan Ipci
-
-##### Issues
-
-* https://github.com/tonybaloney/vscode-pets/issues/184
-* https://github.com/intel/cve-bin-tool/issues/2120
-* https://github.com/pavelkeyzik/pr-approve-generator/issues/2
-* https://github.com/pavelkeyzik/pr-approve-generator/issues/7
-
-##### Pull Requests
-
-1. https://github.com/tonybaloney/vscode-pets/pull/199
-2. https://github.com/intel/cve-bin-tool/pull/2122
-3. https://github.com/pavelkeyzik/pr-approve-generator/pull/5
-4. https://github.com/pavelkeyzik/pr-approve-generator/pull/8
-
-##### Blog Posts
-
-1. _Coming soon_
-2. 
-3. 
-4. 
-
-***
-
-
-#### [saminarp](https://github.com/saminarp) - Samina Rahman Purba
-
-##### Issues
-
-* https://github.com/intel/cve-bin-tool/issues/2118
-* https://github.com/ifmeorg/ifme/issues/2155
-* 
-* 
-
-##### Pull Requests
-
-1. https://github.com/intel/cve-bin-tool/pull/2123
-2. https://github.com/ifmeorg/ifme/pull/2176
-3. 
-4. 
-
-##### Blog Posts
-
-1. https://dev.to/saminarp/things-i-learned-through-my-first-hacktoberfest-pull-requests-4na1
-2. 
-3. 
-4. 
