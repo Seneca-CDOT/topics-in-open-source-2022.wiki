@@ -555,14 +555,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://github.com/tonybaloney/vscode-pets/issues/184
 * https://github.com/intel/cve-bin-tool/issues/2120
 * https://github.com/pavelkeyzik/pr-approve-generator/issues/2
-* 
+* https://github.com/pavelkeyzik/pr-approve-generator/issues/7
 
 ##### Pull Requests
 
 1. https://github.com/tonybaloney/vscode-pets/pull/199
 2. https://github.com/intel/cve-bin-tool/pull/2122
 3. https://github.com/pavelkeyzik/pr-approve-generator/pull/5
-4. 
+4. https://github.com/pavelkeyzik/pr-approve-generator/pull/8
 
 ##### Blog Posts
 
