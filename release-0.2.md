@@ -428,21 +428,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/seths10/Quotes-Generator/issues/18
-2. 
+2. https://github.com/makoteq/metaxa/issues/23
 3.
 4.
 
 ##### Pull Requests
 
 1. https://github.com/seths10/Quotes-Generator/pull/21
-2. 
+2. https://github.com/makoteq/metaxa/pull/24
 3.
 4.
 
 ##### Blog Posts
 
 1. https://dev.to/neilan99/my-first-pr-for-hacktoberfest-b9d
-2.
+2. https://dev.to/neilan99/my-second-pr-for-hacktoberfest-4geh
 3.
 4.
 
