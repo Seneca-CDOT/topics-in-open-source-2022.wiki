@@ -175,7 +175,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/Seneca-CDOT/telescope/issues/3445
 
-2.
+2. https://github.com/kartik3805/QuickWiKi/issues/25
 
 3.
 
@@ -183,10 +183,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3674
 
+2. https://github.com/kartik3805/QuickWiKi/pull/31
+
+3.
+
+4.
 
 ### Blog Posts
 
 1. https://dev.to/mnosov622/first-contribution-to-a-project-3heh
+
+2. https://dev.to/mnosov622/hacktoberfest-pr2-1j3a
+
+3.
+
+4.
 
 ***
 
