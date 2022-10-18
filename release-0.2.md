@@ -311,21 +311,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/EbookFoundation/free-programming-books/issues/7495
-* 
+* https://github.com/CatimaLoyalty/Android/issues/1084
 * 
 * 
 
 ##### Pull Requests
 
 1. https://github.com/EbookFoundation/free-programming-books/pull/7494
-2. 
+2. https://github.com/CatimaLoyalty/Android/pull/1085
 3. 
 4. 
 
 ##### Blog Posts
 
 1. https://dev.to/liutng/hi-there-hacktober-3lcc
-2.
+2. https://dev.to/liutng/reflect-on-pull-request-2-30na
 3.
 4.
 5.
