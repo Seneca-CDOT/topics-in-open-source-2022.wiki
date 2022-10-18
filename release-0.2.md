@@ -469,7 +469,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/ririio/hacktoberfest-week-1-218e
-2. https://dev.to/ririio/hacktoberfest-week-1-218e
+2. https://dev.to/ririio/hacktoberfest-week-2-461n
 3.
 4.
 
