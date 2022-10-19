@@ -22,9 +22,10 @@ For 0.3 you will work on ***at least two new Pull Requests and two Code Reviews*
 
 First, you are asked to work on a larger issue in an existing open source project (i.e., a project **external** to the course).  This can be one of the repos you contributed to during Hacktoberfest, or something that you wanted to do but didn't have time during 0.2
 
-Second, you are asked to contribute something meaningful to an open source project run by the class.  There are two "internal" projects to choose from:
+Second, you are asked to contribute something meaningful to an open source project run by the class.  There are three "internal" projects to choose from:
 
 1. The Telescope project: https://github.com/Seneca-CDOT/telescope
+1. My Photohub project: https://github.com/humphd/my-photohub
 1. The Modernization of the IPC144 C Programming Curriculum: https://github.com/Seneca-ICTOER/Intro2C
 
 Third, you are asked to contribute *two Code Reviews* to one or both of the Telescope/IPC144 repos.  Find Pull Requests that need to be reviewed and test, review, and help improve the code so that it can be merged.
