@@ -172,6 +172,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/gulyapulya/my-first-contribution-to-intel-n76
 3. https://dev.to/gulyapulya/my-first-contribution-as-a-trilingual-3bnf
 4. https://dev.to/gulyapulya/my-first-contribution-to-pandas-9ff
+5. https://dev.to/gulyapulya/hacktoberfest-experience-wrap-up-and-tips-1pm5
 
 ***
 
