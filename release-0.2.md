@@ -423,10 +423,10 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 
-1. _Coming soon_
-2. 
-3. 
-4. 
+1. https://dev.to/batunpc/may-the-merge-be-with-you-hacktoberfest-1ok2
+2. _Coming soon_ 
+3. _Coming soon_ 
+4. _Coming soon_
 
 ***
 
