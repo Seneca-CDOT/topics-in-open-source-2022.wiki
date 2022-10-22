@@ -512,21 +512,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/withfig/autocomplete/issues/1535
-2. 
-3.
-4.
+2. https://github.com/Seneca-CDOT/telescope/issues/3614
+3. WIP
+4. Coming soon
 
 ##### Pull Requests
 
 1. https://github.com/withfig/autocomplete/pull/1569
-2. 
-3.
-4.
+2. https://github.com/Seneca-CDOT/telescope/pull/3691
+3. Coming soon
+4. Coming soon
 
 ##### Blog Posts
 
 1. https://dev.to/tdaw/hacktoberfest-week-1-first-time-contributions-30el
-2.
+2. https://dev.to/tdaw/hacktoberfest-fixing-a-ui-bug-40eh
 3.
 4.
 
