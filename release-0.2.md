@@ -184,7 +184,9 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 2. https://github.com/kartik3805/QuickWiKi/issues/25
 
-3.
+3. https://github.com/ashavijit/Meetify/issues/41
+
+4.
 
 ### Pull Requests 
 
@@ -192,7 +194,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 2. https://github.com/kartik3805/QuickWiKi/pull/31
 
-3.
+3. https://github.com/ashavijit/Meetify/pull/44
 
 4.
 
@@ -202,7 +204,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 2. https://dev.to/mnosov622/hacktoberfest-pr2-1j3a
 
-3.
+3. https://dev.to/mnosov622/hacktoberfest-pr3-c99
 
 4.
 
