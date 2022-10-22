@@ -348,18 +348,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/openfoodfacts/hunger-games/issues/246
 1. https://github.com/meilisearch/gatsby-plugin-meilisearch/issues/159
 1. https://github.com/openinf/util-text/issues/56
+1. https://github.com/openinf/util-text/issues/31
 
 ##### Pull Requests
 
 1. https://github.com/openfoodfacts/hunger-games/pull/258
 1. https://github.com/meilisearch/gatsby-plugin-meilisearch/pull/179
 1. https://github.com/openinf/util-text/pull/117
+1. https://github.com/openinf/util-text/pull/124
 
 ##### Blog Posts
 
 1. https://dev.to/dadolhay/osd600-release-02-14-159b
 1. https://dev.to/dadolhay/osd600-release-02-24-hnp
 1. https://dev.to/dadolhay/osd600-release-02-34-318n
+1. https://dev.to/dadolhay/osd600-release-02-44-40g3
 
 ***
 
