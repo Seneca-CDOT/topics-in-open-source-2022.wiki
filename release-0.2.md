@@ -363,6 +363,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/dadolhay/osd600-release-02-24-hnp
 1. https://dev.to/dadolhay/osd600-release-02-34-318n
 1. https://dev.to/dadolhay/osd600-release-02-44-40g3
+1. https://dev.to/dadolhay/osd600-release-02-recap-55nl
 
 ***
 
