@@ -84,4 +84,4 @@ When you have completed all the requirements above, please add your details to t
 | Name   | Blog Post (URL)  | Docusaurus Demo Site URL | Squashed Commit of New Feature |
 |--------|------------------|--------------------------|---------------------|
 | Name   | https://example.com/blog/1 | https://username.github.io/docusaurus-sample | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca) |
-| Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab6-3e03 | WIP | [9bd61e7]https://github.com/dadolhay/dadolhay-ssg/commit/9bd61e75ca8c0557aaaac9249fe2bfebdf78b778
+| Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab6-3e03 | WIP | [9bd61e7]https://github.com/dadolhay/dadolhay-ssg/commit/9bd61e75ca8c0557aaaac9249fe2bfebdf78b778 |
