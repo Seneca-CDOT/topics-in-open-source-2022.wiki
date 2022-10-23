@@ -570,14 +570,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 * https://github.com/ACM-VIT/golly-bot/issues/59
 * https://github.com/gregrickaby/reddit-image-viewer/issues/391
-* 
+* https://github.com/gregrickaby/reddit-image-viewer/issues/409
 * 
 
 ##### Pull Requests
 
 1. https://github.com/ACM-VIT/golly-bot/pull/60
 1. https://github.com/gregrickaby/reddit-image-viewer/pull/407
-1. 
+1. https://github.com/gregrickaby/reddit-image-viewer/pull/413
 1. 
 
 ##### Blog Posts
