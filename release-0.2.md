@@ -545,21 +545,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/materializecss/materialize/issues/118
 2. https://github.com/react-tags/react-tags/issues/500
-3.
+3. https://github.com/johannesjo/super-productivity/issues/2301
 4.
 
 ##### Pull Requests
 
 1. https://github.com/materializecss/materialize/pull/290
 2. https://github.com/react-tags/react-tags/pull/880
-3.
+3. https://github.com/johannesjo/super-productivity/pull/2303
 4.
 
 ##### Blog Posts
 
 1. https://dev.to/genne23v/first-trial-of-real-open-source-contribution-2bb2
 2. https://dev.to/genne23v/learning-open-source-community-4nji
-3.
+3. https://dev.to/genne23v/take-some-time-to-learn-features-and-code-before-making-any-change-to-open-source-project-1ddj
 4.
 
 ***
