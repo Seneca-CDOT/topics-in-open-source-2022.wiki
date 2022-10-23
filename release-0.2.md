@@ -186,7 +186,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 3. https://github.com/ashavijit/Meetify/issues/41
 
-4.
+4. https://github.com/jsvigneshkanna/tailwind_ui_components/issues/190
 
 ### Pull Requests 
 
@@ -196,7 +196,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 3. https://github.com/ashavijit/Meetify/pull/44
 
-4.
+4. https://github.com/jsvigneshkanna/tailwind_ui_components/pull/197
 
 ### Blog Posts
 
@@ -206,7 +206,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 3. https://dev.to/mnosov622/hacktoberfest-pr3-c99
 
-4.
+4. https://dev.to/mnosov622/hacktoberfest-pr4-2l60
 
 ***
 
