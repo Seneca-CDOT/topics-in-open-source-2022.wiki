@@ -315,7 +315,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/devils2ndself/language-is-key-for-supporting-the-nation-3j7h
 1. https://dev.to/devils2ndself/hacktoberfest-pr2-windows-isnt-the-greatest-os-for-development-4f41
-1. _TODO_
+1. https://dev.to/devils2ndself/hacktoberfest-pr3-monorepos-are-cool-but-come-at-a-cost-n9j
 
 ***
 #### [GitHubUserName](https://github.com/liutng) - Tong Liu
