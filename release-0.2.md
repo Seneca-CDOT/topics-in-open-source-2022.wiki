@@ -309,7 +309,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3701
 1. https://github.com/intel/cve-bin-tool/pull/2171
-1. _TODO_
+1. https://github.com/provectus/kafka-ui/pull/2804
 
 ##### Blog Posts
 
