@@ -250,22 +250,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/3686
-* 
-* 
+* https://github.com/mgreiler/se-unlocked/issues/131
+* https://github.com/makoteq/metaxa/issues/17
 * 
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3698
-1. 
-1. 
+1. https://github.com/mgreiler/se-unlocked/pull/159
+1. https://github.com/makoteq/metaxa/pull/25
 1. 
 
 ##### Blog Posts
 
 1. https://dev.to/cychu42/hacktoberfest-week-1-document-translation-18hh
-1. 
-1. 
+1. https://dev.to/cychu42/hacktoberfest-week-2-transcript-4f74
+1. https://dev.to/cychu42/hacktoberfest-week-3-3im0
 1. 
 1. 
 
