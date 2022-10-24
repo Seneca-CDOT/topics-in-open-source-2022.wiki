@@ -85,3 +85,4 @@ When you have completed all the requirements above, please add your details to t
 |--------|------------------|--------------------------|---------------------|
 | Name   | https://example.com/blog/1 | https://username.github.io/docusaurus-sample | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca) |
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab6-3e03 | https://dadolhay.github.io/docusaurus-sample | [9bd61e7](https://github.com/dadolhay/dadolhay-ssg/commit/9bd61e75ca8c0557aaaac9249fe2bfebdf78b778) |
+| Maxim Nosov | https://dev.to/mnosov622/working-with-ssg-docusaurus-4cjc | https://mnosov622.github.io/docusaurus-sample/ | [fc79d37](https://github.com/mnosov622/simple-ssg1/commit/804e0db6142ac4b6cf028c5410bf9da71e5e0336) |
