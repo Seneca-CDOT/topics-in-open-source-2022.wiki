@@ -218,7 +218,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 2. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/issues/34
 
-3.
+3. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/issues/19
 
 4.
 
@@ -228,7 +228,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 2. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/pull/37
 
-3.
+3. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/pull/48
 
 4.
 
@@ -239,7 +239,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 2. https://dev.to/alexsam29/hacktoberfest-week-2-first-bug-fix-5ao3
 
-3.
+3. https://dev.to/alexsam29/hacktoberfest-week-3-enhancing-a-feature-3iin
 
 4.
 
