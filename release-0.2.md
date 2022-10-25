@@ -549,21 +549,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/materializecss/materialize/issues/118
 2. https://github.com/react-tags/react-tags/issues/500
 3. https://github.com/johannesjo/super-productivity/issues/2301
-4.
+4. https://github.com/nocodb/nocodb/issues/3441
 
 ##### Pull Requests
 
 1. https://github.com/materializecss/materialize/pull/290
 2. https://github.com/react-tags/react-tags/pull/880
 3. https://github.com/johannesjo/super-productivity/pull/2303
-4.
+4. https://github.com/nocodb/nocodb/pull/4091
 
 ##### Blog Posts
 
 1. https://dev.to/genne23v/first-trial-of-real-open-source-contribution-2bb2
 2. https://dev.to/genne23v/learning-open-source-community-4nji
 3. https://dev.to/genne23v/take-some-time-to-learn-features-and-code-before-making-any-change-to-open-source-project-1ddj
-4.
+4. https://dev.to/genne23v/my-reasons-why-i-should-do-open-source-project-1nod
 
 ***
 
