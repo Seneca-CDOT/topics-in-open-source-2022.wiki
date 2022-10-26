@@ -90,3 +90,4 @@ When you have completed all the requirements above, please add your details to t
 | Chen-Yuan Chu | https://dev.to/cychu42/drawing-inspiration-docusaurus-5a5j | https://cychu42.github.io/docusaurusSiteSample/ | [160620d](https://github.com/cychu42/staticSiteCon/pull/16/commits/160620d47c96d54e7619838d60b3f2dd9601d1a2) |
 | Mario Leonardo | https://dev.to/ririio/implementing-a-docusaurus-feature-for-my-ssg-a3i | https://ririio.github.io/ririio-docusaurus/ | [1ed7f26](https://github.com/Ririio/ririio-ssg/commit/1ed7f26fa651c418675fe79d21909502bc43bfd3) |
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-6-full-md-support-46cf | https://alexsam29.github.io/Docusaurus-site/ | [64d95e8](https://github.com/alexsam29/ssg-cli-tool/commit/64d95e8df01aecb9b5b26228fcfe004382de0e74) |
+| Artem Tanyhin | _TODO_ | https://devils2ndself.github.io/docs/build/ | _TODO_ |
