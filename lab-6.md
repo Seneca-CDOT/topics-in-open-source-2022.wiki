@@ -91,3 +91,4 @@ When you have completed all the requirements above, please add your details to t
 | Mario Leonardo | https://dev.to/ririio/implementing-a-docusaurus-feature-for-my-ssg-a3i | https://ririio.github.io/ririio-docusaurus/ | [1ed7f26](https://github.com/Ririio/ririio-ssg/commit/1ed7f26fa651c418675fe79d21909502bc43bfd3) |
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-6-full-md-support-46cf | https://alexsam29.github.io/Docusaurus-site/ | [64d95e8](https://github.com/alexsam29/ssg-cli-tool/commit/64d95e8df01aecb9b5b26228fcfe004382de0e74) |
 | Artem Tanyhin | _TODO_ | https://devils2ndself.github.io/docs/build/ | _TODO_ |
+| Batuhan Ipci | | https://batunpc.github.io/dokku/ | [15cec06](https://github.com/batunpc/palpatine/commit/15cec061d28787c15affd477098e97d065a1c8fb) |
