@@ -599,21 +599,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 * https://github.com/Clueless-Community/web-ui-kit/issues/6
 * https://github.com/sindresorhus/caprine/issues/1932
-* 
+* https://github.com/IndigoWizard/wildfire-burn-severity/issues/2
 * 
 
 ##### Pull Requests
 
 1. https://github.com/Clueless-Community/web-ui-kit/pull/25
 2. https://github.com/sindresorhus/caprine/pull/1933
-3. 
+3. https://github.com/IndigoWizard/wildfire-burn-severity/pull/3
 4. 
 
 ##### Blog Posts
 
 1. https://dev.to/sfrunza13/hacktoberfest-2fin
 2. https://dev.to/sfrunza13/more-hacktobing-1e78
-3. 
+3. https://dev.to/sfrunza13/almost-hacktover-34ek
 4. 
 5. 
 
