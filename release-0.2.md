@@ -598,21 +598,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/Clueless-Community/web-ui-kit/issues/6
-* 
+* https://github.com/sindresorhus/caprine/issues/1932
 * 
 * 
 
 ##### Pull Requests
 
 1. https://github.com/Clueless-Community/web-ui-kit/pull/25
-2. 
+2. https://github.com/sindresorhus/caprine/pull/1933
 3. 
 4. 
 
 ##### Blog Posts
 
 1. https://dev.to/sfrunza13/hacktoberfest-2fin
-2. 
+2. https://dev.to/sfrunza13/more-hacktobing-1e78
 3. 
 4. 
 5. 
