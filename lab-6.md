@@ -92,4 +92,7 @@ When you have completed all the requirements above, please add your details to t
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-6-full-md-support-46cf | https://alexsam29.github.io/Docusaurus-site/ | [64d95e8](https://github.com/alexsam29/ssg-cli-tool/commit/64d95e8df01aecb9b5b26228fcfe004382de0e74) |
 | Artem Tanyhin | _TODO_ | https://devils2ndself.github.io/docs/build/ | [563b9c5](https://github.com/devils2ndself/SSGo/commit/563b9c5534e0b6b3091199371005dc467e0e4275) |
 | Batuhan Ipci | | https://batunpc.github.io/dokku/ | [15cec06](https://github.com/batunpc/palpatine/commit/15cec061d28787c15affd477098e97d065a1c8fb) |
-| Neil An | | https://neilan99.github.io/docusaurus-sample/ | |
+| Neil An | | https://neilan99.github.io/docusaurus-sample/ |
+| Ivan Gabrovsky | https://github.com/IvaniGabrovsky/text-ssg-tool | [15cec06](https://github.com/batunpc/palpatine/commit/15cec061d28787c15affd477098e97d065a1c8fb) |
+https://blogforwebdevelopment.blogspot.com/2022/10/lab-6-blog.html
+
