@@ -319,7 +319,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/devils2ndself/hacktoberfest-pr3-monorepos-are-cool-but-come-at-a-cost-n9j
 
 ***
-#### [GitHubUserName](https://github.com/liutng) - Tong Liu
+#### [liutng](https://github.com/liutng) - Tong Liu
 
 ##### Issues
 
