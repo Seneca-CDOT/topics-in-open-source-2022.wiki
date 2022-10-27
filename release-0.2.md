@@ -625,7 +625,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/ShravaniAK/noter-js/issues/2#issuecomment-1264253101
-* hhttps://github.com/BhaktaGopal/online_Dictionary/pull/15#issuecomment-1264816786
+* https://github.com/BhaktaGopal/online_Dictionary/pull/15#issuecomment-1264816786
 * https://github.com/vedant-jain03/certificate-generator/issues/7#issuecomment-1268456305
 * https://github.com/Mukundan314/dcall/issues/1#issuecomment-1268730434
 
