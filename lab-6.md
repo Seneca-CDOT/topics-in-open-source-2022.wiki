@@ -94,4 +94,5 @@ When you have completed all the requirements above, please add your details to t
 | Batuhan Ipci | | https://batunpc.github.io/dokku/ | [15cec06](https://github.com/batunpc/palpatine/commit/15cec061d28787c15affd477098e97d065a1c8fb) |
 | Neil An | | https://neilan99.github.io/docusaurus-sample/ |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/10/lab-6-blog.html | https://ivanigabrovsky.github.io/text-ssg-tool-docs/ | [78447ae](https://github.com/IvaniGabrovsky/text-ssg-tool/commit/78447ae38511f880e3cde87e617a74689dc2ba9c) |
+| Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/docusaurus-179p | https://lostbutton.github.io/my-doc/ | [090f062](https://github.com/LostButton/my-button-ssg/commit/090f062c18a2c74a73670e226f6f22cd4b3a3511) |
 
