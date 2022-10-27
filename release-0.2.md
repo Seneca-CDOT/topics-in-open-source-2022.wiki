@@ -642,7 +642,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/lostbutton/hacktoberfest-week-2-1hna
 3. https://student.blog.com/hacktoberfest-week-three
 4. https://dev.to/lostbutton/hacktoberfest-week-4-m05 
-5. 
+5. https://dev.to/lostbutton/hacktoberfest-finale-2l2h
 
 ***
 
