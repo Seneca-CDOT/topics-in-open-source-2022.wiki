@@ -620,3 +620,29 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+#### [LostButton](https://github.com/LostButton) - Chan Dinh (Oscar) Phu
+
+##### Issues
+
+* https://github.com/ShravaniAK/noter-js/issues/2#issuecomment-1264253101
+* hhttps://github.com/BhaktaGopal/online_Dictionary/pull/15#issuecomment-1264816786
+* https://github.com/vedant-jain03/certificate-generator/issues/7#issuecomment-1268456305
+* https://github.com/Mukundan314/dcall/issues/1#issuecomment-1268730434
+
+##### Pull Requests
+
+1. https://github.com/ShravaniAK/noter-js/pull/18#issuecomment-1264241104
+2. https://github.com/BhaktaGopal/online_Dictionary/issues/10#issuecomment-1264505780
+3. https://github.com/vedant-jain03/certificate-generator/pull/19#issuecomment-1270090901
+4. https://github.com/Mukundan314/dcall/pull/2
+
+##### Blog Posts
+
+1. https://dev.to/lostbutton/hacktoberfest-first-plmrg-1f3f
+2. https://dev.to/lostbutton/hacktoberfest-week-2-1hna
+3. https://student.blog.com/hacktoberfest-week-three
+4. 
+5. 
+
+***
+
