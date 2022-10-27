@@ -93,6 +93,6 @@ When you have completed all the requirements above, please add your details to t
 | Artem Tanyhin | _TODO_ | https://devils2ndself.github.io/docs/build/ | [563b9c5](https://github.com/devils2ndself/SSGo/commit/563b9c5534e0b6b3091199371005dc467e0e4275) |
 | Batuhan Ipci | | https://batunpc.github.io/dokku/ | [15cec06](https://github.com/batunpc/palpatine/commit/15cec061d28787c15affd477098e97d065a1c8fb) |
 | Neil An | | https://neilan99.github.io/docusaurus-sample/ |
-| Ivan Gabrovsky | https://github.com/IvaniGabrovsky/text-ssg-tool | [15cec06](https://github.com/batunpc/palpatine/commit/15cec061d28787c15affd477098e97d065a1c8fb) |
+| Ivan Gabrovsky | https://github.com/IvaniGabrovsky/text-ssg-tool | (https://ivanigabrovsky.github.io/text-ssg-tool-docs/) |
 https://blogforwebdevelopment.blogspot.com/2022/10/lab-6-blog.html
 
