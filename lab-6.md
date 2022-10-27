@@ -95,4 +95,5 @@ When you have completed all the requirements above, please add your details to t
 | Neil An | | https://neilan99.github.io/docusaurus-sample/ |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/10/lab-6-blog.html | https://ivanigabrovsky.github.io/text-ssg-tool-docs/ | [78447ae](https://github.com/IvaniGabrovsky/text-ssg-tool/commit/78447ae38511f880e3cde87e617a74689dc2ba9c) |
 | Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/docusaurus-179p | https://lostbutton.github.io/my-doc/ | [090f062](https://github.com/LostButton/my-button-ssg/commit/090f062c18a2c74a73670e226f6f22cd4b3a3511) |
+| Piotr Drozd | https://dev.to/pdr0zd/learning-about-ssg-features-with-docusarus-146e |https://p-dr0zd.github.io/pdrozdSSG-Docusaurus/ | [eefb760](https://github.com/P-DR0ZD/pdrozd-ssg/commit/eefb760a5620a5ee753c23b25800561e46333c0f) |
 
