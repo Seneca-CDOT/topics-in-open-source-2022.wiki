@@ -646,3 +646,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+#### [P-DR0ZD](https://github.com/P-DR0ZD) - Piotr Drozd
+
+##### Issues
+
+1. https://github.com/mcruzdev/free-programming-ebooks/issues/7
+2. https://github.com/dzikoysk/reposilite/issues/1604
+3. https://github.com/AnkitaMalik22/devmate/issues/35
+4. https://github.com/cuttle-cards/cuttle/issues/183
+
+##### Pull Requests
+
+1. https://github.com/mcruzdev/free-programming-ebooks/pull/8
+2. https://github.com/dzikoysk/reposilite/pull/1607
+3. https://github.com/AnkitaMalik22/devmate/pull/69
+4. https://github.com/cuttle-cards/cuttle/pull/184
+
+##### Blog Posts
+
+1. https://dev.to/pdr0zd/hacktoberfest-week-1-4fi1
+2. https://dev.to/pdr0zd/hacktober-fest-week-2-3ol8
+3. https://dev.to/pdr0zd/hacktoberfest-week-3-17go
+4. https://dev.to/pdr0zd/hacktoberfest-week-4-27l0
+
+
