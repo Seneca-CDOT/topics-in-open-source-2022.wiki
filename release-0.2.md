@@ -588,7 +588,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/rudychung/my-first-hacktoberfest-pr-5ec2
 1. https://dev.to/rudychung/my-second-hacktoberfest-pr-138l
-1. 
+1. https://dev.to/rudychung/my-third-hacktoberfest-pr-4150
 1. 
 1. 
 
