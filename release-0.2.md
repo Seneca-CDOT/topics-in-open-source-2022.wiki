@@ -320,7 +320,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/devils2ndself/hacktoberfest-pr2-windows-isnt-the-greatest-os-for-development-4f41
 1. https://dev.to/devils2ndself/hacktoberfest-pr3-monorepos-are-cool-but-come-at-a-cost-n9j
 1. https://dev.to/devils2ndself/hacktoberfest-pr4-back-to-the-roots-34nh
-1. _TODO_
+1. https://dev.to/devils2ndself/hacktoberfestend-2mkk
 
 ***
 #### [liutng](https://github.com/liutng) - Tong Liu
