@@ -305,18 +305,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Seneca-CDOT/telescope/issues/3699
 1. https://github.com/intel/cve-bin-tool/issues/2168
 1. https://github.com/provectus/kafka-ui/issues/2721
+1. https://github.com/GingerKiwi/alice-game/issues/5
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3701
 1. https://github.com/intel/cve-bin-tool/pull/2171
 1. https://github.com/provectus/kafka-ui/pull/2804
+1. https://github.com/GingerKiwi/alice-game/pull/8
 
 ##### Blog Posts
 
 1. https://dev.to/devils2ndself/language-is-key-for-supporting-the-nation-3j7h
 1. https://dev.to/devils2ndself/hacktoberfest-pr2-windows-isnt-the-greatest-os-for-development-4f41
 1. https://dev.to/devils2ndself/hacktoberfest-pr3-monorepos-are-cool-but-come-at-a-cost-n9j
+1. _TODO_
+1. _TODO_
 
 ***
 #### [liutng](https://github.com/liutng) - Tong Liu
