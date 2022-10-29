@@ -123,3 +123,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
+| Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab8-2dfp | [1c97eeb](https://github.com/dadolhay/dadolhay-ssg/commit/1c97eeb72251c038b96f70d4d5296f353e949a6a) |
