@@ -110,3 +110,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Your Release on the chosen Package Registry (URL)   |
 |---------------|-------------------------|-----------------------------------------------------|
+| Denes Adam Dolhay | TBD | https://www.npmjs.com/package/@dadolhay/ssg |
