@@ -382,18 +382,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://github.com/Seneca-CDOT/telescope/issues/3697
 * https://github.com/oscarmorrison/md-page/issues/60
 * https://github.com/Seneca-CDOT/telescope/issues/3734
+* https://github.com/BrandonArmand/Binari/issues/69
 
 ##### Pull Requests
 
 * https://github.com/Seneca-CDOT/telescope/pull/3700
 * https://github.com/oscarmorrison/md-page/pull/61
 * https://github.com/Seneca-CDOT/telescope/pull/3735
+* https://github.com/BrandonArmand/Binari/pull/75
 
 ##### Blog Posts
 
 * https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-1-blog.html
 * https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-2-bog.html
 * https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-3-blog.html
+* https://blogforwebdevelopment.blogspot.com/2022/10/octoberfest-week-3-blog_29.html
+* Week 4 blog has the same name as week 3 with the number 29 added to it. Just to make this clear.
 
 ***
 
