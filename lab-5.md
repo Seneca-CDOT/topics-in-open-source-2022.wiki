@@ -450,3 +450,4 @@ When you have completed all the requirements above, please add your details to t
 | Batuhan Ipci | https://dev.to/batunpc/palpatine-on-timemachine-5a99 | [8ceba56](https://github.com/batunpc/palpatine/commit/8ceba563c94beea476130fbc9b162e0775c319c2) |
 | Rohan Kaicker | https://dev.to/rokaicker/understanding-git-rebase-and-git-commit-amend-4maj | [7e75863](https://github.com/rokaicker/StaticSiteGenerator/commit/7e75863be343cc5fec6c40d4c8e16df6912e7702) |
 | Tymur Levtsun | https://dev.to/myrfion/izyum-refactoring-5757 | [e7d2798](https://github.com/Myrfion/izyum/commit/e7d2798d1e19872e9ba91b5e3727224703ed0412) |
+| Arryell Parris | https://dev.to/aparris21/refactoring-my-ssg-41il | [1788725](https://github.com/a-parris21/ap21-ssg/commit/1788725dadf2e17440be707c50e63c6c5658a550) |
