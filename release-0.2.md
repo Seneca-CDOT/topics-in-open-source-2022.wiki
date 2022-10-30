@@ -508,22 +508,23 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/seths10/Quotes-Generator/issues/18
 2. https://github.com/makoteq/metaxa/issues/23
-3.
-4.
+3. https://github.com/AnkitaMalik22/devmate/issues/94
+4. https://github.com/ayoayco/astro-reactive-library/issues/162
 
 ##### Pull Requests
 
 1. https://github.com/seths10/Quotes-Generator/pull/21
 2. https://github.com/makoteq/metaxa/pull/24
-3.
-4.
+3. https://github.com/AnkitaMalik22/devmate/pull/99
+4. https://github.com/ayoayco/astro-reactive-library/pull/164
 
 ##### Blog Posts
 
 1. https://dev.to/neilan99/my-first-pr-for-hacktoberfest-b9d
 2. https://dev.to/neilan99/my-second-pr-for-hacktoberfest-4geh
-3.
-4.
+3. https://dev.to/neilan99/my-third-hacktoberfest-pr-823
+4. https://dev.to/neilan99/my-fourth-hacktoberfest-pr-4oni
+5. https://dev.to/neilan99/hacktoberfest-recap-1ll5
 
 ***
 
