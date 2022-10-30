@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------|
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab7-2m3j | [1a62c3e](https://github.com/dadolhay/dadolhay-ssg/commit/1a62c3e6defa13dc8b6140da3f7041be1c8513e5) |
+| Maxim Nosov | https://dev.to/mnosov622/static-analysis-tools-3de0 | [9acd5cc](https://github.com/mnosov622/simple-ssg1/commit/9acd5ccfb5e62905c89492e5384c02aee24c262b)
