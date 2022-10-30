@@ -208,6 +208,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 4. https://dev.to/mnosov622/hacktoberfest-pr4-2l60
 
+5. https://dev.to/mnosov622/hacktoberfest-summary-2nmb
+
 ***
 
 [alexsam29](https://github.com/alexsam29) - Alexander Samaniego
