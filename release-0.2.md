@@ -538,21 +538,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/withfig/autocomplete/issues/1535
 2. https://github.com/Seneca-CDOT/telescope/issues/3614
 3. https://github.com/Seneca-CDOT/telescope/issues/3692
-4. WIP
+4. https://github.com/lostdesign/linked/issues/160
 
 ##### Pull Requests
 
 1. https://github.com/withfig/autocomplete/pull/1569
 2. https://github.com/Seneca-CDOT/telescope/pull/3691
 3. https://github.com/Seneca-CDOT/telescope/pull/3722
-4. Coming soon
+4. https://github.com/lostdesign/linked/pull/187
 
 ##### Blog Posts
 
 1. https://dev.to/tdaw/hacktoberfest-week-1-first-time-contributions-30el
 2. https://dev.to/tdaw/hacktoberfest-fixing-a-ui-bug-40eh
 3. https://dev.to/tdaw/hacktoberfest-pr-3-improving-documentation-3kg
-4. 
+4. https://dev.to/tdaw/hacktoberfest-wrap-up-minor-contribution-to-linked-196o
 
 #### [Wonkeun No](https://github.com/Genne23v) - Wonkeun No
 
