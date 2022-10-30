@@ -245,6 +245,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 4. https://dev.to/alexsam29/hacktoberfest-week-4-finding-and-creating-issues-j79
 
+5. https://dev.to/alexsam29/hacktoberfest-recap-bj6
+
 ***
 
 #### [cychu42](https://github.com/cychu42) - Chen-Yuan Chu
