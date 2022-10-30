@@ -456,23 +456,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/intel/cve-bin-tool/issues/2118
-* https://github.com/ifmeorg/ifme/issues/2155
-* 
-* 
+* https://github.com/intel/cve-bin-tool/issues/2118
+* https://github.com/ifmeorg/ifme/issues/2128
+* https://github.com/esatya/rahat-agency/issues/235
 
 ##### Pull Requests
 
 1. https://github.com/intel/cve-bin-tool/pull/2123
-2. https://github.com/ifmeorg/ifme/pull/2176
-3. 
-4. 
+2. https://github.com/intel/cve-bin-tool/pull/2123
+3. https://github.com/ifmeorg/ifme/pull/2181
+4. https://github.com/esatya/rahat-agency/pull/234
 
 ##### Blog Posts
 
 1. https://dev.to/saminarp/things-i-learned-through-my-first-hacktoberfest-pull-requests-4na1
-2. 
-3. 
-4. 
+2. https://dev.to/saminarp/on-persistence-collaboration-trial-and-error-hacktoberfest-2022-3igh
+3. https://dev.to/saminarp/how-muay-thai-and-powerlifting-made-me-a-better-programmer-hacktoberfest-wrap-up-46g0
 
 ***
 
