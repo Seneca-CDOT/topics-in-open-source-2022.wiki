@@ -101,3 +101,4 @@ When you have completed all the requirements above, please add your details to t
 | Tong Liu | https://dev.to/liutng/reflect-on-lab-6-3j6c  | https://liutng.github.io/docusaurus-copy/ | [72c3edb](https://github.com/liutng/SSGifier/commit/72c3edbbf5aaf397a9ba3b96b79088cf2c9d4bb5)|
 | Stefan Frunza | https://dev.to/sfrunza13/docusoaring-511o  | https://sfrunza13.github.io/docusaur/ | [7435a0e](https://github.com/sfrunza13/SiteGenerationTool/commit/7435a0eeb73b46622e4c0ab0f7d9918aca75141c)|
 | Eakampreet Singh| https://dev.to/eakam/adding-link-markdown-support-to-rostgen-4gce | https://eakam1007.github.io/docusaurus-sample/ | [fcb6a44](https://github.com/Eakam1007/rost_gen/commit/fcb6a44c990898cfc7ff4c3f6c3b35770d37eee2) |
+| Anshul Gandhi | https://dev.to/anshul137/dps909-blog-lab-6-intro-to-docusaurus-1gnf | https://anshul137.github.io/docusaurus-sample-repo/ | [ca0f2f2](https://github.com/anshul137/ag-ssg/commit/3087bb1b1fb41790415b0c56c24b8d68d9e091a2) |
