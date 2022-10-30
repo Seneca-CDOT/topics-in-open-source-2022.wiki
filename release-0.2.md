@@ -222,7 +222,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 3. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/issues/19
 
-4.
+4. https://github.com/arpitghura/typing-test/issues/44
 
 ### Pull Requests 
 
@@ -232,7 +232,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 3. https://github.com/Google-Developer-Student-Club-RJIT/remotebirdjobs-frontend/pull/48
 
-4.
+4. https://github.com/arpitghura/typing-test/pull/48
 
 
 ### Blog Posts
@@ -243,7 +243,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 3. https://dev.to/alexsam29/hacktoberfest-week-3-enhancing-a-feature-3iin
 
-4.
+4. https://dev.to/alexsam29/hacktoberfest-week-4-finding-and-creating-issues-j79
 
 ***
 
