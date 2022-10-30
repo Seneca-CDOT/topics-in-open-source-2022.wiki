@@ -549,7 +549,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/tdaw/hacktoberfest-week-1-first-time-contributions-30el
 2. https://dev.to/tdaw/hacktoberfest-fixing-a-ui-bug-40eh
-3. [WIP](https://dev.to/tdaw/hacktoberfest-pr-3-improving-documentation-3kg)
+3. https://dev.to/tdaw/hacktoberfest-pr-3-improving-documentation-3kg
 4. 
 
 #### [Wonkeun No](https://github.com/Genne23v) - Wonkeun No
