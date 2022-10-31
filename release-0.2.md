@@ -686,21 +686,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/3535
-* 
+* https://github.com/AppFlowy-IO/AppFlowy/issues/1345
 * 
 * 
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3702
-1. 
+1. https://github.com/AppFlowy-IO/AppFlowy/pull/1403
 1. 
 1. 
 
 ##### Blog Posts
 
 1. https://dev.to/eakam/hacktoberfest-part-1-4kaf
-1. 
+1. https://dev.to/eakam/hacktoberfest-part-2-jl5
 1. 
 1. 
 1. 
