@@ -688,7 +688,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://github.com/Seneca-CDOT/telescope/issues/3535
 * https://github.com/AppFlowy-IO/AppFlowy/issues/1345
 * https://github.com/mgreiler/se-unlocked/issues/112
-* 
+* https://github.com/Seneca-CDOT/telescope/issues/3687
 
 ##### Pull Requests
 
