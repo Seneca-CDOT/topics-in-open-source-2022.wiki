@@ -585,22 +585,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://github.com/ACM-VIT/golly-bot/issues/59
 * https://github.com/gregrickaby/reddit-image-viewer/issues/391
 * https://github.com/gregrickaby/reddit-image-viewer/issues/409
-* 
+* https://github.com/JianLoong/word-cloud-generator/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/ACM-VIT/golly-bot/pull/60
 1. https://github.com/gregrickaby/reddit-image-viewer/pull/407
 1. https://github.com/gregrickaby/reddit-image-viewer/pull/413
-1. 
+1. https://github.com/JianLoong/word-cloud-generator/pull/13
 
 ##### Blog Posts
 
 1. https://dev.to/rudychung/my-first-hacktoberfest-pr-5ec2
 1. https://dev.to/rudychung/my-second-hacktoberfest-pr-138l
 1. https://dev.to/rudychung/my-third-hacktoberfest-pr-4150
-1. 
-1. 
+1. https://dev.to/rudychung/my-fourth-hacktoberfest-pr-4amf
+1. https://dev.to/rudychung/my-hacktoberfest-recap-mc2
 
 ***
 
