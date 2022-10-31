@@ -450,7 +450,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/batunpc/may-the-merge-be-with-you-hacktoberfest-1ok2
 2. https://dev.to/batunpc/unit-testing-like-a-hacker-1e3m
-3. _Coming soon_ 
+3. https://dev.to/batunpc/easter-eggs-in-hacktoberfest-11ei
 
 ***
 
