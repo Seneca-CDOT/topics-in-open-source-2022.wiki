@@ -411,14 +411,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://github.com/whyboris/Video-Hub-App/issues/726
 * https://github.com/adonisjs/docs.adonisjs.com/issues/180 & https://github.com/adonisjs/docs.adonisjs.com/issues/147
 * https://github.com/tinyhttp/tinyhttp/issues/360
-*
+* https://github.com/naveennamani/offline-docs/issues/2 
 
 ##### Pull Requests
 
 1. https://github.com/whyboris/Video-Hub-App/pull/772
 2. https://github.com/adonisjs/docs.adonisjs.com/pull/189 & https://github.com/adonisjs/docs.adonisjs.com/pull/191
 3. https://github.com/tinyhttp/tinyhttp/pull/363
-4.
+4. https://github.com/naveennamani/offline-docs/pull/14
 
 ##### Blog Posts
 
