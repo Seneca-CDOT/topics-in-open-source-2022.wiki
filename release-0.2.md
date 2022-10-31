@@ -679,4 +679,32 @@ Please add a section for yourself to this document, copy/pasting the template be
 3. https://dev.to/pdr0zd/hacktoberfest-week-3-17go
 4. https://dev.to/pdr0zd/hacktoberfest-week-4-27l0
 
+***
+
+#### [Eakam1007](https://github.com/Eakam1007) - Eakampreet Singh
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3535
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/3702
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. https://dev.to/eakam/hacktoberfest-part-1-4kaf
+1. 
+1. 
+1. 
+1. 
+
+***
+
 
