@@ -426,7 +426,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/rokaicker/hacktoberfest-week-2-pt-1-me1
 3. https://dev.to/rokaicker/hacktoberfest-week-2-pt-2-273i
 4. https://dev.to/rokaicker/final-hacktoberfest-pr-b5f
-5. 
+5. https://dev.to/rokaicker/hacktoberfest-conclusion-4bko
 
 ***
 
