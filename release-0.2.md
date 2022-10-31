@@ -604,7 +604,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-#### [Stefan Frunza](https://github.com/sfrunza13) - Stefan Frunza
+#### [sfrunza13](https://github.com/sfrunza13) - Stefan Frunza
 
 ##### Issues
 
