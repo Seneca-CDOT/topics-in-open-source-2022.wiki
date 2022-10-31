@@ -552,6 +552,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/tdaw/hacktoberfest-fixing-a-ui-bug-40eh
 3. https://dev.to/tdaw/hacktoberfest-pr-3-improving-documentation-3kg
 4. https://dev.to/tdaw/hacktoberfest-wrap-up-minor-contribution-to-linked-196o
+5. https://dev.to/tdaw/hacktoberfest-sum-up-4cfe
 
 #### [Wonkeun No](https://github.com/Genne23v) - Wonkeun No
 
