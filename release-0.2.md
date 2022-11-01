@@ -709,4 +709,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+#### [Myrfion](https://github.com/myrfion) - Tymur Levtsun
+
+##### Issues
+
+* https://github.com/narze/react-useless/issues/153
+* https://github.com/ufosc/Club_Website_2/issues/55
+* https://github.com/distributeaid/distributeaid.org/issues/815
+* https://github.com/OrcaCollective/techbloc-directory/issues/21
+
+##### Pull Requests
+
+1. https://github.com/narze/react-useless/pull/158
+1. https://github.com/ufosc/Club_Website_2/pull/57
+1. https://github.com/distributeaid/distributeaid.org/pull/818
+1. https://github.com/OrcaCollective/techbloc-directory/pull/22
+
+##### Blog Posts
+
+1. https://dev.to/myrfion/hacktoberfest-part-1-made-useless-stuff-3loa
+1. https://dev.to/myrfion/hacktoberfest-part-2-made-something-small-and-usefull-1j74
+1. https://dev.to/myrfion/hacktoberfest-part-3-some-e2e-tests-46b8
+1. https://dev.to/myrfion/hacktoberfest-part-4-final-contribution-n1l
+
+***
 
