@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 | Maxim Nosov | https://dev.to/mnosov622/static-analysis-tools-3de0 | [9acd5cc](https://github.com/mnosov622/simple-ssg1/commit/9acd5ccfb5e62905c89492e5384c02aee24c262b)
 | Piotr Drozd | https://dev.to/pdr0zd/adding-a-code-formatter-and-a-linter-to-my-ssg-5fck | [e22e997](https://github.com/P-DR0ZD/pdrozd-ssg/commit/e22e9975cec9364a227ba1f5b6bd2fd18fe76e34)
 | Neil An | https://dev.to/neilan99/adding-static-analysis-to-my-ssg-2c | [c7b25b9c](https://github.com/NeilAn99/nan1-ssg/commit/c7b25b9c825025e1b9f4ec83f51000f47ec128a9)
+| Mario Leonardo | https://dev.to/ririio/working-with-linter-3bip | [c423283](https://github.com/Ririio/ririio-ssg/commit/c4232834cd7fe40a22f30544f76d7443bdd25b59)
