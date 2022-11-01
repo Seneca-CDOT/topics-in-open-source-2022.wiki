@@ -697,7 +697,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Seneca-CDOT/telescope/pull/3702
 1. https://github.com/AppFlowy-IO/AppFlowy/pull/1403
 1. https://github.com/mgreiler/se-unlocked/pull/172
-1. https://dev.to/eakam/hacktoberfest-part-4-15eb
+1. https://github.com/Seneca-CDOT/telescope/pull/3751
 
 ##### Blog Posts
 
