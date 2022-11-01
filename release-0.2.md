@@ -705,7 +705,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/eakam/hacktoberfest-part-2-jl5
 1. https://dev.to/eakam/hacktoberfest-part-3-2fg2
 1. https://dev.to/eakam/hacktoberfest-part-4-15eb
-1. 
+1. https://dev.to/eakam/hacktoberfest-recap-bli
 
 ***
 
