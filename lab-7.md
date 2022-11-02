@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 | Neil An | https://dev.to/neilan99/adding-static-analysis-to-my-ssg-2c | [c7b25b9c](https://github.com/NeilAn99/nan1-ssg/commit/c7b25b9c825025e1b9f4ec83f51000f47ec128a9)
 | Mario Leonardo | https://dev.to/ririio/working-with-linter-3bip | [c423283](https://github.com/Ririio/ririio-ssg/commit/c4232834cd7fe40a22f30544f76d7443bdd25b59)
 | Tong liu | https://dev.to/liutng/formatter-and-linter-for-c-lab7-3iea | [dcc97b9](https://github.com/liutng/SSGifier/commit/dcc97b946c46f0be7adf12417ea7aa1f1edca402) |
+| Anshul Gandhi | https://dev.to/anshul137/dps909-blog-lab-7-intro-to-static-analysis-26df | [0d6c081](https://github.com/anshul137/ag-ssg/commit/0d6c0813c14a58d4609dd947482973f56b5314eb) |
