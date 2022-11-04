@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/prettier-eslint-1kp8 | [0863e5e](https://github.com/LostButton/my-button-ssg/commit/0863e5edfb77fc479b6153ec23397796e65304e7) |
 | Chen-Yuan Chu | https://dev.to/cychu42/static-analysis-tooling-2egk | [731ebaa](https://github.com/cychu42/staticSiteCon/commit/731ebaa4c142f7b09a230f886af940d52c76145d) |
 | Artem Tanyhin | https://dev.to/devils2ndself/formatting-and-linting-in-go-3jkf | [27e773c](https://github.com/devils2ndself/SSGo/commit/27e773ce57057bd68636eda524aeb9c7f3bede51) |
+| Rudy Chung | https://dev.to/rudychung/osd600-lab-7-44cd | [7471168d](https://github.com/rudychung/SauSaGe/commit/7471168d31ca5eb623013de63e52067452c3f875) |
