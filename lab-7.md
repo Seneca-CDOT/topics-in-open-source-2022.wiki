@@ -145,3 +145,4 @@ When you have completed all the requirements above, please add your details to t
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-7-static-analysis-tools-5402 | [bcde670f](https://github.com/alexsam29/ssg-cli-tool/commit/bcde670fb80c102fcdd37d4febdd39b99b4b7ca1) |
 | Wonkeun No | https://dev.to/genne23v/for-contributors-to-my-openssg-5c65 | [fd96f5e](https://github.com/Genne23v/wk-ssg/commit/fd96f5e1195c42bb46f988aeba2f5c20124a124e) |
 | Stefan Frunza | https://dev.to/sfrunza13/lab7-format-and-lint-3pfl | [9152894](https://github.com/sfrunza13/SiteGenerationTool/commit/9152894bdb59da1c0558062f76d678a85d2e62c3) |
+| Eakampreet Singh | https://dev.to/eakam/adding-formatter-and-linter-to-rostgen-32o5 | [31f9a25](https://github.com/Eakam1007/rost_gen/commit/31f9a254dbada05738f36d545ae5b843fa4bc62c) |
