@@ -142,4 +142,5 @@ When you have completed all the requirements above, please add your details to t
 | Chen-Yuan Chu | https://dev.to/cychu42/static-analysis-tooling-2egk | [731ebaa](https://github.com/cychu42/staticSiteCon/commit/731ebaa4c142f7b09a230f886af940d52c76145d) |
 | Artem Tanyhin | https://dev.to/devils2ndself/formatting-and-linting-in-go-3jkf | [27e773c](https://github.com/devils2ndself/SSGo/commit/27e773ce57057bd68636eda524aeb9c7f3bede51) |
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-7-44cd | [7471168d](https://github.com/rudychung/SauSaGe/commit/7471168d31ca5eb623013de63e52067452c3f875) |
-| Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-7-static-analysis-tools-5402 | [bcde670f](https://github.com/alexsam29/ssg-cli-tool/commit/bcde670fb80c102fcdd37d4febdd39b99b4b7ca1)
+| Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-7-static-analysis-tools-5402 | [bcde670f](https://github.com/alexsam29/ssg-cli-tool/commit/bcde670fb80c102fcdd37d4febdd39b99b4b7ca1) |
+| Wonkeun No | https://dev.to/genne23v/for-contributors-to-my-openssg-5c65 | [fd96f5e](https://github.com/Genne23v/wk-ssg/commit/fd96f5e1195c42bb46f988aeba2f5c20124a124e) |
