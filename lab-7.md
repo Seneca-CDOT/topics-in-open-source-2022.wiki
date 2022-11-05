@@ -146,5 +146,5 @@ When you have completed all the requirements above, please add your details to t
 | Wonkeun No | https://dev.to/genne23v/for-contributors-to-my-openssg-5c65 | [fd96f5e](https://github.com/Genne23v/wk-ssg/commit/fd96f5e1195c42bb46f988aeba2f5c20124a124e) |
 | Stefan Frunza | https://dev.to/sfrunza13/lab7-format-and-lint-3pfl | [9152894](https://github.com/sfrunza13/SiteGenerationTool/commit/9152894bdb59da1c0558062f76d678a85d2e62c3) |
 | Eakampreet Singh | https://dev.to/eakam/adding-formatter-and-linter-to-rostgen-32o5 | [31f9a25](https://github.com/Eakam1007/rost_gen/commit/31f9a254dbada05738f36d545ae5b843fa4bc62c) |
-| Batuhan Ipci | _in progress_ | [8f81d3b](https://github.com/batunpc/palpatine/commit/8f81d3b73e19e41b68aa0484faa0a2e0367f6331) |
+| Batuhan Ipci | https://dev.to/batunpc/static-analysis-tooling-with-cmake-6m7 | [8f81d3b](https://github.com/batunpc/palpatine/commit/8f81d3b73e19e41b68aa0484faa0a2e0367f6331) |
 | Samina Rahman Purba | https://dev.to/saminarp/write-clean-python-code-using-pylint-and-black-17e3 | [5d4e44c](https://github.com/saminarp/rwar/commit/5d4e44cd1cf15584c6db7ca43f1ec15901adbc84) |
