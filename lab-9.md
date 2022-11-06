@@ -99,3 +99,4 @@ When you have completed all the requirements above, please add your details to t
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
 | Denes Adam Dolhay | TBD | [job](https://github.com/dadolhay/dadolhay-ssg/actions/runs/3352396857/jobs/5554508794) | TBD |
+| Maxim Nosov | Blog | [3402442050](https://github.com/mnosov622/simple-ssg1/actions/runs/3402442050) | another repo |
