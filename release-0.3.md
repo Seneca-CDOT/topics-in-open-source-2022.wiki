@@ -80,3 +80,23 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-code-reviews
 
 ***
+
+#### [cychu42](https://github.com/cychu42) - Chen-Yuan Chu
+
+##### Issues
+
+* 
+* 
+
+##### Pull Requests
+
+1. 
+1. 
+
+##### Blog Posts
+
+1. 
+1. 
+1. 
+
+***
