@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|----------------|
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab8-2dfp | [1c97eeb](https://github.com/dadolhay/dadolhay-ssg/commit/1c97eeb72251c038b96f70d4d5296f353e949a6a) |
 | Maxim Nosov | https://dev.to/mnosov622/testing-the-tool-4kp | [a8d6a9c](https://github.com/mnosov622/simple-ssg1/commit/a8d6a9c34e4fbded324f5abe470c3365db329a96) | 
+| Mario Leonardo | https://dev.to/ririio/working-with-jest-framework-5777 | [456c12c](https://github.com/Ririio/ririio-ssg/commit/456c12c83d193f1039864a25b759497fa1405361) | 
