@@ -41,7 +41,7 @@ The external PR does **not** need to be merged by the deadline to be counted.
 
 ### 2. Internal Project Contribution
 
-Create ***at least 1 new Pull Request*** (i.e., you can do more if you want) to fix something in the [Telescope Issues](https://github.com/Seneca-CDOT/telescope/issues) or [IPC144 Issues](https://github.com/Seneca-ICTOER/IPC144/issues).  You are not limited to the existing Issues, and can file new ones, or have someone in the community suggest/file one for you.  Discuss your ideas in Slack or with your professor.
+Create ***at least 1 new Pull Request*** (i.e., you can do more if you want) to fix something in the [Telescope Issues](https://github.com/Seneca-CDOT/telescope/issues) or [IPC144 Issues](https://github.com/Seneca-ICTOER/Intro2C/issues).  You are not limited to the existing Issues, and can file new ones, or have someone in the community suggest/file one for you.  Discuss your ideas in Slack or with your professor.
 
 With lots of other students all working in the same project, you'll have to work together to break things down into small enough pieces, so everyone can collaborate on the same code. Make sure you work with other people, and don't try to do things alone.
 
