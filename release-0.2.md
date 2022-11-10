@@ -349,6 +349,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/liutng/reflect-on-pull-request-2-30na
 3. https://dev.to/liutng/reflect-for-pull-request-3-1497
 4. https://dev.to/liutng/reflect-for-pr-4-5do0
+5. https://dev.to/liutng/a-very-late-coming-reflect-for-hacktober-2022-event-4680
 
 ***
 
