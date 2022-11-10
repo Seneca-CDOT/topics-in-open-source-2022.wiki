@@ -111,3 +111,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Your Release on the chosen Package Registry (URL)   |
 |---------------|-------------------------|-----------------------------------------------------|
 | Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab10-4pe | https://www.npmjs.com/package/@dadolhay/ssg |
+| Maxim Nosov | https://dev.to/mnosov622/software-release-using-npm-52l9 | https://www.npmjs.com/package/simple-ssg1 |
