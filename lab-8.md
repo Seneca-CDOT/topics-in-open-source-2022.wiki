@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 | Maxim Nosov | https://dev.to/mnosov622/testing-the-tool-4kp | [a8d6a9c](https://github.com/mnosov622/simple-ssg1/commit/a8d6a9c34e4fbded324f5abe470c3365db329a96) | 
 | Mario Leonardo | https://dev.to/ririio/working-with-jest-framework-5777 | [456c12c](https://github.com/Ririio/ririio-ssg/commit/456c12c83d193f1039864a25b759497fa1405361) | 
 | Piotr Drozd | https://dev.to/pdr0zd/adding-tests-to-my-ssg-1e1c | [755a190](https://github.com/P-DR0ZD/pdrozd-ssg/commit/755a190c581a4134f7a536cd98e73ec26986394b) | 
+| Stefan Frunza | https://dev.to/sfrunza13/testing-4p15 | [125c19f](https://github.com/sfrunza13/SiteGenerationTool/commit/125c19fffe81da98275cf95b4cab29178e7221f1) | 
