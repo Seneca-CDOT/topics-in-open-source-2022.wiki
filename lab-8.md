@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Mario Leonardo | https://dev.to/ririio/working-with-jest-framework-5777 | [456c12c](https://github.com/Ririio/ririio-ssg/commit/456c12c83d193f1039864a25b759497fa1405361) | 
 | Piotr Drozd | https://dev.to/pdr0zd/adding-tests-to-my-ssg-1e1c | [755a190](https://github.com/P-DR0ZD/pdrozd-ssg/commit/755a190c581a4134f7a536cd98e73ec26986394b) | 
 | Stefan Frunza | https://dev.to/sfrunza13/testing-4p15 | [125c19f](https://github.com/sfrunza13/SiteGenerationTool/commit/125c19fffe81da98275cf95b4cab29178e7221f1) | 
+| Tong Liu | https://dev.to/liutng/a-reflect-for-lab-8-163p | [4a4cb2e](https://github.com/liutng/SSGifier/pull/18/commits/4a4cb2efc16605a3a899abf7fcf5b45c5225be5c)
