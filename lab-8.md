@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 | Wonkeun No | https://dev.to/genne23v/adding-unit-testing-to-openssg-1adh | [a3efdc9](https://github.com/Genne23v/OpenSSG/commit/a3efdc9f68b713306acb1537e1f8c444b123299f) |
 | Chen-Yuan Chu | https://dev.to/cychu42/1-2-3-testing-setting-up-tests-27dk | [41e33fc](https://github.com/cychu42/staticSiteCon/commit/41e33fc98866a83728983cc13bab5d2f3ee734a4) |
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-8-1a0i | [e2354a29](https://github.com/rudychung/SauSaGe/commit/e2354a294b7d7b10cce5a0857e6162ecf542a3df) |
+| Anshul Gandhi | https://dev.to/anshul137/dps909-blog-lab-8-automated-testing-4kgf | [0347f5c](https://github.com/anshul137/ag-ssg/commit/0347f5c4afbd53df748ed19e804786341bd1e8c2#diff-e07d531ac040ce3f40e0ce632ac2a059d7cd60f20e61f78268ac3be015b3b28f) |
