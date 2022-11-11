@@ -149,3 +149,4 @@ When you have completed all the requirements above, please add your details to t
 | Batuhan Ipci | https://dev.to/batunpc/static-analysis-tooling-with-cmake-6m7 | [8f81d3b](https://github.com/batunpc/palpatine/commit/8f81d3b73e19e41b68aa0484faa0a2e0367f6331) |
 | Samina Rahman Purba | https://dev.to/saminarp/write-clean-python-code-using-pylint-and-black-17e3 | [5d4e44c](https://github.com/saminarp/rwar/commit/5d4e44cd1cf15584c6db7ca43f1ec15901adbc84) |
 | Gulnur Baimukhambetova | https://dev.to/gulyapulya/how-to-beautify-your-code-and-make-contributions-easy-35g9 | [8ace021](https://github.com/gulyapulya/SSGulnur/commit/8ace021b1882e9f0f09d34a41c86bdf465e5fd6a) |
+| Tymur Levtsun | https://dev.to/myrfion/improving-izyum-development-experience-3n7i | [fb38d42](https://github.com/Myrfion/izyum/commit/fb38d42e92c1704b7ef561996b5e82afbcb6fdf4) |
