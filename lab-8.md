@@ -133,3 +133,4 @@ When you have completed all the requirements above, please add your details to t
 | Artem Tanyhin | https://dev.to/devils2ndself/unit-testing-in-go-cd7 | [9f25af0](https://github.com/devils2ndself/SSGo/commit/9f25af0576db112f69f894bec71bbf8a25c5f187) |
 | Neil An | https://dev.to/neilan99/adding-tests-to-my-ssg-j82 | [ce3f6358](https://github.com/NeilAn99/nan1-ssg/commit/ce3f6358ff0605a99b57fc9d124b8372ef4f265d) |
 | Wonkeun No | https://dev.to/genne23v/adding-unit-testing-to-openssg-1adh | [a3efdc9](https://github.com/Genne23v/OpenSSG/commit/a3efdc9f68b713306acb1537e1f8c444b123299f) |
+| Chen-Yuan Chu | https://dev.to/cychu42/1-2-3-testing-setting-up-tests-27dk | [41e33fc](https://github.com/cychu42/staticSiteCon/commit/41e33fc98866a83728983cc13bab5d2f3ee734a4) |
