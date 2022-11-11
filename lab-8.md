@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-8-1a0i | [e2354a29](https://github.com/rudychung/SauSaGe/commit/e2354a294b7d7b10cce5a0857e6162ecf542a3df) |
 | Anshul Gandhi | https://dev.to/anshul137/dps909-blog-lab-8-automated-testing-4kgf | [0347f5c](https://github.com/anshul137/ag-ssg/commit/0347f5c4afbd53df748ed19e804786341bd1e8c2#diff-e07d531ac040ce3f40e0ce632ac2a059d7cd60f20e61f78268ac3be015b3b28f) |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/11/lab-8-blog.html | [c26f184](https://github.com/IvaniGabrovsky/text-ssg-tool/commit/c26f1841cb13d140ff4a42ced2927e80ece0ae02) |
+| Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-8-testing-j2a | [dff551f](https://github.com/alexsam29/ssg-cli-tool/commit/dff551f7690bf7caaa3db6902b934145df401853)
