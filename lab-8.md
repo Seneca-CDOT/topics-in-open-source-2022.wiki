@@ -134,3 +134,4 @@ When you have completed all the requirements above, please add your details to t
 | Neil An | https://dev.to/neilan99/adding-tests-to-my-ssg-j82 | [ce3f6358](https://github.com/NeilAn99/nan1-ssg/commit/ce3f6358ff0605a99b57fc9d124b8372ef4f265d) |
 | Wonkeun No | https://dev.to/genne23v/adding-unit-testing-to-openssg-1adh | [a3efdc9](https://github.com/Genne23v/OpenSSG/commit/a3efdc9f68b713306acb1537e1f8c444b123299f) |
 | Chen-Yuan Chu | https://dev.to/cychu42/1-2-3-testing-setting-up-tests-27dk | [41e33fc](https://github.com/cychu42/staticSiteCon/commit/41e33fc98866a83728983cc13bab5d2f3ee734a4) |
+| Rudy Chung | https://dev.to/rudychung/osd600-lab-8-1a0i | [e2354a29](https://github.com/rudychung/SauSaGe/commit/e2354a294b7d7b10cce5a0857e6162ecf542a3df) |
