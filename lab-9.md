@@ -102,4 +102,5 @@ When you have completed all the requirements above, please add your details to t
 | Maxim Nosov | Blog | [3402442050](https://github.com/mnosov622/simple-ssg1/actions/runs/3402442050) | another repo |
 | Mario Leonardo | TBD | [5764081485](https://github.com/Ririio/ririio-ssg/actions/runs/3453466264/jobs/5764081485) | TBD |
 | Anshul Gandhi | TBD | [5768048381](https://github.com/anshul137/ag-ssg/actions/runs/3455783304/jobs/5768048381) | TBD |
+| Gulnur Baimukhambetova | In progress | [3457404706](https://github.com/gulyapulya/SSGulnur/actions/runs/3457404706) | In progress |
 
