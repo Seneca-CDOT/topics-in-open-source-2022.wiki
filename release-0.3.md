@@ -139,7 +139,6 @@ Add your information and links below:
 
 ***
 
-***
 
 #### [batunpc](https://github.com/batunpc) - Batuhan Ipci
 ##### Issues
@@ -157,8 +156,6 @@ Add your information and links below:
 1. External - 
 1. Internal - 
 1. Reviews -
-
-***
 
 ***
 
