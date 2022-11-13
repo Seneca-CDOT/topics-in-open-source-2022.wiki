@@ -100,3 +100,23 @@ Add your information and links below:
 1. 
 
 ***
+
+#### [dadolhay](https://github.com/dadolhay) - Denes Adam Dolhay
+##### Issues
+
+* External -
+* Internal -
+
+##### Pull Requests
+
+1. External -
+1. Internal -
+
+##### Blog Posts
+
+1. External - 
+1. Internal - 
+1. PR1 -
+1. PR2 -
+
+***
