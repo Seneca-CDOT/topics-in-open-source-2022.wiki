@@ -119,3 +119,22 @@ Add your information and links below:
 1. Reviews -
 
 ***
+#### [Ririio](https://github.com/Ririio) - Mario Leonardo
+
+##### Issues
+
+* External - https://github.com/ShivamKun/Sakamoto/issues/119
+* 
+
+##### Pull Requests
+
+* External - https://github.com/example/pull/1
+*
+
+##### Blog Posts
+
+*
+*
+*
+
+***
