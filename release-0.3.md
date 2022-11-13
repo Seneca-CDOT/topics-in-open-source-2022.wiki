@@ -138,3 +138,45 @@ Add your information and links below:
 *
 
 ***
+
+***
+
+#### [batunpc](https://github.com/batunpc) - Batuhan Ipci
+##### Issues
+
+* External - 
+* Internal - https://github.com/humphd/my-photohub/issues/4
+
+##### Pull Requests
+
+1. External -
+1. Internal - https://github.com/humphd/my-photohub/pull/10
+
+##### Blog Posts
+
+1. External - 
+1. Internal - 
+1. Reviews -
+
+***
+
+***
+
+#### [saminarp](https://github.com/saminarp) - Samina Rahman Purba
+##### Issues
+
+* External - 
+* Internal - 
+
+##### Pull Requests
+
+1. External -
+1. Internal - 
+
+##### Blog Posts
+
+1. External - 
+1. Internal - 
+1. Reviews -
+
+***
