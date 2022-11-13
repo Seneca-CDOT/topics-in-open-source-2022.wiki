@@ -100,3 +100,4 @@ When you have completed all the requirements above, please add your details to t
 |------|----------------|------------------------------------------------|----------------------------|
 | Denes Adam Dolhay | TBD | [job](https://github.com/dadolhay/dadolhay-ssg/actions/runs/3352396857/jobs/5554508794) | TBD |
 | Maxim Nosov | Blog | [3402442050](https://github.com/mnosov622/simple-ssg1/actions/runs/3402442050) | another repo |
+| Mario Leonardo | TBD | [5764081485](https://github.com/Ririio/ririio-ssg/actions/runs/3453466264/jobs/5764081485) | TBD |
