@@ -116,7 +116,6 @@ Add your information and links below:
 
 1. External - 
 1. Internal - 
-1. PR1 -
-1. PR2 -
+1. Reviews -
 
 ***
