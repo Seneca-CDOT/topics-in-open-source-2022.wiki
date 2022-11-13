@@ -98,7 +98,7 @@ When you have completed all the requirements above, please add your details to t
 
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
-| Denes Adam Dolhay | TBD | [job](https://github.com/dadolhay/dadolhay-ssg/actions/runs/3352396857/jobs/5554508794) | [24](https://github.com/Ririio/ririio-ssg/pull/24) |
+| Denes Adam Dolhay | https://dev.to/dadolhay/osd600-lab9-5279 | [job](https://github.com/dadolhay/dadolhay-ssg/actions/runs/3352396857/jobs/5554508794) | [24](https://github.com/Ririio/ririio-ssg/pull/24) |
 | Maxim Nosov | Blog | [3402442050](https://github.com/mnosov622/simple-ssg1/actions/runs/3402442050) | another repo |
 | Mario Leonardo | TBD | [5764081485](https://github.com/Ririio/ririio-ssg/actions/runs/3453466264/jobs/5764081485) | TBD |
 | Anshul Gandhi | TBD | [5768048381](https://github.com/anshul137/ag-ssg/actions/runs/3455783304/jobs/5768048381) | TBD |
