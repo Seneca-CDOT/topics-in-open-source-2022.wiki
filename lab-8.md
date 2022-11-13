@@ -140,3 +140,4 @@ When you have completed all the requirements above, please add your details to t
 | Alexander Samaniego | https://dev.to/alexsam29/dps909-blog-lab-8-testing-j2a | [dff551f](https://github.com/alexsam29/ssg-cli-tool/commit/dff551f7690bf7caaa3db6902b934145df401853) |
 | Eakampreet Singh | https://dev.to/eakam/adding-automated-tests-to-rostgen-5858 | [a5d6d21](https://github.com/Eakam1007/rost_gen/commit/a5d6d215fb0ae1675473a250ddf347b7415d124b) |
 | Batuhan Ipci | _still writing_ | [d7fec47](https://github.com/batunpc/palpatine/commit/d7fec47a35ab27337d8475af67c131f522e820b3) |
+| Gulnur Baimukhambetova | https://dev.to/gulyapulya/javascript-testing-with-jest-5cke | [4ede6fa](https://github.com/gulyapulya/SSGulnur/commit/4ede6fa355bc9f241a4d4dcea5fff1393b10b8fe) |
