@@ -105,12 +105,12 @@ Add your information and links below:
 ##### Issues
 
 * External -
-* Internal -
+* Internal - https://github.com/Seneca-ICTOER/Intro2C/issues/175
 
 ##### Pull Requests
 
 1. External -
-1. Internal -
+1. Internal - https://github.com/Seneca-ICTOER/Intro2C/pull/176
 
 ##### Blog Posts
 
