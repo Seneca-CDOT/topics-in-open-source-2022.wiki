@@ -177,3 +177,25 @@ Add your information and links below:
 1. Reviews -
 
 ***
+#### [Liutng](https://github.com/liutng) - Tong Liu
+
+##### Issues
+
+1. https://github.com/AntennaPod/AntennaPod/issues/6152
+2. 
+3. 
+4. 
+
+##### Pull Requests
+
+1. https://github.com/AntennaPod/AntennaPod/pull/6186
+2. 
+3. 
+4. 
+##### Blog Posts
+
+1. https://dev.to/liutng/reflect-for-pr1-in-release-03-47m0
+2. 
+3. 
+4. 
+***
