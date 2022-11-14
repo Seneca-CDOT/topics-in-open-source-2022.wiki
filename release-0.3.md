@@ -199,3 +199,26 @@ Add your information and links below:
 3. 
 4. 
 ***
+
+#### [NeilAn99](https://github.com/NeilAn99) - Neil An
+
+##### Issues
+
+1. https://github.com/ayoayco/astro-reactive-library/issues/175
+2. 
+3. 
+4. 
+
+##### Pull Requests
+
+1. https://github.com/ayoayco/astro-reactive-library/pull/191
+2. 
+3. 
+4. 
+##### Blog Posts
+
+1. https://dev.to/neilan99/making-another-pr-to-a-repo-c8p
+2. 
+3. 
+4. 
+***
