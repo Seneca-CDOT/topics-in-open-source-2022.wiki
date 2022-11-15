@@ -114,7 +114,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. External - 
+1. External - https://dev.to/dadolhay/osd600-r03-external-j52
 1. Internal - 
 1. Reviews -
 
