@@ -104,4 +104,5 @@ When you have completed all the requirements above, please add your details to t
 | Anshul Gandhi | TBD | [5768048381](https://github.com/anshul137/ag-ssg/actions/runs/3455783304/jobs/5768048381) | TBD |
 | Gulnur Baimukhambetova | In progress | [3457404706](https://github.com/gulyapulya/SSGulnur/actions/runs/3457404706) | In progress |
 | Piotr Drozd | https://dev.to/pdr0zd/using-github-actions-to-automate-my-tests-4p4c | [3465296238](https://github.com/P-DR0ZD/pdrozd-ssg/actions/runs/3465296238) | [8c581ff](https://github.com/liutng/SSGifier/commit/8c581ff8d515cbab6b02e2c64502b23a34d32e8d#diff-077859f67c621cec7f31993d28e1256ef4f4a5de81968c69cb63c7f7ce140fe9) |
+| Tong Liu | https://dev.to/liutng/reflect-of-lab09-2p4f | [3464401840](https://github.com/liutng/SSGifier/actions/runs/3464401840) | [3466622227](https://github.com/P-DR0ZD/pdrozd-ssg/actions/runs/3466622227)|
 
