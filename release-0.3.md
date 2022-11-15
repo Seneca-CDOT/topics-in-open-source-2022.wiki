@@ -233,7 +233,7 @@ Add your information and links below:
  
 ##### Pull Requests
 
-1. https://github.com/ayoayco/astro-reactive-library/pull/191 _(Internal)_
+1. https://github.com/humphd/my-photohub/pull/9 _(Internal)_
 2. _WIP_
 
 ##### Blog Posts
