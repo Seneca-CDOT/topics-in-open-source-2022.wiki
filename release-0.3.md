@@ -221,4 +221,24 @@ Add your information and links below:
 2. 
 3. 
 4. 
+
+***
+
+#### [SerpentBytes](https://github.com/SerpentBytes) - Taimoor Dawami
+
+##### Issues
+
+1. https://github.com/humphd/my-photohub/issues/1 _(Internal)_
+2. _WIP_
+ 
+##### Pull Requests
+
+1. https://github.com/ayoayco/astro-reactive-library/pull/191 _(Internal)_
+2. _WIP_
+
+##### Blog Posts
+
+1. _WIP_
+2. _WIP_
+3. _WIP_
 ***
