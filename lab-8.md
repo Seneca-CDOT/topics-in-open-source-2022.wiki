@@ -142,3 +142,4 @@ When you have completed all the requirements above, please add your details to t
 | Batuhan Ipci | _still writing_ | [d7fec47](https://github.com/batunpc/palpatine/commit/d7fec47a35ab27337d8475af67c131f522e820b3) |
 | Gulnur Baimukhambetova | https://dev.to/gulyapulya/javascript-testing-with-jest-5cke | [4ede6fa](https://github.com/gulyapulya/SSGulnur/commit/4ede6fa355bc9f241a4d4dcea5fff1393b10b8fe) |
 | Samina Rahman Purba | https://dev.to/saminarp/unit-testing-python-code-with-the-unittest-framework-21d8 | [ec658f8](https://github.com/saminarp/rwar/commit/ec658f89a399fd795991f2e38578f2544e0a309e) |
+| Tymur Levtsun | https://dev.to/myrfion/making-sure-izyum-is-fresh-1fmo | [cf78d84](https://github.com/Myrfion/izyum/commit/cf78d84ee794f33844e4e3d9d66b08c6fe2cceaa) |
