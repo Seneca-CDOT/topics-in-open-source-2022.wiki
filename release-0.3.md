@@ -116,7 +116,7 @@ Add your information and links below:
 
 1. External - https://dev.to/dadolhay/osd600-r03-external-j52
 1. Internal - https://dev.to/dadolhay/osd600-r03-internal-1e29
-1. Reviews -
+1. Reviews - https://dev.to/dadolhay/osd600-r03-reviews-219g
 
 ***
 #### [Ririio](https://github.com/Ririio) - Mario Leonardo
