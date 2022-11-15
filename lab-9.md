@@ -103,5 +103,5 @@ When you have completed all the requirements above, please add your details to t
 | Mario Leonardo | TBD | [5764081485](https://github.com/Ririio/ririio-ssg/actions/runs/3453466264/jobs/5764081485) | [7799387258](https://github.com/dadolhay/dadolhay-ssg/pull/20#event-7799387258) |
 | Anshul Gandhi | TBD | [5768048381](https://github.com/anshul137/ag-ssg/actions/runs/3455783304/jobs/5768048381) | TBD |
 | Gulnur Baimukhambetova | In progress | [3457404706](https://github.com/gulyapulya/SSGulnur/actions/runs/3457404706) | In progress |
-| Piotr Drozd | https://dev.to/pdr0zd/using-github-actions-to-automate-my-tests-4p4c | https://github.com/P-DR0ZD/pdrozd-ssg/pull/19 | [8c581ff](https://github.com/liutng/SSGifier/commit/8c581ff8d515cbab6b02e2c64502b23a34d32e8d#diff-077859f67c621cec7f31993d28e1256ef4f4a5de81968c69cb63c7f7ce140fe9) |
+| Piotr Drozd | https://dev.to/pdr0zd/using-github-actions-to-automate-my-tests-4p4c | https://github.com/P-DR0ZD/pdrozd-ssg/actions/runs/3465296238 | [8c581ff](https://github.com/liutng/SSGifier/commit/8c581ff8d515cbab6b02e2c64502b23a34d32e8d#diff-077859f67c621cec7f31993d28e1256ef4f4a5de81968c69cb63c7f7ce140fe9) |
 
