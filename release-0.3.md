@@ -262,3 +262,15 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-code-reviews
 
 ***
+
+[IvaniGabrovsky](https://github.com/IvaniGabrovsky) - Ivan Gabrovsky
+Issues
+External - https://github.com/BrandonArmand/Binari/issues/25
+Internal - 
+Pull Requests
+External -
+Internal -
+Blog Posts
+External - https://blogforwebdevelopment.blogspot.com/2022/11/release-03-external-project-blog.html
+Internal -
+Reviews -
