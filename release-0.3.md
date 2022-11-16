@@ -272,7 +272,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-* 
+* https://github.com/BrandonArmand/Binari/pull/76
 * 
 
 ##### Blog Posts
