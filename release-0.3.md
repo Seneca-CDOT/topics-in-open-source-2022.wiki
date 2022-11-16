@@ -268,7 +268,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/BrandonArmand/Binari/issues/25
-* 
+* https://github.com/Seneca-CDOT/vscode-seneca-college/issues/8
 
 ##### Pull Requests
 
