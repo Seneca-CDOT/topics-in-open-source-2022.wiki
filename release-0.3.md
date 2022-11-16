@@ -263,14 +263,22 @@ Add your information and links below:
 
 ***
 
-[IvaniGabrovsky](https://github.com/IvaniGabrovsky) - Ivan Gabrovsky
-Issues
-External - https://github.com/BrandonArmand/Binari/issues/25
-Internal - 
-Pull Requests
-External -
-Internal -
-Blog Posts
-External - https://blogforwebdevelopment.blogspot.com/2022/11/release-03-external-project-blog.html
-Internal -
-Reviews -
+#### [IvaniGabrovsky](https://github.com/IvaniGabrovsky) - Ivan Gabrovsky
+
+##### Issues
+
+* https://github.com/BrandonArmand/Binari/issues/25
+* 
+
+##### Pull Requests
+
+* 
+* 
+
+##### Blog Posts
+
+* https://blogforwebdevelopment.blogspot.com/2022/11/release-03-external-project-blog.html
+* 
+* 
+
+***
