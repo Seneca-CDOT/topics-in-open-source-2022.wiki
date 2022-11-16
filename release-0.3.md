@@ -242,3 +242,23 @@ Add your information and links below:
 2. _WIP_
 3. _WIP_
 ***
+
+#### [mnosov622](https://github.com/mnosov622) - Maxim Nosov
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3750
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/3754
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://dev.to/mnosov622/little-changes-lead-to-a-big-effect-ce2
+1. https://student.blog.com/release-0.3-pr-2
+1. https://student.blog.com/release-0.3-code-reviews
+
+***
