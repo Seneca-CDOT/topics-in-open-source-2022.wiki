@@ -107,5 +107,5 @@ When you have completed all the requirements above, please add your details to t
 | Tong Liu | https://dev.to/liutng/reflect-of-lab09-2p4f | [3464401840](https://github.com/liutng/SSGifier/actions/runs/3464401840) | [3466622227](https://github.com/P-DR0ZD/pdrozd-ssg/actions/runs/3466622227)|
 | Neil An | https://dev.to/neilan99/adding-ci-to-my-ssg-4m7p | [3457131724](https://github.com/NeilAn99/nan1-ssg/actions/runs/3457131724) | [3484458424](https://github.com/LostButton/my-button-ssg/actions/runs/3484458424)|
 | Artem Tanyhin | https://dev.to/devils2ndself/continuous-integration-and-go-1fd1 | [3485605180](https://github.com/devils2ndself/SSGo/actions/runs/3485605180) | [19](https://github.com/Myrfion/izyum/pull/19) |
-
+| Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/adding-continuous-integration-46oh | [3447202846](https://github.com/LostButton/my-button-ssg/actions/runs/3447202846) | [18](https://github.com/NeilAn99/nan1-ssg/pull/18) |
 
