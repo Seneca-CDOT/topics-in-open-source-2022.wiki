@@ -307,18 +307,18 @@ Add your information and links below:
 
 ##### Issues
 
-* Wip
+* https://github.com/TheRedstoneRadiant/Qurl.gq/issues/33
 * WIP
 
 ##### Pull Requests
 
-1. Wip
+1. https://github.com/TheRedstoneRadiant/Qurl.gq/pull/35
 1. WIP
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
-1. https://student.blog.com/release-0.3-code-reviews
+1. https://dev.to/anshul137/dps909-blog-release-03-external-project-contribution-16aj
+1. WIP
+1. WIP
 
 ***
