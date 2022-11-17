@@ -106,5 +106,6 @@ When you have completed all the requirements above, please add your details to t
 | Piotr Drozd | https://dev.to/pdr0zd/using-github-actions-to-automate-my-tests-4p4c | [3465296238](https://github.com/P-DR0ZD/pdrozd-ssg/actions/runs/3465296238) | [8c581ff](https://github.com/liutng/SSGifier/commit/8c581ff8d515cbab6b02e2c64502b23a34d32e8d#diff-077859f67c621cec7f31993d28e1256ef4f4a5de81968c69cb63c7f7ce140fe9) |
 | Tong Liu | https://dev.to/liutng/reflect-of-lab09-2p4f | [3464401840](https://github.com/liutng/SSGifier/actions/runs/3464401840) | [3466622227](https://github.com/P-DR0ZD/pdrozd-ssg/actions/runs/3466622227)|
 | Neil An | https://dev.to/neilan99/adding-ci-to-my-ssg-4m7p | [3457131724](https://github.com/NeilAn99/nan1-ssg/actions/runs/3457131724) | [3484458424](https://github.com/LostButton/my-button-ssg/actions/runs/3484458424)|
+| Artem Tanyhin | _TODO_ | [3485605180](https://github.com/devils2ndself/SSGo/actions/runs/3485605180) | _TODO_ |
 
 
