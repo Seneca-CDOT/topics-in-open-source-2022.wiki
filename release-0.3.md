@@ -133,7 +133,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-*
+* https://dev.to/ririio/release-03-working-with-external-repository-29bl
 *
 *
 
