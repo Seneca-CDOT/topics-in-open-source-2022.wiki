@@ -274,12 +274,12 @@ Add your information and links below:
 ##### Pull Requests
 
 * https://github.com/BrandonArmand/Binari/pull/76
-* 
+* https://github.com/Seneca-CDOT/vscode-seneca-college/pull/13
 
 ##### Blog Posts
 
 * https://blogforwebdevelopment.blogspot.com/2022/11/release-03-external-project-blog.html
-* 
+* https://blogforwebdevelopment.blogspot.com/2022/11/release-03-internal-project-blog.html
 * 
 
 ***
