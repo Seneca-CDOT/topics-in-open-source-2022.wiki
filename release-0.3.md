@@ -139,7 +139,6 @@ Add your information and links below:
 
 ***
 
-
 #### [batunpc](https://github.com/batunpc) - Batuhan Ipci
 ##### Issues
 
@@ -155,7 +154,8 @@ Add your information and links below:
 
 1. External - 
 1. Internal - 
-1. Reviews -
+1. Reviews - 
+
 
 ***
 
@@ -163,18 +163,19 @@ Add your information and links below:
 ##### Issues
 
 * External - 
-* Internal - 
+* Internal - https://github.com/humphd/my-photohub/issues/7
 
 ##### Pull Requests
 
 1. External -
-1. Internal - 
+1. Internal - https://github.com/humphd/my-photohub/pull/11
 
 ##### Blog Posts
 
 1. External - 
 1. Internal - 
-1. Reviews -
+1. Reviews - 
+
 
 ***
 #### [Liutng](https://github.com/liutng) - Tong Liu
