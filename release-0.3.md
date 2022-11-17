@@ -282,3 +282,23 @@ Add your information and links below:
 * 
 
 ***
+
+#### [devils2ndself](https://github.com/devils2ndself) - Artem Tanyhin
+
+##### Issues
+
+* External - https://github.com/cuducos/chunk/issues/18
+* Internal - _TODO_
+
+##### Pull Requests
+
+1. External - https://github.com/cuducos/chunk/pull/19
+1. Internal - _TODO_
+
+##### Blog Posts
+
+1. External - _TODO_
+1. Internal - _TODO_
+1. Code Reviews - _TODO_
+
+***
