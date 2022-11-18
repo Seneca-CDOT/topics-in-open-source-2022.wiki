@@ -323,3 +323,22 @@ Add your information and links below:
 1. WIP
 
 ***
+
+#### [gulyapulya](https://github.com/gulyapulya) - Gulnur Baimukhambetova
+##### Issues
+
+* External - WIP
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3705
+
+##### Pull Requests
+
+1. External - WIP
+1. Internal - https://github.com/Seneca-CDOT/telescope/pull/3765
+
+##### Blog Posts
+
+1. External - WIP
+1. Internal - WIP
+1. Reviews - WIP
+
+***
