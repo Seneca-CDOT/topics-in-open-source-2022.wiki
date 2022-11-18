@@ -339,7 +339,7 @@ Add your information and links below:
 
 1. External - WIP
 1. Internal - WIP
-1. Reviews - WIP
+1. Reviews - https://dev.to/gulyapulya/reviewing-prs-14jc
 
 ***
 #### [LostButton](https://github.com/LostButton) - Chan Dinh (Oscar) Phu
