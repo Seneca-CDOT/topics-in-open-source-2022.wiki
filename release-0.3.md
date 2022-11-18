@@ -327,12 +327,12 @@ Add your information and links below:
 #### [gulyapulya](https://github.com/gulyapulya) - Gulnur Baimukhambetova
 ##### Issues
 
-* External - WIP
+* External - https://github.com/tonybaloney/vscode-pets/issues/304
 * Internal - https://github.com/Seneca-CDOT/telescope/issues/3705
 
 ##### Pull Requests
 
-1. External - WIP
+1. External - https://github.com/tonybaloney/vscode-pets/pull/313
 1. Internal - https://github.com/Seneca-CDOT/telescope/pull/3765
 
 ##### Blog Posts
