@@ -280,7 +280,7 @@ Add your information and links below:
 
 * https://blogforwebdevelopment.blogspot.com/2022/11/release-03-external-project-blog.html
 * https://blogforwebdevelopment.blogspot.com/2022/11/release-03-internal-project-blog.html
-* 
+* https://blogforwebdevelopment.blogspot.com/2022/11/final-reflection-for-release-03.html
 
 ***
 
