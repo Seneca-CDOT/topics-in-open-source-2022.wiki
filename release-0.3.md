@@ -342,3 +342,25 @@ Add your information and links below:
 1. Reviews - WIP
 
 ***
+#### [LostButton](https://github.com/LostButton) - Chan Dinh (Oscar) Phu
+##### Issues
+
+* External - https://github.com/BVPyro/front/issues/3
+* Internal - https://github.com/humphd/my-photohub/issues/2
+
+##### Pull Requests
+
+1. External - https://github.com/BVPyro/front/pull/92
+2. Internal - https://github.com/humphd/my-photohub/pull/8
+
+##### Blog Posts
+
+1. External - https://dev.to/lostbutton/release-03-external-31o0
+2. Internal - https://dev.to/lostbutton/release-03-internal-22el
+3. Reviews - [Review 1](https://dev.to/lostbutton/internal-code-review-1-14e6), [Review 2 & 3](https://dev.to/lostbutton/internal-code-review-2-3-igi)
+
+
+
+
+
+
