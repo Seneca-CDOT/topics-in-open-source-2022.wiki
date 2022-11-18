@@ -300,7 +300,7 @@ Add your information and links below:
 
 1. External - https://dev.to/devils2ndself/unit-testing-in-go-20-53bd
 1. Internal - _TODO_
-1. Code Reviews - _TODO_
+1. Code Reviews - https://dev.to/devils2ndself/code-reviews-help-both-project-and-contributor-74h
 
 ***
 
