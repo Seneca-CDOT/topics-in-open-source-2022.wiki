@@ -343,8 +343,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. External - WIP
-1. Internal - WIP
+1. External - https://dev.to/gulyapulya/contributions-can-lead-to-unexpected-solutions-25ja
+1. Internal - https://dev.to/gulyapulya/new-translation-experience-3gpk
 1. Reviews - https://dev.to/gulyapulya/reviewing-prs-14jc
 
 ***
