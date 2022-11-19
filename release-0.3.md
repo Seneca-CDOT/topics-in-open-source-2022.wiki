@@ -378,7 +378,7 @@ Add your information and links below:
 
 1. External - https://dev.to/alexsam29/dps909-blog-external-pull-request-4hah
 2. Internal - https://dev.to/alexsam29/dps909-blog-internal-pull-request-oj5
-3. Reviews - WIP
+3. Reviews - https://dev.to/alexsam29/dps909-blog-internal-code-reviews-4h1
 
 
 ***
