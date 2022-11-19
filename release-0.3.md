@@ -295,7 +295,7 @@ Add your information and links below:
 ##### Issues
 
 * External - https://github.com/cuducos/chunk/issues/18
-* Internal - _TODO_
+* Internal - https://github.com/humphd/my-photohub/pull/18
 
 ##### Pull Requests
 
