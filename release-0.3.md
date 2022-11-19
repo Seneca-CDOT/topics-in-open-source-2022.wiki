@@ -359,6 +359,24 @@ Add your information and links below:
 2. Internal - https://dev.to/lostbutton/release-03-internal-22el
 3. Reviews - [Review 1](https://dev.to/lostbutton/internal-code-review-1-14e6), [Review 2 & 3](https://dev.to/lostbutton/internal-code-review-2-3-igi)
 
+***
+#### [alexsam29](https://github.com/alexsam29) - Alexander Samaniego
+##### Issues
+
+* External - https://github.com/ayoayco/astro-reactive-library/issues/140
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3607
+
+##### Pull Requests
+
+1. External - https://github.com/ayoayco/astro-reactive-library/pull/182
+2. Internal - https://github.com/Seneca-CDOT/telescope/pull/3766
+
+##### Blog Posts
+
+1. External - https://dev.to/alexsam29/dps909-blog-external-pull-request-4hah
+2. Internal - WIP
+3. Reviews - WIP
+
 
 
 
