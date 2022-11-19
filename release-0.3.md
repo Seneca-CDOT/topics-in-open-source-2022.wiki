@@ -381,6 +381,24 @@ Add your information and links below:
 3. Reviews - WIP
 
 
+***
+#### [Genne23v](https://github.com/Genne23v) - Wonkeun No
+##### Issues
+
+* External - https://github.com/crowdin/crowdin-cli/issues/490
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3719
+
+##### Pull Requests
+
+1. External - https://github.com/crowdin/crowdin-cli/pull/496
+2. Internal - https://github.com/Seneca-CDOT/telescope/pull/3761
+
+##### Blog Posts
+
+1. External - 
+2. Internal - 
+3. Reviews - 
+
 
 
 
