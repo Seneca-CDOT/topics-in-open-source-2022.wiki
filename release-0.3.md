@@ -130,18 +130,18 @@ Add your information and links below:
 ##### Issues
 
 * External - https://github.com/ShivamKun/Sakamoto/issues/119
-* 
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3758
 
 ##### Pull Requests
 
 * External - https://github.com/example/pull/1
-*
+* Internal - https://github.com/Seneca-CDOT/telescope/pull/3767
 
 ##### Blog Posts
 
 * External - https://dev.to/ririio/release-03-working-with-external-repository-29bl
+* Internal - https://dev.to/ririio/working-with-telescope-4g5g
 * Code Review - https://dev.to/ririio/my-thoughts-in-reviewing-pull-requests-2hlg
-*
 
 ***
 
