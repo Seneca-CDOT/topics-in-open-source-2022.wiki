@@ -305,7 +305,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. External - https://dev.to/devils2ndself/unit-testing-in-go-20-53bd
-1. Internal - _TODO_
+1. Internal - https://dev.to/devils2ndself/unit-testing-cloudflares-wrangler-worker-594
 1. Code Reviews - https://dev.to/devils2ndself/code-reviews-help-both-project-and-contributor-74h
 
 ***
