@@ -295,12 +295,12 @@ Add your information and links below:
 ##### Issues
 
 * External - https://github.com/cuducos/chunk/issues/18
-* Internal - https://github.com/humphd/my-photohub/pull/18
+* Internal - https://github.com/humphd/my-photohub/issues/13
 
 ##### Pull Requests
 
 1. External - https://github.com/cuducos/chunk/pull/19
-1. Internal - _TODO_
+1. Internal - https://github.com/humphd/my-photohub/pull/18
 
 ##### Blog Posts
 
