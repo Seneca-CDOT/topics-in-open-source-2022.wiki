@@ -252,18 +252,18 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/3750
-* https://github.com/example2/issues/2
+* https://github.com/ashavijit/Meetify/issues/46
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3754
-1. https://github.com/example2/pull/2
+1. https://github.com/ashavijit/Meetify/pull/47
 
 ##### Blog Posts
 
 1. https://dev.to/mnosov622/little-changes-lead-to-a-big-effect-ce2
 1. https://student.blog.com/release-0.3-pr-2
-1. https://student.blog.com/release-0.3-code-reviews
+1. https://dev.to/mnosov622/code-review-3l14
 
 ***
 
