@@ -189,22 +189,19 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/AntennaPod/AntennaPod/issues/6152
-2. 
-3. 
-4. 
+2. https://github.com/Seneca-CDOT/telescope/issues/3615
 
 ##### Pull Requests
 
-1. https://github.com/AntennaPod/AntennaPod/pull/6186
-2. 
-3. 
-4. 
+1. External - https://github.com/AntennaPod/AntennaPod/pull/6186
+2. Internal - https://github.com/Seneca-CDOT/telescope/pull/3764
+3. Code review1 - https://github.com/Seneca-CDOT/telescope/pull/3762/files/87742e87eac0b136f6f53b0c38c2679f03317abd
+4. Code review2 - https://github.com/humphd/my-photohub/pull/9/files/f65ac86f3321207953d66b02c9b9fff1942828f1
 ##### Blog Posts
 
 1. https://dev.to/liutng/reflect-for-pr1-in-release-03-47m0
-2. 
-3. 
-4. 
+2. https://dev.to/liutng/reflect-to-pr2-of-release-03-4j9c
+3. https://dev.to/liutng/reflect-on-pull-request-code-review-l84
 ***
 
 #### [NeilAn99](https://github.com/NeilAn99) - Neil An
