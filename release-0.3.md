@@ -85,19 +85,25 @@ Add your information and links below:
 
 ##### Issues
 
-* 
-* 
+* External - https://github.com/cuttle-cards/cuttle/issues/97
+* External - https://github.com/cuttle-cards/cuttle/issues/208
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3646
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3755
 
 ##### Pull Requests
 
-1. 
-1. 
+1. External - https://github.com/cuttle-cards/cuttle/pull/220
+1. External - https://github.com/cuttle-cards/cuttle/pull/221
+1. Internal - https://github.com/Seneca-CDOT/telescope/pull/3763
+1. Internal - https://github.com/Seneca-CDOT/telescope/pull/3757
 
 ##### Blog Posts
 
-1. 
-1. 
-1. 
+1. External - https://dev.to/cychu42/a-new-vue-a-pr-with-vuejs-22ln
+1. External - https://dev.to/cychu42/inspection-enabling-debugging-by-default-478i
+1. Internal - https://dev.to/cychu42/spot-the-difference-a-pr-to-differentiate-between-the-blog-url-and-the-rss-1ajf
+1. Internal - https://dev.to/cychu42/dealign-with-a-magical-number-a-follow-up-pr-52i7
+1. Code Reviews - https://dev.to/cychu42/another-set-of-eyes-pr-review-32m2
 
 ***
 
