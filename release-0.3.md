@@ -395,11 +395,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. External - 
+1. External - https://dev.to/genne23v/contribution-to-crowdin-cli-99c
 2. Internal - 
 3. Reviews - 
-
-
-
-
 
