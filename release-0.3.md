@@ -208,23 +208,19 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/ayoayco/astro-reactive-library/issues/175
-2. 
-3. 
-4. 
+* External - https://github.com/ayoayco/astro-reactive-library/issues/175
+* Internal - 
 
 ##### Pull Requests
 
-1. https://github.com/ayoayco/astro-reactive-library/pull/191
-2. 
-3. 
-4. 
+* External - https://github.com/ayoayco/astro-reactive-library/pull/191
+* Internal - 
+
 ##### Blog Posts
 
-1. https://dev.to/neilan99/making-another-pr-to-a-repo-c8p
-2. 
-3. 
-4. 
+* External - https://dev.to/neilan99/making-another-pr-to-a-repo-c8p
+* Internal -
+* Code Reviews - https://dev.to/neilan99/reviewing-code-for-peers-4fb9
 
 ***
 
