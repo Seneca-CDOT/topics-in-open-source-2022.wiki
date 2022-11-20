@@ -308,7 +308,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/TheRedstoneRadiant/Qurl.gq/issues/33
-* WIP
+* https://github.com/humphd/my-photohub/issues/23
 
 ##### Pull Requests
 
