@@ -209,17 +209,17 @@ Add your information and links below:
 ##### Issues
 
 * External - https://github.com/ayoayco/astro-reactive-library/issues/175
-* Internal - 
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3759
 
 ##### Pull Requests
 
 * External - https://github.com/ayoayco/astro-reactive-library/pull/191
-* Internal - 
+* Internal - https://github.com/Seneca-CDOT/telescope/pull/3760
 
 ##### Blog Posts
 
 * External - https://dev.to/neilan99/making-another-pr-to-a-repo-c8p
-* Internal -
+* Internal - https://dev.to/neilan99/an-internal-pr-55li
 * Code Reviews - https://dev.to/neilan99/reviewing-code-for-peers-4fb9
 
 ***
