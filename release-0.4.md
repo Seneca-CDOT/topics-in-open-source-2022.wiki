@@ -74,3 +74,19 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+[GitHubUserName](https://github.com/GitHubUserName) - Student Name
+
+##### Issues
+
+* https://github.com/BrandonArmand/Binari/issues/77
+
+##### Pull Requests
+
+*
+
+##### Blog Posts
+
+* Planning: https://blogforwebdevelopment.blogspot.com/2022/11/release-04-week-1.html
+* Progress: 
+* Release: 
