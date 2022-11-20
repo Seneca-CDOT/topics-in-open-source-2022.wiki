@@ -397,7 +397,7 @@ Add your information and links below:
 
 1. External - https://dev.to/genne23v/contribution-to-crowdin-cli-99c
 2. Internal - 
-3. Reviews - 
+3. Reviews - https://dev.to/genne23v/github-code-review-57bp
 
 ***
 #### [P-DR0ZD](https://github.com/P-DR0ZD) - Piotr Drozd
