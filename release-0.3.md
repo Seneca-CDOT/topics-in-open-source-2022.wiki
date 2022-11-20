@@ -399,7 +399,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. External - https://dev.to/genne23v/contribution-to-crowdin-cli-99c
-2. Internal - 
+2. Internal - https://dev.to/genne23v/adding-colour-themes-to-telescope-3jmm
 3. Reviews - https://dev.to/genne23v/github-code-review-57bp
 
 ***
