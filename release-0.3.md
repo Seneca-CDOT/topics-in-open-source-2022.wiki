@@ -386,12 +386,13 @@ Add your information and links below:
 ##### Issues
 
 * External - https://github.com/crowdin/crowdin-cli/issues/490
-* Internal - https://github.com/Seneca-CDOT/telescope/issues/3719
+* Internal - https://github.com/Seneca-CDOT/telescope/issues/3719, https://github.com/Seneca-ICTOER/Intro2C/issues/173, https://github.com/Seneca-ICTOER/Intro2C/issues/163
+
 
 ##### Pull Requests
 
 1. External - https://github.com/crowdin/crowdin-cli/pull/496
-2. Internal - https://github.com/Seneca-CDOT/telescope/pull/3761
+2. Internal - https://github.com/Seneca-CDOT/telescope/pull/3761, https://github.com/Seneca-ICTOER/Intro2C/pull/177, https://github.com/Seneca-ICTOER/Intro2C/pull/174
 
 ##### Blog Posts
 
