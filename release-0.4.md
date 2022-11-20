@@ -75,7 +75,7 @@ Add your information and links below:
 
 ***
 
-[GitHubUserName](https://github.com/GitHubUserName) - Student Name
+[IvaniGabrovsky](https://github.com/IvaniGabrovsky) - Ivan Gabrovsky
 
 ##### Issues
 
