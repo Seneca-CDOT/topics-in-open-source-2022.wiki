@@ -258,7 +258,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/mnosov622/little-changes-lead-to-a-big-effect-ce2
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/mnosov622/implementing-a-feature-with-vanilla-javascript-ook
 1. https://dev.to/mnosov622/code-review-3l14
 
 ***
