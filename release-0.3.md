@@ -399,3 +399,23 @@ Add your information and links below:
 2. Internal - 
 3. Reviews - 
 
+***
+#### [P-DR0ZD](https://github.com/P-DR0ZD) - Piotr Drozd
+##### Issues
+
+1. External - https://github.com/cuttle-cards/cuttle/issues/163
+2. Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/issues/7
+3. Internal - There wasn't an Issue
+
+##### Pull Requests
+
+1. External - https://github.com/cuttle-cards/cuttle/pull/209
+2. Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/pull/12
+3. Internal - https://github.com/Seneca-CDOT/telescope/pull/3762
+
+##### Blog Posts
+
+1. External - https://dev.to/pdr0zd/using-what-i-learned-this-week-about-tests-to-help-with-another-open-source-project-2k93
+2. Internal - https://dev.to/pdr0zd/working-on-senecas-open-source-projects-1hd2
+3. Reviews - https://dev.to/pdr0zd/my-first-experience-doing-code-reviews-for-prs-26d2
+
