@@ -313,12 +313,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/TheRedstoneRadiant/Qurl.gq/pull/35
-1. WIP
+1. Waiting to be merged.
 
 ##### Blog Posts
 
 1. https://dev.to/anshul137/dps909-blog-release-03-external-project-contribution-16aj
-1. WIP
+1. https://dev.to/anshul137/release-03internal-project-contribution-cln
 1. https://dev.to/anshul137/release-03-internal-code-reviews-4nce
 
 ***
