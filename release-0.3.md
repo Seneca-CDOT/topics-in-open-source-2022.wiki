@@ -444,3 +444,23 @@ Add your information and links below:
 
 ***
 
+#### [myrfion](https://github.com/myrfion) - Tymur Levtsun
+
+##### Issues
+
+Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/issues/5
+External - WIP
+
+##### Pull Requests
+
+Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/pull/14
+External - WIP
+
+##### Blog Posts
+
+1. WIP
+1. WIP
+1. WIP
+
+***
+
