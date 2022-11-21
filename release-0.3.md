@@ -484,3 +484,22 @@ External - WIP
 
 ***
 
+#### [rudychung](https://github.com/rudychung) - Rudy Chung
+
+##### Issues
+
+* 
+* https://github.com/humphd/my-photohub/issues/12
+
+##### Pull Requests
+
+1. 
+1. https://github.com/humphd/my-photohub/pull/17
+
+##### Blog Posts
+
+1. 
+1. 
+1. 
+
+***
