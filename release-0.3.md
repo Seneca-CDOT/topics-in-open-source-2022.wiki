@@ -499,7 +499,7 @@ External - WIP
 ##### Blog Posts
 
 1. 
-1. 
+1. https://dev.to/rudychung/release-03-internal-pull-request-200g
 1. https://dev.to/rudychung/release-03-code-reviews-3872 - Code Reviews
 
 ***
