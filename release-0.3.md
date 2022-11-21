@@ -479,7 +479,7 @@ External - WIP
 ##### Blog Posts
 
 1. https://dev.to/sfrunza13/in-over-my-head-490j
-2. 
+2. https://dev.to/sfrunza13/my-photohub-4f64
 3. 
 
 ***
