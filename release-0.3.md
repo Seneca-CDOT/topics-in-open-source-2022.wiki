@@ -440,7 +440,7 @@ Add your information and links below:
 
 1. https://dev.to/eakam/osd600-telescope-testing-for-feed-urls-ojm
 2. https://dev.to/eakam/osd600-fixing-an-issue-in-appflowy-47po
-3. 
+3. https://dev.to/eakam/osd600-release-03-code-reviews-3jnm
 
 ***
 
