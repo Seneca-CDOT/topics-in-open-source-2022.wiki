@@ -422,3 +422,25 @@ Add your information and links below:
 2. Internal - https://dev.to/pdr0zd/working-on-senecas-open-source-projects-1hd2
 3. Reviews - https://dev.to/pdr0zd/my-first-experience-doing-code-reviews-for-prs-26d2
 
+***
+
+#### [Eakam1007](https://github.com/eakam1007) - Student Name
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3689
+* https://github.com/AppFlowy-IO/AppFlowy/issues/1414
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/3768
+2. 
+
+##### Blog Posts
+
+1. https://dev.to/eakam/osd600-telescope-testing-for-feed-urls-ojm
+2. 
+3. 
+
+***
+
