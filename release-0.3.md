@@ -500,6 +500,6 @@ External - WIP
 
 1. 
 1. 
-1. 
+1. https://dev.to/rudychung/release-03-code-reviews-3872 - Code Reviews
 
 ***
