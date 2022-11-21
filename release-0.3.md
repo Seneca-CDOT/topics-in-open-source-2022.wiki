@@ -424,7 +424,7 @@ Add your information and links below:
 
 ***
 
-#### [Eakam1007](https://github.com/eakam1007) - Student Name
+#### [Eakam1007](https://github.com/eakam1007) - Eakampreet Singh
 
 ##### Issues
 
