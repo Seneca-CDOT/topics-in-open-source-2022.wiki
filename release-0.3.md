@@ -478,7 +478,7 @@ External - WIP
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/sfrunza13/in-over-my-head-490j
 2. 
 3. 
 
