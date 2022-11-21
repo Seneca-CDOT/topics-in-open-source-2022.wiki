@@ -464,3 +464,23 @@ External - WIP
 
 ***
 
+#### [sfrunza13](https://github.com/sfrunza13) - Stefan Frunza
+
+##### Issues
+
+* https://github.com/humphd/my-photohub/issues/21
+* https://github.com/containers/podman-desktop/issues/822
+
+##### Pull Requests
+
+1. https://github.com/humphd/my-photohub/pull/22
+2. https://github.com/containers/podman-desktop/pull/872
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+
+***
+
