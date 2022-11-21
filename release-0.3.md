@@ -434,12 +434,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/3768
-2. 
+2. https://github.com/AppFlowy-IO/AppFlowy/pull/1469
 
 ##### Blog Posts
 
 1. https://dev.to/eakam/osd600-telescope-testing-for-feed-urls-ojm
-2. 
+2. https://dev.to/eakam/osd600-fixing-an-issue-in-appflowy-47po
 3. 
 
 ***
