@@ -116,4 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | Eakampreet Singh | https://dev.to/eakam/osd-lab-9-setting-up-a-ci-workflow-8jb | [5852052132](https://github.com/Eakam1007/rost_gen/actions/runs/3495367365/jobs/5852052132) | [18](https://github.com/Genne23v/OpenSSG/pull/18) |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/11/lab-9-blog.html | [3502034](https://github.com/IvaniGabrovsky/text-ssg-tool/actions/runs/3502034890) | [19](https://github.com/gulyapulya/SSGulnur/pull/19) |
 | Batuhan Ipci |  | [3518481164](https://github.com/batunpc/palpatine/actions/runs/3518481164) | |
-| Samina Raman Purba |  | [3520409878](https://github.com/saminarp/rwar/actions/runs/3520409878) | |
+| Samina Raman Purba |  | [3520409878](https://github.com/saminarp/rwar/actions/runs/3520409878) | [17](https://github.com/batunpc/palpatine/pull/17) |
