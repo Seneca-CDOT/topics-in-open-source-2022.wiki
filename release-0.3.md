@@ -229,18 +229,18 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/humphd/my-photohub/issues/1 _(Internal)_
-2. _WIP_
+2. https://github.com/withfig/autocomplete/issues/945 _(External)_
  
 ##### Pull Requests
 
 1. https://github.com/humphd/my-photohub/pull/9 _(Internal)_
-2. _WIP_
+2. https://github.com/withfig/autocomplete/pull/1711 _(External)_
 
 ##### Blog Posts
 
-1. _WIP_
+1. https://dev.to/tdaw/going-serverless-using-cloudflare-workers-3o9j
 2. _WIP_
-3. _WIP_
+3. https://dev.to/tdaw/doing-code-reviews-is-a-skill-3h88
 ***
 
 #### [mnosov622](https://github.com/mnosov622) - Maxim Nosov
