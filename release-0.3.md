@@ -240,7 +240,7 @@ Add your information and links below:
 
 1. https://dev.to/tdaw/going-serverless-using-cloudflare-workers-3o9j _(Internal)_
 2. https://dev.to/tdaw/another-contribution-to-figautocomplete-9kg _(External)_
-3. https://dev.to/tdaw/doing-code-reviews-is-a-skill-3h88 _(Code reviews)
+3. https://dev.to/tdaw/doing-code-reviews-is-a-skill-3h88 _(Code reviews)_
 ***
 
 #### [mnosov622](https://github.com/mnosov622) - Maxim Nosov
