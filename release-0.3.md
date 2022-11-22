@@ -238,9 +238,9 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. https://dev.to/tdaw/going-serverless-using-cloudflare-workers-3o9j
-2. _WIP_
-3. https://dev.to/tdaw/doing-code-reviews-is-a-skill-3h88
+1. https://dev.to/tdaw/going-serverless-using-cloudflare-workers-3o9j _(Internal)_
+2. https://dev.to/tdaw/another-contribution-to-figautocomplete-9kg _(External)_
+3. https://dev.to/tdaw/doing-code-reviews-is-a-skill-3h88 _(Code reviews)
 ***
 
 #### [mnosov622](https://github.com/mnosov622) - Maxim Nosov
