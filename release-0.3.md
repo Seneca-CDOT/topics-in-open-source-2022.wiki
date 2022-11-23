@@ -488,17 +488,17 @@ External - WIP
 
 ##### Issues
 
-* 
+* https://github.com/intel/cve-bin-tool/issues/2375
 * https://github.com/humphd/my-photohub/issues/12
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/intel/cve-bin-tool/pull/2392
 1. https://github.com/humphd/my-photohub/pull/17
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/rudychung/release-03-external-pull-request-2ai0
 1. https://dev.to/rudychung/release-03-internal-pull-request-200g
 1. https://dev.to/rudychung/release-03-code-reviews-3872
 
