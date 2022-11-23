@@ -115,3 +115,4 @@ When you have completed all the requirements above, please add your details to t
 | Anshul Gandhi        | https://dev.to/anshul137/dps909-blog-lab-10-about-software-releases-4fjj     | https://www.npmjs.com/package/agandhi29_static_site_geneator   |
 | Neil An | https://dev.to/neilan99/releasing-my-ssg-with-npm-1mnf | https://www.npmjs.com/package/nan1-ssg |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/11/lab-10-blog.html | https://www.npmjs.com/package/text-ssg-tool |
+| Mario Leonardo | https://dev.to/ririio/releasing-package-to-npm-2ina | https://www.npmjs.com/package/ririio-ssg |
