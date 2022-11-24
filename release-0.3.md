@@ -448,13 +448,13 @@ Add your information and links below:
 
 ##### Issues
 
-Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/issues/5
-External - https://github.com/cuttle-cards/cuttle/issues/192
+* Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/issues/5
+* External - https://github.com/cuttle-cards/cuttle/issues/192
 
 ##### Pull Requests
 
-Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/pull/14
-External - https://github.com/cuttle-cards/cuttle/pull/228
+* Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/pull/14
+* External - https://github.com/cuttle-cards/cuttle/pull/228
 
 ##### Blog Posts
 
