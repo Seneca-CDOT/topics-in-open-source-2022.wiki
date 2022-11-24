@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | Neil An | https://dev.to/neilan99/releasing-my-ssg-with-npm-1mnf | https://www.npmjs.com/package/nan1-ssg |
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/11/lab-10-blog.html | https://www.npmjs.com/package/text-ssg-tool |
 | Mario Leonardo | https://dev.to/ririio/releasing-package-to-npm-2ina | https://www.npmjs.com/package/ririio-ssg |
+| Chen-Yuan Chu | https://dev.to/cychu42/end-of-beginning-release-v100-48l0 | https://www.npmjs.com/package/static-site-converter |
