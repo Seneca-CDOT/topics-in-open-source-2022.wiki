@@ -313,7 +313,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/TheRedstoneRadiant/Qurl.gq/pull/35
-1. Waiting to be merged.
+1. https://github.com/humphd/my-photohub/pull/24
 
 ##### Blog Posts
 
