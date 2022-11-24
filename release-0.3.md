@@ -449,16 +449,16 @@ Add your information and links below:
 ##### Issues
 
 Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/issues/5
-External - WIP
+External - https://github.com/cuttle-cards/cuttle/issues/192
 
 ##### Pull Requests
 
 Internal - https://github.com/Seneca-CDOT/vscode-seneca-college/pull/14
-External - WIP
+External - https://github.com/cuttle-cards/cuttle/pull/228
 
 ##### Blog Posts
 
-1. WIP
+1. [Internal PR](https://dev.to/myrfion/working-on-senecas-vs-code-extension-e96)
 1. WIP
 1. WIP
 
