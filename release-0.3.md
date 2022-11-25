@@ -459,7 +459,7 @@ Add your information and links below:
 
 1. [Internal PR](https://dev.to/myrfion/working-on-senecas-vs-code-extension-e96)
 1. [External PR](https://dev.to/myrfion/skipping-e2e-tests-45h4)
-1. WIP
+1. [Code reviews](https://dev.to/myrfion/some-code-review-gb9)
 
 ***
 
