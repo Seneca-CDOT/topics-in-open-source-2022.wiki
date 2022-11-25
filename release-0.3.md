@@ -178,7 +178,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. External - https://dev.to/saminarp/whats-so-cool-about-fig-autocomplete-2j1f
-1. Internal - coming soon
+1. Internal - https://dev.to/saminarp/today-i-learned-using-octokit-2bdm
 1. Reviews - https://dev.to/saminarp/today-i-learned-the-subtle-art-of-code-reviews-3pef
 
 
