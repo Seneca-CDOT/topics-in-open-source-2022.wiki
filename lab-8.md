@@ -143,5 +143,5 @@ When you have completed all the requirements above, please add your details to t
 | Gulnur Baimukhambetova | https://dev.to/gulyapulya/javascript-testing-with-jest-5cke | [4ede6fa](https://github.com/gulyapulya/SSGulnur/commit/4ede6fa355bc9f241a4d4dcea5fff1393b10b8fe) |
 | Samina Rahman Purba | https://dev.to/saminarp/unit-testing-python-code-with-the-unittest-framework-21d8 | [ec658f8](https://github.com/saminarp/rwar/commit/ec658f89a399fd795991f2e38578f2544e0a309e) |
 | Tymur Levtsun | https://dev.to/myrfion/making-sure-izyum-is-fresh-1fmo | [cf78d84](https://github.com/Myrfion/izyum/commit/cf78d84ee794f33844e4e3d9d66b08c6fe2cceaa) |
-| Taimoor Dawami | WIP | [7b9d16](https://github.com/SerpentBytes/siteit/commit/7b9d16619e709cca4f89d4cbda9a502e5cde4013)|
+| Taimoor Dawami | https://dev.to/tdaw/adding-tests-for-esm-using-jest-framework-1nao | [7b9d16](https://github.com/SerpentBytes/siteit/commit/7b9d16619e709cca4f89d4cbda9a502e5cde4013)|
 
