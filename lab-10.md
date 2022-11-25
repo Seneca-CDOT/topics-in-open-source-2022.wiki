@@ -117,3 +117,4 @@ When you have completed all the requirements above, please add your details to t
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/11/lab-10-blog.html | https://www.npmjs.com/package/text-ssg-tool |
 | Mario Leonardo | https://dev.to/ririio/releasing-package-to-npm-2ina | https://www.npmjs.com/package/ririio-ssg |
 | Chen-Yuan Chu | https://dev.to/cychu42/end-of-beginning-release-v100-48l0 | https://www.npmjs.com/package/static-site-converter |
+| Alexander Samaniego | https://dev.to/alexsam29/lab-10-npm-package-release-3m8l | https://www.npmjs.com/package/ssg-cli-tool |
