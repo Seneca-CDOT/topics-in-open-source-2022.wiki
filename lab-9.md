@@ -117,3 +117,4 @@ When you have completed all the requirements above, please add your details to t
 | Ivan Gabrovsky | https://blogforwebdevelopment.blogspot.com/2022/11/lab-9-blog.html | [3502034](https://github.com/IvaniGabrovsky/text-ssg-tool/actions/runs/3502034890) | [19](https://github.com/gulyapulya/SSGulnur/pull/19) |
 | Batuhan Ipci |  | [3518481164](https://github.com/batunpc/palpatine/actions/runs/3518481164) | [15](https://github.com/saminarp/rwar/pull/15) |
 | Samina Raman Purba |  | [3520409878](https://github.com/saminarp/rwar/actions/runs/3520409878) | [17](https://github.com/batunpc/palpatine/pull/17) |
+| Tymur Levtsun | https://dev.to/myrfion/making-sure-izyum-is-always-fresh-3p06 | [3544817265](https://github.com/Myrfion/izyum/actions/runs/3544817265) |  |
