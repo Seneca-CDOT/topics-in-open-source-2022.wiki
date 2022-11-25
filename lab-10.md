@@ -118,3 +118,4 @@ When you have completed all the requirements above, please add your details to t
 | Mario Leonardo | https://dev.to/ririio/releasing-package-to-npm-2ina | https://www.npmjs.com/package/ririio-ssg |
 | Chen-Yuan Chu | https://dev.to/cychu42/end-of-beginning-release-v100-48l0 | https://www.npmjs.com/package/static-site-converter |
 | Alexander Samaniego | https://dev.to/alexsam29/lab-10-npm-package-release-3m8l | https://www.npmjs.com/package/ssg-cli-tool |
+| Piotr Drozd | https://dev.to/pdr0zd/adding-my-ssg-to-pypi-5c65 | https://pypi.org/project/pdrozd-ssg/ |
