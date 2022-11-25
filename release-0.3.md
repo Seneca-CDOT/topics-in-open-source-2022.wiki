@@ -160,8 +160,7 @@ Add your information and links below:
 
 1. External - 
 1. Internal - 
-1. Reviews - 
-
+1. Reviews https://dev.to/batunpc/the-perfect-open-sourcer-does-not-exist-26pb
 
 ***
 
