@@ -124,3 +124,4 @@ When you have completed all the requirements above, please add your details to t
 | Eakampreet Singh | https://dev.to/eakam/rostgen-release-1-3oep | https://crates.io/crates/rost_gen |
 | Artem Tanyhin | https://dev.to/devils2ndself/publishing-go-package-3hd3 | https://pkg.go.dev/github.com/devils2ndself/SSGo |
 | Wonkeun No | https://dev.to/genne23v/release-openssg-to-maven-central-4k8m | https://s01.oss.sonatype.org/content/repositories/releases/io/github/genne23v/open-ssg/ |
+| Rudy Chung | https://dev.to/rudychung/osd600-lab-10-4165 | https://gitlab.com/rudychung/SauSaGe/-/packages/11004579 |
