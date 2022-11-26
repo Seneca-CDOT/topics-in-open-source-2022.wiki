@@ -121,3 +121,4 @@ When you have completed all the requirements above, please add your details to t
 | Piotr Drozd | https://dev.to/pdr0zd/adding-my-ssg-to-pypi-5c65 | https://pypi.org/project/pdrozd-ssg/ |
 | Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/software-release-via-npm-3j25 | https://www.npmjs.com/package/button-ssg |
 | Tong Liu | https://dev.to/liutng/lab10-reflect-388n | https://tommyliu.jfrog.io/artifactory/api/conan/tommy-conan-local (This link can only be accessed by conan) |
+| Eakampreet Singh | https://dev.to/eakam/rostgen-release-1-3oep | https://crates.io/crates/rost_gen |
