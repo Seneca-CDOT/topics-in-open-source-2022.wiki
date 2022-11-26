@@ -118,3 +118,4 @@ When you have completed all the requirements above, please add your details to t
 | Batuhan Ipci |  | [3518481164](https://github.com/batunpc/palpatine/actions/runs/3518481164) | [15](https://github.com/saminarp/rwar/pull/15) |
 | Samina Raman Purba |  | [3520409878](https://github.com/saminarp/rwar/actions/runs/3520409878) | [17](https://github.com/batunpc/palpatine/pull/17) |
 | Tymur Levtsun | https://dev.to/myrfion/making-sure-izyum-is-always-fresh-3p06 | [3544817265](https://github.com/Myrfion/izyum/actions/runs/3544817265) | [28](https://github.com/SerpentBytes/siteit/pull/28) |
+| Taimoor Dawami | https://dev.to/tdaw/osd600-adding-ci-to-siteit-c71 | [5972437885](https://github.com/SerpentBytes/siteit/actions/runs/3555629843/jobs/5972437885) | [PR #21](https://github.com/Myrfion/izyum/pull/21)
