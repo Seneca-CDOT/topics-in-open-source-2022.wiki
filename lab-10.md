@@ -119,3 +119,4 @@ When you have completed all the requirements above, please add your details to t
 | Chen-Yuan Chu | https://dev.to/cychu42/end-of-beginning-release-v100-48l0 | https://www.npmjs.com/package/static-site-converter |
 | Alexander Samaniego | https://dev.to/alexsam29/lab-10-npm-package-release-3m8l | https://www.npmjs.com/package/ssg-cli-tool |
 | Piotr Drozd | https://dev.to/pdr0zd/adding-my-ssg-to-pypi-5c65 | https://pypi.org/project/pdrozd-ssg/ |
+| Chan Dinh (Oscar) Phu | https://dev.to/lostbutton/software-release-via-npm-3j25 | https://www.npmjs.com/package/button-ssg |
