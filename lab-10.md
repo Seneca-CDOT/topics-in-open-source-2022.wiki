@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 | Artem Tanyhin | https://dev.to/devils2ndself/publishing-go-package-3hd3 | https://pkg.go.dev/github.com/devils2ndself/SSGo |
 | Wonkeun No | https://dev.to/genne23v/release-openssg-to-maven-central-4k8m | https://s01.oss.sonatype.org/content/repositories/releases/io/github/genne23v/open-ssg/ |
 | Rudy Chung | https://dev.to/rudychung/osd600-lab-10-4165 | https://gitlab.com/rudychung/SauSaGe/-/packages/11004579 |
+| Stefan Frunza | https://dev.to/sfrunza13/my-first-release-4ea8 | https://test.pypi.org/project/super-site-generator-package/1.0.7/ |
