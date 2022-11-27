@@ -111,3 +111,21 @@ Add your information and links below:
 * Planning: https://dev.to/mnosov622/plan-first-then-implement-1epk
 * Progress: 
 * Release: 
+
+***
+[alexsam29](https://github.com/alexsam29) - Alexander Samaniego
+
+##### Issues
+
+* https://github.com/ayoayco/astro-reactive-library/issues/201
+* https://github.com/ayoayco/astro-reactive-library/issues/211
+
+##### Pull Requests
+
+*
+
+##### Blog Posts
+
+* Planning: https://dev.to/alexsam29/dps909-blog-planning-issues-to-fix-446n
+* Progress: 
+* Release: 
