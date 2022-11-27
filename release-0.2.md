@@ -735,3 +735,25 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+[a-parris21](https://github.com/a-parris21) - Arryell Parris
+
+Issues
+- https://github.com/Aatmaj-Zephyr/Basic-memory-game/issues/104
+- https://github.com/Diptenusarkar/html.org.in/issues/69
+- https://github.com/Diptenusarkar/html.org.in/issues/70
+- https://github.com/mgreiler/se-unlocked/issues/132
+
+Pull Requests
+- https://github.com/Aatmaj-Zephyr/Basic-memory-game/pull/105
+- https://github.com/Diptenusarkar/html.org.in/pull/71
+- https://github.com/Diptenusarkar/html.org.in/pull/73
+- https://github.com/mgreiler/se-unlocked/pull/179
+
+Blog Posts
+- https://dev.to/aparris21/-release-02-pr-1-3g0o
+- https://dev.to/aparris21/release-02-pr-2-1il2
+- https://dev.to/aparris21/release-02-pr-3-376g
+- https://dev.to/aparris21/release-02-pr-4-44pi
+
+***
+
