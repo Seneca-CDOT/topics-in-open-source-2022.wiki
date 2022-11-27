@@ -90,3 +90,24 @@ Add your information and links below:
 * Planning: https://blogforwebdevelopment.blogspot.com/2022/11/release-04-week-1.html
 * Progress: 
 * Release: 
+
+***
+[mnosov622](https://github.com/mnosov622) - Maxim Nosov
+
+##### Issues
+
+* https://github.com/humphd/my-photohub/issues/14
+
+* https://github.com/thevahidal/novel/issues/17
+
+* https://github.com/thevahidal/novel/issues/7
+
+##### Pull Requests
+
+*
+
+##### Blog Posts
+
+* Planning: https://dev.to/mnosov622/plan-first-then-implement-1epk
+* Progress: 
+* Release: 
