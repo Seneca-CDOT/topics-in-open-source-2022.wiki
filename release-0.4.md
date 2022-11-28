@@ -129,3 +129,20 @@ Add your information and links below:
 * Planning: https://dev.to/alexsam29/dps909-blog-planning-issues-to-fix-446n
 * Progress: 
 * Release: 
+
+***
+[SerpentBytes](https://github.com/SerpentBytes) - Taimoor Dawami
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3604
+
+##### Pull Requests
+
+*
+
+##### Blog Posts
+
+* Planning: https://github.com/Seneca-CDOT/telescope/issues/3604
+* Progress: 
+* Release: 
