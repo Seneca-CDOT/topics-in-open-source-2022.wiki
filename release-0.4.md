@@ -143,6 +143,6 @@ Add your information and links below:
 
 ##### Blog Posts
 
-* Planning: https://github.com/Seneca-CDOT/telescope/issues/3604
+* Planning: https://dev.to/tdaw/plan-enhance-a-slack-bot-to-announce-sign-ups-58c2
 * Progress: 
 * Release: 
