@@ -189,7 +189,23 @@ Add your information and links below:
 
 ***
 
+#### [rudychung](https://github.com/rudychung) - Rudy Chung
 
+##### Issues
+
+* https://github.com/humphd/my-photohub/issues/6
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: 
+1. Progress: 
+1. Release: 
+
+***
 
 
 
