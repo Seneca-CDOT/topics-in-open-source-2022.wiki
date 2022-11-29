@@ -171,8 +171,27 @@ Add your information and links below:
 
 ***
 
+#### [cychu42](https://github.com/cychu42) - Chen-Yuan Chu
 
+##### Issues
 
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/genne23v/planning-to-work-on-project-from-scratch-532m
+1. Progress: 
+1. Release: 
+
+***
 
 
 
