@@ -176,13 +176,9 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/humphd/my-photohub/issues/3
-* 
-* 
 
 ##### Pull Requests
 
-1. 
-1. 
 1. 
 
 ##### Blog Posts
