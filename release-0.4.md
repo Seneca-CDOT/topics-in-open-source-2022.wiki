@@ -146,3 +146,37 @@ Add your information and links below:
 * Planning: https://dev.to/tdaw/plan-enhance-a-slack-bot-to-announce-sign-ups-58c2
 * Progress: 
 * Release: 
+
+***
+
+#### [cychu42](https://github.com/cychu42) - Chen-Yuan Chu
+
+##### Issues
+
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: 
+1. Progress: 
+1. Release: 
+
+***
+
+
+
+
+
+
+
+
+
+
