@@ -175,7 +175,7 @@ Add your information and links below:
 
 ##### Issues
 
-* 
+* https://github.com/humphd/my-photohub/issues/3
 * 
 * 
 
