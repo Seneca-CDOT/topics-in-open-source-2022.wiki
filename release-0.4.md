@@ -153,9 +153,9 @@ Add your information and links below:
 
 ##### Issues
 
-* 
-* 
-* 
+* https://github.com/Seneca-CDOT/telescope/issues/3612
+* https://github.com/Seneca-CDOT/telescope/issues/3608
+* https://github.com/Seneca-CDOT/telescope/issues/3610
 
 ##### Pull Requests
 
@@ -165,7 +165,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: 
+1. Planning: https://dev.to/cychu42/patching-it-up-part-1-planning-cje
 1. Progress: 
 1. Release: 
 
