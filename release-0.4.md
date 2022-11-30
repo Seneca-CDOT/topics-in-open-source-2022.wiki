@@ -206,7 +206,23 @@ Add your information and links below:
 1. Release: 
 
 ***
+[sfrunza13](https://github.com/sfrunza13) - Stefan Frunza
 
+##### Issues
+
+* https://github.com/opsdroid/opsdroid/issues/1941
+
+##### Pull Requests
+
+*
+
+##### Blog Posts
+
+* Planning: https://dev.to/sfrunza13/planing-04-2gmm
+* Progress: 
+* Release: 
+
+***
 
 
 
