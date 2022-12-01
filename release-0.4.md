@@ -223,7 +223,24 @@ Add your information and links below:
 * Release: 
 
 ***
+[NeilAn99](https://github.com/NeilAn99) - Neil An
 
+##### Issues
+
+* https://github.com/ayoayco/astro-reactive-library/issues/216
+* https://github.com/ayoayco/astro-reactive-library/issues/148
+
+##### Pull Requests
+
+*
+
+##### Blog Posts
+
+* Planning: https://dev.to/neilan99/release-04-planning-43fg
+* Progress: 
+* Release: 
+
+***
 
 
 
