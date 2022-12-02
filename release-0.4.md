@@ -160,13 +160,13 @@ Add your information and links below:
 ##### Pull Requests
 
 1. 
-1. 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/3775
+1. https://github.com/Seneca-CDOT/telescope/pull/3774
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/cychu42/patching-it-up-part-1-planning-cje
-1. Progress: 
+1. Progress: https://dev.to/cychu42/patching-it-up-part-2-progress-2nm0
 1. Release: 
 
 ***
