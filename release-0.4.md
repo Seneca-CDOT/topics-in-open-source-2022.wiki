@@ -242,5 +242,21 @@ Add your information and links below:
 
 ***
 
+[Ririio](https://github.com/Ririio) - Mario Leonardo
+
+##### Issues
+
+* https://github.com/JesseRWeigel/battlemath/issues/104
+
+##### Pull Requests
+
+* https://github.com/JesseRWeigel/battlemath/pull/105#pullrequestreview-1201388916
+*
+
+##### Blog Posts
+
+* Planning: https://dev.to/ririio/adding-new-features-l6g
+* Progress: https://dev.to/ririio/progress-with-feature-implementation-4c0
+* Release: 
 
 
