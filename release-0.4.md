@@ -259,4 +259,22 @@ Add your information and links below:
 * Progress: https://dev.to/ririio/progress-with-feature-implementation-4c0
 * Release: 
 
+***
 
+#### [devils2ndself](https://github.com/devils2ndself) - Artem Tanyhin
+
+##### Issues
+
+* https://github.com/rickklaasboer/wego-overseer/issues/55
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/devils2ndself/plans-for-something-bigger-1d16
+1. Progress: 
+1. Release: 
+
+***
