@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Stefan Frunza | https://dev.to/sfrunza13/my-first-release-4ea8 | https://test.pypi.org/project/super-site-generator-package/1.0.7/ |
 | Gulnur Baimukhambetova | https://dev.to/gulyapulya/how-to-publish-your-github-project-to-npm-52kd | https://www.npmjs.com/package/ssgulnur |
 | Tymur Levtsun | https://dev.to/myrfion/izyum-goes-live-4a7m | https://www.npmjs.com/package/izyum |
+| Samina Rahman Purba | _happy horse_ | https://test.pypi.org/project/rwar-ssg/ |
