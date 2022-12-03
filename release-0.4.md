@@ -278,3 +278,21 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [Eakam1007](https://github.com/Eakam1007) - Student Name
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/3688
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/eakam/telescope-filtering-feed-urls-planning-3dh
+1. Progress: 
+1. Release: 
+
+***
