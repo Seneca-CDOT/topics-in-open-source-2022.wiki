@@ -214,12 +214,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-*
+* https://github.com/opsdroid/opsdroid/pull/1957
 
 ##### Blog Posts
 
 * Planning: https://dev.to/sfrunza13/planing-04-2gmm
-* Progress: 
+* Progress: https://dev.to/sfrunza13/progress-416p
 * Release: 
 
 ***
