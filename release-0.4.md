@@ -147,7 +147,7 @@ Add your information and links below:
 
 * Planning: https://dev.to/tdaw/plan-enhance-a-slack-bot-to-announce-sign-ups-58c2
 * Progress: https://dev.to/tdaw/progress-enhancing-a-slack-bot-to-announce-sign-ups-5fe2
-* Release: 
+* Release: WIP
 
 ***
 
