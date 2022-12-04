@@ -18,7 +18,7 @@ For 0.4 you are asked to work on something larger and more impactful than anythi
 
 - Add a feature to an open source project, where a "feature" is defined as writing new code vs. fixing existing code.  For example, you could work on a new feature in Telescope or another repo that you've been contributing to in the previous releases.  A "feature" adds functionality to a project, and isn't a CSS bug fix, or an update to the docs, although those things might be part of it.
 - Fix a more difficult bug and write/update tests, where a "difficult" bug is defined as a problem that can't be solved in one sitting.  If you are able to solve a bug in a few hours, it's probably not what I'm describing (see the next option).  A difficult bug takes time (days, weeks) to untangle and fix.  The number of lines of code in the fix can be small, but it will also result in new test cases being added.
-- Work on a family of related, smaller bugs/fixes, where a "family" is defined as 2, 3, or more small bugs that are connected in some way.  Perhaps this means writing tests in one PR, adding an implementation in a second PR, and updating docs in a third; or perhaps you work on a few bugs in a particular file or area of the code.  In both cases, this type of work is often characterized by becoming quite knowledgeable about a particular corner of a project. 
+- Work on a family of related, smaller bugs/fixes, where a "family" is defined as 2, 3, or more small bugs that are connected in some way.  Perhaps this means writing tests in one PR, adding an implementation in a second PR, and updating docs in a third; or perhaps you work on a few bugs in a particular file or area of the code.  In both ccases, this type of work is often characterized by becoming quite knowledgeable about a particular corner of a project. 
 - Work on a bug in a large open source community and project, where "large" is defined by a project with hundreds of developers working on a significant sized code base spread across one or more repos.  This type of work is often characterized by longer review cycles, stricter guidelines on what your contribution must be, and fixes that take a long time to make due to the need to read and understand big code.
 
 The scope of your work should fill the coming three weeks (i.e., you can't do what I'm asking a few days before the deadline).  I will not accept minor PRs at the 0.2 level that are done quickly in the final week.  You need to show continued progress and follow-through, and push yourself to do a bit more than you've done in the past.
@@ -169,7 +169,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/cychu42/patching-it-up-part-1-planning-cje
 1. Progress: https://dev.to/cychu42/patching-it-up-part-2-progress-2nm0
-1. Release: WIP
+1. Release:
 
 ***
 
