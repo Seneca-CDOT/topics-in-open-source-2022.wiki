@@ -232,12 +232,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-*
+* https://github.com/ayoayco/astro-reactive-library/pull/221
 
 ##### Blog Posts
 
 * Planning: https://dev.to/neilan99/release-04-planning-43fg
-* Progress: 
+* Progress: https://dev.to/neilan99/release-04-my-progress-so-far-1f8a
 * Release: 
 
 ***
