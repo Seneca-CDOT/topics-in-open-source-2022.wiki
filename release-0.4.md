@@ -316,3 +316,18 @@ Add your information and links below:
 1. Release: 
 
 ***
+#### [dadolhay](https://github.com/dadolhay) - Denes Adam Dolhay
+
+##### Issues
+
+* https://github.com/aawgit/signs-web/issues/11
+
+##### Pull Requests
+
+##### Blog Posts
+
+1. Planning: https://dev.to/dadolhay/osd600-r04-planning-m03
+1. Progress: 
+1. Release: 
+
+***
