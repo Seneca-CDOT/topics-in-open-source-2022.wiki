@@ -296,3 +296,21 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+***
+
+#### [batunpc](https://github.com/batunpc) - Batuhan Ipci
+
+##### Issues
+
+
+##### Pull Requests
+
+
+##### Blog Posts
+
+1. Planning: https://dev.to/batunpc/december-goals-1cpa
+1. Progress: 
+1. Release: 
+
+***
