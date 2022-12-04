@@ -122,12 +122,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-*
+* https://github.com/ayoayco/astro-reactive-library/pull/224
 
 ##### Blog Posts
 
 * Planning: https://dev.to/alexsam29/dps909-blog-planning-issues-to-fix-446n
-* Progress: 
+* Progress: https://dev.to/alexsam29/dps909-blog-issue-progression-1ee5
 * Release: 
 
 ***
