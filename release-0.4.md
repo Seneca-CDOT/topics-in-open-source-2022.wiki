@@ -141,12 +141,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-*
+* https://github.com/Seneca-CDOT/telescope/pull/3773
 
 ##### Blog Posts
 
 * Planning: https://dev.to/tdaw/plan-enhance-a-slack-bot-to-announce-sign-ups-58c2
-* Progress: 
+* Progress: https://dev.to/tdaw/progress-enhancing-a-slack-bot-to-announce-sign-ups-5fe2
 * Release: 
 
 ***
@@ -169,7 +169,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/cychu42/patching-it-up-part-1-planning-cje
 1. Progress: https://dev.to/cychu42/patching-it-up-part-2-progress-2nm0
-1. Release: 
+1. Release: WIP
 
 ***
 
