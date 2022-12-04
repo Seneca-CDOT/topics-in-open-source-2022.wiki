@@ -98,18 +98,20 @@ Add your information and links below:
 
 * https://github.com/humphd/my-photohub/issues/14
 
-* https://github.com/thevahidal/novel/issues/17
+* https://github.com/thevahidal/novel/issues/39
 
 * https://github.com/thevahidal/novel/issues/7
 
 ##### Pull Requests
 
-*
+* https://github.com/thevahidal/novel/pull/38
+
+* https://github.com/thevahidal/novel/pull/37
 
 ##### Blog Posts
 
 * Planning: https://dev.to/mnosov622/plan-first-then-implement-1epk
-* Progress: 
+* Progress: https://dev.to/mnosov622/progress-on-contribution-21po
 * Release: 
 
 ***
