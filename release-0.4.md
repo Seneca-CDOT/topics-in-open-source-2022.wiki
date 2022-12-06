@@ -204,7 +204,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/rudychung/release-04-planning-3ip8
-1. Progress: 
+1. Progress: https://dev.to/rudychung/release-04-progress-5h6m
 1. Release: 
 
 ***
