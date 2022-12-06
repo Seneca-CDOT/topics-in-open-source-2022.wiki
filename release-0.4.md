@@ -327,7 +327,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/dadolhay/osd600-r04-planning-m03
-1. Progress: 
+1. Progress: https://dev.to/dadolhay/osd600-r04-progress-3612
 1. Release: 
 
 ***
