@@ -181,12 +181,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/humphd/my-photohub/pull/30
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/genne23v/planning-to-work-on-project-from-scratch-532m
-1. Progress: 
+1. Progress: https://dev.to/genne23v/making-progressive-web-app-1phk
 1. Release: 
 
 ***
