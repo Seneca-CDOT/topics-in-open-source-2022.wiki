@@ -199,7 +199,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/humphd/my-photohub/pull/28
 
 ##### Blog Posts
 
