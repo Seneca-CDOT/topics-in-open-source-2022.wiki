@@ -336,7 +336,7 @@ Add your information and links below:
 
 ##### Issues
 
-* 
+* https://github.com/Aatmaj-Zephyr/Basic-memory-game/issues/106
 * 
 * 
 
@@ -348,7 +348,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: 
+1. Planning: https://dev.to/anshul137/dps909-blog-release-04-planning-3idk
 1. Progress:
 1. Release: 
 
