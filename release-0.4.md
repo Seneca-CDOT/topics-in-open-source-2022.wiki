@@ -342,14 +342,14 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Aatmaj-Zephyr/Basic-memory-game/pull/107
 1. 
 1. 
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/anshul137/dps909-blog-release-04-planning-3idk
-1. Progress:
+1. Progress: https://dev.to/anshul137/dps909-blog-release-04-progress-35a3
 1. Release: 
 
 ***
