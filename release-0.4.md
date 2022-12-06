@@ -324,6 +324,8 @@ Add your information and links below:
 
 ##### Pull Requests
 
+* https://github.com/aawgit/signs-web/pull/19
+
 ##### Blog Posts
 
 1. Planning: https://dev.to/dadolhay/osd600-r04-planning-m03
