@@ -372,7 +372,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: 
+1. Planning: https://dev.to/myrfion/linkfree-contribution-planning-4kc1
 1. Progress: 
 1. Release: 
 
