@@ -294,7 +294,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/eakam/telescope-filtering-feed-urls-planning-3dh
-1. Progress: 
+1. Progress: https://dev.to/eakam/telescope-filtering-feed-urls-progress-5024
 1. Release: 
 
 ***
