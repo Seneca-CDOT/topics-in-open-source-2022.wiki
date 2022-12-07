@@ -253,7 +253,7 @@ Add your information and links below:
 ##### Pull Requests
 
 * https://github.com/JesseRWeigel/battlemath/pull/105#pullrequestreview-1201388916
-*
+* https://github.com/JesseRWeigel/battlemath/pull/106#pullrequestreview-1206995048
 
 ##### Blog Posts
 
