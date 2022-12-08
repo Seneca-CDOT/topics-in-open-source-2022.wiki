@@ -305,9 +305,12 @@ Add your information and links below:
 
 ##### Issues
 
+* https://github.com/bcgov/cas-cif/issues/1221
+* https://github.com/humphd/my-photohub/issues/33
 
 ##### Pull Requests
 
+* https://github.com/bcgov/cas-cif/pull/1251
 
 ##### Blog Posts
 
