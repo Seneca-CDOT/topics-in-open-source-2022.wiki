@@ -88,7 +88,7 @@ Add your information and links below:
 ##### Blog Posts
 
 * Planning: https://blogforwebdevelopment.blogspot.com/2022/11/release-04-week-1.html
-* Progress: 
+* Progress: https://blogforwebdevelopment.blogspot.com/2022/12/release-04-progress_8.html
 * Release: 
 
 ***
