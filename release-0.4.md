@@ -337,6 +337,26 @@ Add your information and links below:
 
 ***
 
+#### [gulyapulya](https://github.com/gulyapulya) - Gulnur Baimukhambetova
+
+##### Issues
+
+* https://github.com/tonybaloney/vscode-pets/issues/242
+* https://github.com/cuttle-cards/cuttle/issues/231
+
+##### Pull Requests
+
+1. https://github.com/tonybaloney/vscode-pets/pull/338
+2. https://github.com/cuttle-cards/cuttle/pull/248
+
+##### Blog Posts
+
+1. Planning: https://dev.to/gulyapulya/december-is-finals-first-christmas-later-4iii
+1. Progress: https://dev.to/gulyapulya/how-to-create-pixel-gif-animations-5518
+1. Release:
+
+***
+
 #### [dadolhay](https://github.com/dadolhay) - Denes Adam Dolhay
 
 ##### Issues
