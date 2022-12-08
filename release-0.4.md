@@ -259,7 +259,7 @@ Add your information and links below:
 
 * Planning: https://dev.to/ririio/adding-new-features-l6g
 * Progress: https://dev.to/ririio/progress-with-feature-implementation-4c0
-* Release: 
+* Release: https://dev.to/ririio/things-dont-always-go-as-planned-361d
 
 ***
 
