@@ -277,7 +277,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/devils2ndself/plans-for-something-bigger-1d16
 1. Progress: https://dev.to/devils2ndself/discord-bots-are-cool-2pli
-1. Release: 
+1. Release: https://dev.to/devils2ndself/one-finished-discord-poll-feature-5b34
 
 ***
 
