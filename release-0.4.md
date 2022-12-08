@@ -299,8 +299,6 @@ Add your information and links below:
 
 ***
 
-
-
 #### [batunpc](https://github.com/batunpc) - Batuhan Ipci
 
 ##### Issues
@@ -319,6 +317,26 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [saminarp](https://github.com/saminarp) - Samina Rahman Purba
+
+##### Issues
+
+* https://github.com/humphd/my-photohub/issues/5
+*  
+
+##### Pull Requests
+
+* https://github.com/humphd/my-photohub/pull/34
+
+##### Blog Posts
+
+1. Planning: https://dev.to/saminarp/my-december-goals-ending-the-year-right-by-learning-new-things-2m7o
+1. Progress: 
+1. Release: 
+
+***
+
 #### [dadolhay](https://github.com/dadolhay) - Denes Adam Dolhay
 
 ##### Issues
