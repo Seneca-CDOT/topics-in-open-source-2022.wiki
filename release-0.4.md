@@ -309,6 +309,7 @@ Add your information and links below:
 ##### Pull Requests
 
 * https://github.com/bcgov/cas-cif/pull/1251
+* https://github.com/humphd/my-photohub/pull/35
 
 ##### Blog Posts
 
@@ -328,6 +329,7 @@ Add your information and links below:
 ##### Pull Requests
 
 * https://github.com/humphd/my-photohub/pull/34
+* https://github.com/flutter/flutter/pull/116705
 
 ##### Blog Posts
 
