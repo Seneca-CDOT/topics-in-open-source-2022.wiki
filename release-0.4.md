@@ -402,19 +402,15 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/EddieHubCommunity/LinkFree/issues/2302
-* 
-* 
 
 ##### Pull Requests
 
-1. 
-1. 
-1. 
+1. https://github.com/EddieHubCommunity/LinkFree/pull/2344
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/myrfion/linkfree-contribution-planning-4kc1
-1. Progress: 
+1. Progress: https://dev.to/myrfion/testimonials-for-everybody-ebm
 1. Release: 
 
 ***
