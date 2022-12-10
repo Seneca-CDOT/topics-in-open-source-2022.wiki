@@ -100,19 +100,19 @@ Add your information and links below:
 
 * https://github.com/thevahidal/novel/issues/39
 
-* https://github.com/thevahidal/novel/issues/7
-
 ##### Pull Requests
 
 * https://github.com/thevahidal/novel/pull/38
 
 * https://github.com/thevahidal/novel/pull/37
 
+* https://github.com/humphd/my-photohub/pull/29
+
 ##### Blog Posts
 
 * Planning: https://dev.to/mnosov622/plan-first-then-implement-1epk
 * Progress: https://dev.to/mnosov622/progress-on-contribution-21po
-* Release: 
+* Release:  https://dev.to/mnosov622/final-thoughts-on-contribution-1e4o
 
 ***
 [alexsam29](https://github.com/alexsam29) - Alexander Samaniego
