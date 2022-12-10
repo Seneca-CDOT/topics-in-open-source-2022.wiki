@@ -356,7 +356,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/gulyapulya/december-is-finals-first-christmas-later-4iii
 1. Progress: https://dev.to/gulyapulya/how-to-create-pixel-gif-animations-5518
-1. Release:
+1. Release: https://dev.to/gulyapulya/2022-wrapped-open-source-2g3a
 
 ***
 
