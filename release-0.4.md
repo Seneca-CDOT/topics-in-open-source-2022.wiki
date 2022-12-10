@@ -418,5 +418,26 @@ Add your information and links below:
 1. Planning: https://dev.to/myrfion/linkfree-contribution-planning-4kc1
 1. Progress: https://dev.to/myrfion/testimonials-for-everybody-ebm
 1. Release: 
+***
+
+#### [LostButton](https://github.com/LostButton) - Chan Dinh (Oscar) Phu
+
+##### Issues
+
+* https://github.com/ckeditor/github-writer/issues/420
+* https://github.com/Ewager1/scrambled/issues/23
+
+##### Pull Requests
+
+1. [Github-Writer](https://github.com/ckeditor/github-writer/pull/431)
+2. [Scrambled](https://github.com/Ewager1/scrambled/pull/26)
+3. [Scrambled - Collaborator](https://github.com/Ewager1/scrambled/pull/28)
+
+##### Blog Posts
+
+0. Pre-Planning: https://dev.to/lostbutton/release-04-week-1-li5
+1. Planning: https://dev.to/lostbutton/release-04-planning-rework-145j
+2. Progress: https://dev.to/lostbutton/release-04-progress-4p4j
+3. Release: https://dev.to/lostbutton/release-04-finale-g33
 
 ***
