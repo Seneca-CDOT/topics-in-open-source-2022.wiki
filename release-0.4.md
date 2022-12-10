@@ -83,13 +83,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-*
+* https://github.com/BrandonArmand/Binari/pull/78
 
 ##### Blog Posts
 
 * Planning: https://blogforwebdevelopment.blogspot.com/2022/11/release-04-week-1.html
 * Progress: https://blogforwebdevelopment.blogspot.com/2022/12/release-04-progress_8.html
-* Release: 
+* Release: https://blogforwebdevelopment.blogspot.com/2022/12/release-04-final.html
 
 ***
 [mnosov622](https://github.com/mnosov622) - Maxim Nosov
