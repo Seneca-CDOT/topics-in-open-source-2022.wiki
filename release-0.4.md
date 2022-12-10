@@ -384,13 +384,13 @@ Add your information and links below:
 
 * https://github.com/Aatmaj-Zephyr/Basic-memory-game/issues/106
 * https://github.com/wong2/chat-gpt-google-extension/issues/56
-* 
+* https://github.com/Aatmaj-Zephyr/Basic-memory-game/issues/108
 
 ##### Pull Requests
 
 1. https://github.com/Aatmaj-Zephyr/Basic-memory-game/pull/107
 1. https://github.com/wong2/chat-gpt-google-extension/pull/58
-1. 
+1. https://github.com/Aatmaj-Zephyr/Basic-memory-game/pull/109
 
 ##### Blog Posts
 
