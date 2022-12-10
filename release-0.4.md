@@ -306,12 +306,14 @@ Add your information and links below:
 * https://github.com/bcgov/cas-cif/issues/1221
 * https://github.com/humphd/my-photohub/issues/33
 * https://github.com/humphd/my-photohub/issues/37
+* https://github.com/Seneca-CDOT/vscode-seneca-college/issues/11
 
 ##### Pull Requests
 
 * https://github.com/bcgov/cas-cif/pull/1251
 * https://github.com/humphd/my-photohub/pull/35
 * https://github.com/humphd/my-photohub/pull/38
+* https://github.com/Seneca-CDOT/vscode-seneca-college/pull/16
 
 ##### Blog Posts
 
