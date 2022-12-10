@@ -311,6 +311,7 @@ Add your information and links below:
 
 * https://github.com/bcgov/cas-cif/pull/1251
 * https://github.com/humphd/my-photohub/pull/35
+* https://github.com/humphd/my-photohub/pull/38
 
 ##### Blog Posts
 
