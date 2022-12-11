@@ -187,7 +187,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/genne23v/planning-to-work-on-project-from-scratch-532m
 1. Progress: https://dev.to/genne23v/making-progressive-web-app-1phk
-1. Release: 
+1. Release: https://dev.to/genne23v/one-click-to-optimize-images-create-repo-and-making-commit-2203
 
 ***
 
