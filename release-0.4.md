@@ -462,3 +462,21 @@ Add your information and links below:
 3. Release: https://dev.to/liutng/reflect-release-04-33-nk2
 
 ***
+
+#### [P-DR0ZD](https://github.com/P-DR0ZD) - Piotr Drozd
+##### Issues
+
+* https://github.com/cuttle-cards/cuttle/issues/237
+
+##### Pull Requests
+
+1. https://github.com/cuttle-cards/cuttle/pull/250
+
+
+##### Blog Posts
+
+1. Planning: https://dev.to/pdr0zd/continuing-my-open-source-journey-16gj
+2. Progress: https://dev.to/pdr0zd/road-blocks-on-top-of-road-blocks-1h2b
+3. Release: https://dev.to/pdr0zd/finishing-my-major-pr-3dj0
+
+***
