@@ -320,7 +320,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/batunpc/december-goals-1cpa
-1. Progress: 
+1. Progress: https://dev.to/batunpc/the-storm-before-the-calm-1o5p
 1. Release: 
 
 ***
