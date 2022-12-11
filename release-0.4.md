@@ -224,7 +224,7 @@ Add your information and links below:
 
 * Planning: https://dev.to/sfrunza13/planing-04-2gmm
 * Progress: https://dev.to/sfrunza13/progress-416p
-* Release: 
+* Release: https://dev.to/sfrunza13/final-ods-post-3lde
 
 ***
 [NeilAn99](https://github.com/NeilAn99) - Neil An
