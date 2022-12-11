@@ -444,3 +444,21 @@ Add your information and links below:
 3. Release: https://dev.to/lostbutton/release-04-finale-g33
 
 ***
+
+#### [Liutng](https://github.com/liutng) - Tong Liu
+##### Issues
+
+* https://github.com/CatimaLoyalty/Android/issues/1057
+
+##### Pull Requests
+
+1. https://github.com/CatimaLoyalty/Android/pull/1157
+
+
+##### Blog Posts
+
+1. https://dev.to/liutng/plan-for-release-04-51ph
+2. https://dev.to/liutng/release-04-reflect-23-3808
+3. https://dev.to/liutng/reflect-release-04-33-nk2
+
+***
