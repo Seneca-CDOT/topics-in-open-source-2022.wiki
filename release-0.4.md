@@ -237,12 +237,13 @@ Add your information and links below:
 ##### Pull Requests
 
 * https://github.com/ayoayco/astro-reactive-library/pull/221
+* https://github.com/ayoayco/astro-reactive-library/pull/232
 
 ##### Blog Posts
 
 * Planning: https://dev.to/neilan99/release-04-planning-43fg
 * Progress: https://dev.to/neilan99/release-04-my-progress-so-far-1f8a
-* Release: 
+* Release: https://dev.to/neilan99/release-04-results-19n3
 
 ***
 
