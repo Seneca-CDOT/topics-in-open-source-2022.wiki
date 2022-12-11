@@ -198,18 +198,21 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/humphd/my-photohub/issues/6
+* https://github.com/humphd/my-photohub/issues/32
 
 ##### Pull Requests
 
 1. https://github.com/humphd/my-photohub/pull/28
+1. https://github.com/humphd/my-photohub/pull/36
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/rudychung/release-04-planning-3ip8
 1. Progress: https://dev.to/rudychung/release-04-progress-5h6m
-1. Release: 
+1. Release: https://dev.to/rudychung/release-04-final-321
 
 ***
+
 [sfrunza13](https://github.com/sfrunza13) - Stefan Frunza
 
 ##### Issues
