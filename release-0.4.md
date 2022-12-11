@@ -457,8 +457,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. https://dev.to/liutng/plan-for-release-04-51ph
-2. https://dev.to/liutng/release-04-reflect-23-3808
-3. https://dev.to/liutng/reflect-release-04-33-nk2
+1. Planning: https://dev.to/liutng/plan-for-release-04-51ph
+2. Progress: https://dev.to/liutng/release-04-reflect-23-3808
+3. Release: https://dev.to/liutng/reflect-release-04-33-nk2
 
 ***
