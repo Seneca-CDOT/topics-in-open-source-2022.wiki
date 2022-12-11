@@ -121,16 +121,18 @@ Add your information and links below:
 
 * https://github.com/ayoayco/astro-reactive-library/issues/201
 * https://github.com/ayoayco/astro-reactive-library/issues/211
+* https://github.com/ayoayco/astro-reactive-library/issues/230
 
 ##### Pull Requests
 
 * https://github.com/ayoayco/astro-reactive-library/pull/224
+* https://github.com/ayoayco/astro-reactive-library/pull/234
 
 ##### Blog Posts
 
 * Planning: https://dev.to/alexsam29/dps909-blog-planning-issues-to-fix-446n
 * Progress: https://dev.to/alexsam29/dps909-blog-issue-progression-1ee5
-* Release: 
+* Release: https://dev.to/alexsam29/dps909-blog-final-pull-requests-3c9e
 
 ***
 [SerpentBytes](https://github.com/SerpentBytes) - Taimoor Dawami
