@@ -295,13 +295,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/3780
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/eakam/telescope-filtering-feed-urls-planning-3dh
 1. Progress: https://dev.to/eakam/telescope-filtering-feed-urls-progress-5024
-1. Release: 
+1. Release: https://dev.to/eakam/telescope-filtering-feed-urls-release-4d0m
 
 ***
 
