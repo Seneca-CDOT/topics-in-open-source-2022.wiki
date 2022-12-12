@@ -423,7 +423,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/myrfion/linkfree-contribution-planning-4kc1
 1. Progress: https://dev.to/myrfion/testimonials-for-everybody-ebm
-1. Release: 
+1. Release: https://dev.to/myrfion/my-first-major-pr-3m
 ***
 
 #### [LostButton](https://github.com/LostButton) - Chan Dinh (Oscar) Phu
