@@ -344,7 +344,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/saminarp/my-december-goals-ending-the-year-right-by-learning-new-things-2m7o
-1. Progress: 
+1. Progress: https://dev.to/saminarp/day-in-the-life-of-a-college-student-during-finals-week-self-reflection-blog-45md
 1. Release: 
 
 ***
