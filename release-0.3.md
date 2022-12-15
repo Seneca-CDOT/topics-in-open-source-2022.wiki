@@ -158,7 +158,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. External - 
+1. External - https://dev.to/batunpc/master-any-cli-tool-with-this-one-weird-trick-4gn2
 1. Internal - https://dev.to/batunpc/building-the-frontend-of-a-progressive-web-app-using-react-34nh
 1. Reviews https://dev.to/batunpc/the-perfect-open-sourcer-does-not-exist-26pb
 
