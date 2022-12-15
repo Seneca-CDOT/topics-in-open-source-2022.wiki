@@ -325,7 +325,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/batunpc/december-goals-1cpa
 1. Progress: https://dev.to/batunpc/the-storm-before-the-calm-1o5p
-1. Release: 
+1. Release: https://dev.to/batunpc/2022-in-review-4mgm
 
 ***
 
@@ -345,7 +345,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/saminarp/my-december-goals-ending-the-year-right-by-learning-new-things-2m7o
 1. Progress: https://dev.to/saminarp/day-in-the-life-of-a-college-student-during-finals-week-self-reflection-blog-45md
-1. Release: 
+1. Release: https://dev.to/saminarp/2022-highlights-open-source-development-1k27
 
 ***
 
